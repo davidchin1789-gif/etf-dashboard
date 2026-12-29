@@ -1,0 +1,2681 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ETF 日報表與籌碼異動儀表板 — 2026/12/29</title>
+  <!-- 載入 Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- 載入 Google Fonts: Inter 與 Noto Sans TC -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Inter"', '"Noto Sans TC"', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      font-family: 'Inter', 'Noto Sans TC', system-ui, sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+    }
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-in {
+      animation: fadeIn 0.2s ease-out forwards;
+    }
+    th.sortable {
+      cursor: pointer;
+      user-select: none;
+    }
+    th.sortable:hover {
+      background-color: #f1f5f9;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased">
+
+  <!-- 頂部標題列 -->
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-30 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-slate-900 text-white flex items-center justify-center shrink-0 shadow-sm">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 013 19.875v-6.75zM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V8.625zM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V4.125z" />
+            </svg>
+          </div>
+          <div>
+            <h1 class="text-base sm:text-xl font-bold text-slate-900 tracking-tight leading-snug">
+              ETF 日報表與籌碼異動儀表板
+            </h1>
+            <p class="text-xs text-slate-500 mt-0.5">
+              台股基準日：<span class="font-semibold text-slate-700 tabular-nums">2026/12/29</span>（26 檔）｜海外/跨國基準日：<span class="font-semibold text-slate-700 tabular-nums">2026/12/28</span>（9 檔）
+            </p>
+          </div>
+        </div>
+
+        <!-- 全域即時搜尋框 -->
+        <div class="relative w-full md:w-80">
+          <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 103.5 10.5a7.5 7.5 0 0013.15 6.15z" />
+          </svg>
+          <input
+            id="globalSearch"
+            type="text"
+            placeholder="搜尋 ETF 代號、名稱或個股..."
+            class="w-full pl-10 pr-9 py-2 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-slate-900/10 focus:border-slate-400 transition-colors"
+          />
+          <button
+            id="clearSearchBtn"
+            type="button"
+            class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 p-1 rounded-full"
+            title="清除搜尋"
+          >
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 主要內容區 -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
+
+    <!-- KPI 總覽卡片 -->
+    <section id="kpiGrid" class="grid grid-cols-2 lg:grid-cols-5 gap-3 sm:gap-4"></section>
+
+    <!-- 三大長條視覺化總覽區 -->
+    <section class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+      <!-- 圖表 (a): ETF 折溢價 (%) 橫向雙向長條圖 -->
+      <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 flex flex-col">
+        <div class="flex items-center justify-between mb-3">
+          <div>
+            <h2 class="text-sm font-bold text-slate-900">ETF 折溢價 (%) 橫向長條圖</h2>
+            <p class="text-[11px] text-slate-500 mt-0.5">僅含公開報價數據（綠向右=溢價，紅向左=折價）</p>
+          </div>
+          <span class="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-slate-100 text-slate-600">雙向</span>
+        </div>
+        <div id="chartPremiumBar" class="space-y-2.5 flex-1 overflow-y-auto pr-1"></div>
+      </div>
+
+      <!-- 圖表 (b): 各檔 ETF 今日異動筆數堆疊長條圖 -->
+      <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 flex flex-col">
+        <div class="flex items-center justify-between mb-3">
+          <div>
+            <h2 class="text-sm font-bold text-slate-900">各檔 ETF 今日異動筆數堆疊圖</h2>
+            <p class="text-[11px] text-slate-500 mt-0.5">綠=新增/加碼筆數，紅=減碼/清倉筆數</p>
+          </div>
+          <span class="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-slate-100 text-slate-600">堆疊</span>
+        </div>
+        <div id="chartActivityStack" class="space-y-2 flex-1 max-h-72 overflow-y-auto pr-1"></div>
+      </div>
+
+      <!-- 圖表 (c): 跨基金共振加碼 / 減碼 Top 10 排行榜 -->
+      <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 flex flex-col">
+        <div class="flex items-center justify-between mb-2">
+          <div>
+            <h2 class="text-sm font-bold text-slate-900">跨基金共振 Top 10 排行</h2>
+            <p class="text-[11px] text-slate-500 mt-0.5">最多 ETF 同步操作個股（點擊切換多空）</p>
+          </div>
+          <div class="flex bg-slate-100 rounded-lg p-0.5 text-[11px] font-medium">
+            <button id="resChartBuyBtn" type="button" class="px-2 py-0.5 rounded-md bg-white text-emerald-700 shadow-sm transition-all">加碼</button>
+            <button id="resChartSellBtn" type="button" class="px-2 py-0.5 rounded-md text-slate-500 hover:text-rose-700 transition-all">減碼</button>
+          </div>
+        </div>
+        <div id="chartResonanceBar" class="space-y-2 flex-1 max-h-72 overflow-y-auto pr-1"></div>
+      </div>
+    </section>
+
+    <!-- 主分頁容器 -->
+    <section class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+      <div class="border-b border-slate-200 px-3 sm:px-6 bg-slate-50/70">
+        <nav class="flex gap-1.5 sm:gap-2 overflow-x-auto no-scrollbar py-2.5" aria-label="主分頁">
+          <button data-tab="top50" class="tab-btn whitespace-nowrap px-4 py-2 rounded-xl text-sm font-semibold transition-all bg-slate-900 text-white shadow-sm">
+            各檔基金 Top 50 持股
+          </button>
+          <button data-tab="cards" class="tab-btn whitespace-nowrap px-4 py-2 rounded-xl text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-200/60 transition-all">
+            基金卡片總覽
+          </button>
+          <button data-tab="resonance" class="tab-btn whitespace-nowrap px-4 py-2 rounded-xl text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-200/60 transition-all">
+            跨基金共振追蹤
+          </button>
+          <button data-tab="summary" class="tab-btn whitespace-nowrap px-4 py-2 rounded-xl text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-200/60 transition-all">
+            折溢價與操作總表
+          </button>
+          <button data-tab="details" class="tab-btn whitespace-nowrap px-4 py-2 rounded-xl text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-200/60 transition-all">
+            全部異動明細
+          </button>
+        </nav>
+      </div>
+
+      <!-- Tab 1: 各檔基金 Top 50 持股 -->
+      <div id="tab-top50" class="tab-panel p-4 sm:p-6 space-y-5">
+        <!-- ETF 選擇列與篩選控制 -->
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+          <div class="flex flex-col sm:flex-row sm:items-center gap-2.5 w-full lg:w-auto">
+            <label for="top50EtfSelect" class="text-xs font-semibold text-slate-600 whitespace-nowrap">選擇 ETF：</label>
+            <select id="top50EtfSelect" class="w-full sm:w-72 px-3 py-2 text-sm font-medium bg-white border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-slate-900/10"></select>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2">
+            <!-- 顯示筆數切換 -->
+            <div class="flex bg-slate-100 rounded-xl p-1 text-xs font-medium" id="top50LimitBtns">
+              <button data-limit="50" class="t50-limit-btn px-2.5 py-1 rounded-lg bg-white text-slate-900 shadow-sm">全部(前50檔)</button>
+              <button data-limit="20" class="t50-limit-btn px-2.5 py-1 rounded-lg text-slate-600 hover:text-slate-900">前 20 大</button>
+              <button data-limit="10" class="t50-limit-btn px-2.5 py-1 rounded-lg text-slate-600 hover:text-slate-900">前 10 大</button>
+              <button data-limit="changed" class="t50-limit-btn px-2.5 py-1 rounded-lg text-slate-600 hover:text-slate-900">僅看有異動</button>
+            </div>
+            <!-- 個股即時篩選 -->
+            <input id="top50StockSearch" type="text" placeholder="篩選此檔個股..." class="px-3 py-1.5 text-xs bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-slate-900/10 w-36 sm:w-44" />
+          </div>
+        </div>
+
+        <!-- 該檔頂端摘要卡 -->
+        <div id="top50SummaryCard" class="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 space-y-3"></div>
+
+        <!-- Top 50 成分股明細表（內建權重條與正負雙向條） -->
+        <div class="overflow-x-auto rounded-xl border border-slate-200">
+          <table class="w-full text-left border-collapse text-sm whitespace-nowrap">
+            <thead>
+              <tr class="bg-slate-50 text-slate-600 text-xs border-b border-slate-200">
+                <th class="py-3 px-3 font-semibold text-center w-12">#</th>
+                <th class="py-3 px-3.5 font-semibold">個股名稱 / 代號</th>
+                <th class="sortable py-3 px-3.5 font-semibold text-right min-w-[160px]" data-t50sort="weight">持股權重 (%) <span class="text-slate-400">⇅</span></th>
+                <th class="py-3 px-3.5 font-semibold text-right">持有股數/口數</th>
+                <th class="sortable py-3 px-3.5 font-semibold text-center min-w-[155px]" data-t50sort="weightDiff">比例增減 (%) <span class="text-slate-400">⇅</span></th>
+                <th class="sortable py-3 px-3.5 font-semibold text-right" data-t50sort="shareDiff">股數增減 <span class="text-slate-400">⇅</span></th>
+                <th class="py-3 px-3.5 font-semibold text-center">動作</th>
+              </tr>
+            </thead>
+            <tbody id="top50TableBody" class="divide-y divide-slate-100"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Tab 2: 基金卡片總覽 -->
+      <div id="tab-cards" class="tab-panel hidden p-4 sm:p-6 space-y-5">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+          <div class="flex flex-wrap gap-2" id="cardFilterBtns">
+            <button data-filter="all" class="filter-chip px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-900 text-white shadow-sm">全部 (35)</button>
+            <button data-filter="active" class="filter-chip px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-600 hover:bg-slate-200">僅看有異動</button>
+            <button data-filter="TW" class="filter-chip px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-600 hover:bg-slate-200">台股 ETF (26)</button>
+            <button data-filter="OVERSEAS" class="filter-chip px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-600 hover:bg-slate-200">海外 ETF (9)</button>
+            <button data-filter="flat" class="filter-chip px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-600 hover:bg-slate-200">全數持平</button>
+          </div>
+          <div id="cardResultCount" class="text-xs text-slate-500 tabular-nums"></div>
+        </div>
+        <div id="etfCardGrid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4"></div>
+      </div>
+
+      <!-- Tab 3: 跨基金共振追蹤 -->
+      <div id="tab-resonance" class="tab-panel hidden p-4 sm:p-6 space-y-5">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+          <div class="flex flex-wrap gap-2" id="resonanceFilterBtns">
+            <button data-rfilter="all" class="rfilter-chip px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-900 text-white shadow-sm">全部共振</button>
+            <button data-rfilter="buy" class="rfilter-chip px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-emerald-50 text-emerald-700 hover:bg-emerald-100">同步加碼</button>
+            <button data-rfilter="sell" class="rfilter-chip px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-rose-50 text-rose-700 hover:bg-rose-100">同步減碼</button>
+            <button data-rfilter="split" class="rfilter-chip px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-amber-50 text-amber-700 hover:bg-amber-100">多空分歧對作</button>
+          </div>
+          <div id="resonanceCount" class="text-xs text-slate-500 tabular-nums"></div>
+        </div>
+        <div class="overflow-x-auto rounded-xl border border-slate-200">
+          <table class="w-full text-left border-collapse text-sm">
+            <thead>
+              <tr class="bg-slate-50 text-slate-600 text-xs border-b border-slate-200">
+                <th class="py-3 px-4 font-semibold">個股名稱 / 代號</th>
+                <th class="py-3 px-4 font-semibold text-center">同步加碼檔數</th>
+                <th class="py-3 px-4 font-semibold text-center">同步減碼檔數</th>
+                <th class="py-3 px-4 font-semibold text-center">合計淨動作</th>
+                <th class="py-3 px-4 font-semibold">參與 ETF（點擊檢視 Top 50）</th>
+              </tr>
+            </thead>
+            <tbody id="resonanceTableBody" class="divide-y divide-slate-100"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Tab 4: 折溢價與操作總表 -->
+      <div id="tab-summary" class="tab-panel hidden p-4 sm:p-6 space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="flex flex-wrap gap-2" id="summaryFilterBtns">
+            <button data-sfilter="all" class="sfilter-chip px-3 py-1 rounded-full text-xs font-medium bg-slate-900 text-white">全部</button>
+            <button data-sfilter="TW" class="sfilter-chip px-3 py-1 rounded-full text-xs font-medium bg-slate-100 text-slate-600 hover:bg-slate-200">台股</button>
+            <button data-sfilter="OVERSEAS" class="sfilter-chip px-3 py-1 rounded-full text-xs font-medium bg-slate-100 text-slate-600 hover:bg-slate-200">海外</button>
+            <button data-sfilter="active" class="sfilter-chip px-3 py-1 rounded-full text-xs font-medium bg-slate-100 text-slate-600 hover:bg-slate-200">有異動</button>
+            <button data-sfilter="flat" class="sfilter-chip px-3 py-1 rounded-full text-xs font-medium bg-slate-100 text-slate-600 hover:bg-slate-200">全數持平</button>
+          </div>
+          <span id="summaryCount" class="text-xs text-slate-500 tabular-nums"></span>
+        </div>
+        <div class="overflow-x-auto rounded-xl border border-slate-200">
+          <table class="w-full text-left border-collapse text-sm whitespace-nowrap">
+            <thead>
+              <tr class="bg-slate-50 text-slate-600 text-xs border-b border-slate-200">
+                <th class="sortable py-3 px-3.5 font-semibold" data-sort="code">代號 <span class="text-slate-400">⇅</span></th>
+                <th class="sortable py-3 px-3.5 font-semibold" data-sort="name">名稱 <span class="text-slate-400">⇅</span></th>
+                <th class="sortable py-3 px-3.5 font-semibold" data-sort="market">類型 <span class="text-slate-400">⇅</span></th>
+                <th class="sortable py-3 px-3.5 font-semibold" data-sort="date">基準日 <span class="text-slate-400">⇅</span></th>
+                <th class="sortable py-3 px-3.5 font-semibold text-right" data-sort="price">市價 <span class="text-slate-400">⇅</span></th>
+                <th class="sortable py-3 px-3.5 font-semibold text-right" data-sort="nav">淨值 <span class="text-slate-400">⇅</span></th>
+                <th class="sortable py-3 px-3.5 font-semibold text-right" data-sort="premPct">折溢價 <span class="text-slate-400">⇅</span></th>
+                <th class="sortable py-3 px-3.5 font-semibold text-right" data-sort="buyCount">新增/加碼 <span class="text-slate-400">⇅</span></th>
+                <th class="sortable py-3 px-3.5 font-semibold text-right" data-sort="sellCount">減碼/清倉 <span class="text-slate-400">⇅</span></th>
+                <th class="sortable py-3 px-3.5 font-semibold text-center" data-sort="direction">操作方向 <span class="text-slate-400">⇅</span></th>
+              </tr>
+            </thead>
+            <tbody id="summaryTableBody" class="divide-y divide-slate-100"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Tab 5: 全部異動明細 -->
+      <div id="tab-details" class="tab-panel hidden p-4 sm:p-6 space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="flex flex-wrap items-center gap-2">
+            <select id="detailActionFilter" class="px-3 py-1.5 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none">
+              <option value="all">動作：全部</option>
+              <option value="新增">新增</option>
+              <option value="加碼">加碼</option>
+              <option value="減碼">減碼</option>
+              <option value="清倉">清倉</option>
+            </select>
+            <select id="detailMarketFilter" class="px-3 py-1.5 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none">
+              <option value="all">市場：全部</option>
+              <option value="TW">台股 ETF</option>
+              <option value="OVERSEAS">海外 ETF</option>
+            </select>
+          </div>
+          <div id="detailCount" class="text-xs text-slate-500 tabular-nums"></div>
+        </div>
+        <div class="overflow-x-auto rounded-xl border border-slate-200">
+          <table class="w-full text-left border-collapse text-sm whitespace-nowrap">
+            <thead>
+              <tr class="bg-slate-50 text-slate-600 text-xs border-b border-slate-200">
+                <th class="py-3 px-3.5 font-semibold">ETF 代號</th>
+                <th class="py-3 px-3.5 font-semibold">ETF 名稱</th>
+                <th class="py-3 px-3.5 font-semibold">基準日</th>
+                <th class="py-3 px-3.5 font-semibold">個股名稱 / 代號</th>
+                <th class="py-3 px-3.5 font-semibold text-center">動作</th>
+                <th class="py-3 px-3.5 font-semibold text-right">股數/口數增減</th>
+                <th class="py-3 px-3.5 font-semibold text-center min-w-[140px]">比例增減 (%)</th>
+                <th class="py-3 px-3.5 font-semibold text-right">最新權重 (%)</th>
+              </tr>
+            </thead>
+            <tbody id="detailTableBody" class="divide-y divide-slate-100"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 頁尾免責備註 -->
+    <footer class="text-xs text-slate-500 bg-white border border-slate-200 rounded-2xl px-5 py-4 leading-relaxed">
+      <p><span class="font-semibold text-slate-700">備註：</span>原始 CSV 僅含持股權重、持有股數、增減股數，不含當日成交均價與收盤市價；若需換算金額可再補齊均價資料。</p>
+      <p class="mt-1">公開折溢價與淨值來源：玩股網 / 鉅亨網 / 統一投信 / CMNews。</p>
+    </footer>
+  </main>
+
+  <script>
+    // =========================================================================
+    // 9. 初始化事件綁定（支援 GitHub Pages 自動讀取 data.json）
+    // =========================================================================
+    async function loadExternalDataIfAvailable() {
+      try {
+        const res = await fetch('./data.json?t=' + Date.now());
+        if (!res.ok) return;
+        const external = await res.json();
+        if (!Array.isArray(external) || external.length === 0) return;
+
+        // 將 data.json 資料覆蓋至 ENRICHED_ETFS 與 ALL_CHANGES
+        const newEnriched = external.map(meta => {
+          const holdings = (meta.holdings || []).map((h, idx) => ({
+            rank: idx + 1,
+            etfCode: meta.code,
+            etfName: meta.name,
+            market: meta.market,
+            date: meta.date,
+            stock: (h.stock || '').trim(),
+            stockKey: getStockKey(h.stock || ''),
+            weight: Number(h.weight) || 0,
+            shares: parseInt(h.shares, 10) || 0,
+            weightDiff: Number(h.weightDiff) || 0,
+            shareDiff: parseInt(h.shareDiff, 10) || 0,
+            action: (h.action || '持平').trim(),
+          }));
+          const changedItems = holdings.filter(h => h.action !== '持平');
+          const buyItems = changedItems.filter(h => h.action === '新增' || h.action === '加碼');
+          const sellItems = changedItems.filter(h => h.action === '減碼' || h.action === '清倉');
+          const maxWeight = holdings.reduce((m, h) => Math.max(m, h.weight), 0) || 1;
+          const maxAbsWDiff = holdings.reduce((m, h) => Math.max(m, Math.abs(h.weightDiff)), 0) || 1;
+          let direction = '全數持平';
+          if (changedItems.length > 0) {
+            if (buyItems.length >= 5 && sellItems.length >= 5) direction = '大幅換股';
+            else if (buyItems.length > sellItems.length) direction = '加碼為主';
+            else if (sellItems.length > buyItems.length) direction = '減碼為主';
+            else direction = '多空平衡';
+          }
+          return {
+            ...meta,
+            holdings,
+            changedItems,
+            buyItems,
+            sellItems,
+            buyCount: buyItems.length,
+            sellCount: sellItems.length,
+            totalChanges: changedItems.length,
+            maxWeight,
+            maxAbsWDiff,
+            direction,
+          };
+        });
+
+        ENRICHED_ETFS.length = 0;
+        ENRICHED_ETFS.push(...newEnriched);
+        ALL_CHANGES.length = 0;
+        ALL_CHANGES.push(...ENRICHED_ETFS.flatMap(e => e.changedItems));
+        const newRes = buildResonance();
+        RESONANCE_ALL.length = 0;
+        RESONANCE_ALL.push(...newRes);
+        RESONANCE_MULTI.length = 0;
+        RESONANCE_MULTI.push(...newRes.filter(r => r.total >= 2).sort((a, b) => b.total - a.total || (b.buyCount - b.sellCount) - (a.buyCount - a.sellCount)));
+
+        if (!ENRICHED_ETFS.some(e => e.code === state.top50Code)) {
+          state.top50Code = ENRICHED_ETFS[0].code;
+        }
+        renderKPIs();
+        renderCharts();
+        populateTop50Select();
+        renderAll();
+      } catch (err) {
+        console.log('未偵測到外部 data.json，使用內建資料顯示。');
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      renderKPIs();
+      renderCharts();
+      populateTop50Select();
+      renderAll();
+      loadExternalDataIfAvailable();
+華通(2313)|0.04|501000|0.00|0|持平
+中鋼(2002)|0.04|5163000|0.00|0|持平
+萬潤(6187)|0.03|121000|0.00|0|持平
+全新(2455)|0.02|200000|0.00|0|持平
+東陽(1319)|0.02|800000|-0.01|0|持平
+上銀(2049)|0.02|130000|-0.04|-220000|減碼
+百和(4551)|0.01|140000|0.00|0|持平
+致茂(2360)|0.00|1000|0.00|0|持平
+世界(5347)|0.00|1000|0.00|0|持平
+慧洋-KY(2637)|0.00|1000|0.00|0|持平
+廣達(2382)|0.00|1000|0.00|0|持平
+緯創(3231)|0.00|1000|0.00|0|持平
+中砂(1560)|0.00|1000|0.00|0|持平
+強茂(2481)|0.00|5000|0.00|0|持平
+智易(3596)|0.00|40000|-0.04|-360000|減碼`,
+
+      '00982A': `穩懋(3105)|10.00|6800000|0.18|-256000|減碼
+聯發科(2454)|8.96|957000|0.14|0|持平
+台積電(2330)|8.77|1609000|-0.28|0|持平
+亞翔(6139)|6.31|4018000|-0.07|0|持平
+昇達科(3491)|5.05|1330000|-0.26|0|持平
+楠梓電(2316)|4.10|10449000|-0.26|0|持平
+台光電(2383)|3.26|369000|0.14|0|持平
+聖暉*(5536)|3.25|1630000|0.16|56000|加碼
+奇鋐(3017)|3.01|470000|-0.02|0|持平
+大立光(3008)|2.93|270000|0.02|0|持平
+日月光投控(3711)|2.50|1888000|0.01|0|持平
+川湖(2059)|2.48|151000|0.13|0|持平
+旺矽(6223)|2.40|301000|0.05|0|持平
+健鼎(3044)|2.13|1673000|0.00|0|持平
+力成(6239)|2.07|4120000|0.04|0|持平
+騰輝電子-KY(6672)|2.04|2484000|0.02|0|持平
+緯創(3231)|1.96|5096000|-0.02|0|持平
+研華(2395)|1.96|919000|0.00|0|持平
+啟碁(6285)|1.75|2589000|-0.05|0|持平
+金像電(2368)|1.58|972000|0.03|0|持平
+聯茂(6213)|1.57|1453000|-0.01|0|持平
+洋基工程(6691)|1.45|1001000|-0.04|0|持平
+大聯大(3702)|1.41|6034000|-0.11|0|持平
+銳澤(7788)|1.34|2810000|0.02|0|持平
+矽創(8016)|1.31|1972000|-0.01|0|持平
+志聖(2467)|1.31|1987000|0.02|0|持平
+台燿(6274)|1.29|911000|0.06|0|持平
+技嘉(2376)|1.27|1914000|0.00|0|持平
+全新(2455)|1.25|1734000|0.06|0|持平
+創新服務(7828)|1.25|418000|0.01|0|持平
+高力(8996)|1.21|382000|0.06|0|持平
+創見(2451)|1.06|1385000|-0.03|0|持平
+保瑞(6472)|0.94|1046000|-0.09|0|持平
+超豐(2441)|0.80|3391000|0.00|0|持平
+微星(2377)|0.74|2284000|-0.01|0|持平
+增你強(3028)|0.68|4982000|-0.03|0|持平
+新應材(4749)|0.52|343000|-0.04|0|持平
+光洋科(1785)|0.49|2429000|0.00|0|持平
+臻鼎-KY(4958)|0.37|534000|0.00|0|持平
+世芯-KY(3661)|0.32|33000|-0.01|0|持平
+國巨*(2327)|0.32|366000|0.00|0|持平
+順德(2351)|0.32|1112000|0.01|0|持平
+大毅(2478)|0.32|1588000|0.00|0|持平
+藥華藥(6446)|0.16|42000|0.00|0|持平
+LINEPAY(7722)|0.05|106000|0.00|0|持平
+元大金(2885)|0.03|200556|0.00|0|持平
+創意(3443)|0.02|1000|0.00|0|持平
+達麗(6177)|0.02|191350|0.00|0|持平
+力旺(3529)|0.01|1000|0.00|0|持平
+精測(6510)|0|0|0|0|清倉`,
+
+      '00991A': `台積電(2330)|16.37|4000000|-0.83|0|持平
+台光電(2383)|9.61|1450000|0.24|0|持平
+聯發科(2454)|8.78|1250000|-0.02|0|持平
+奇鋐(3017)|8.64|1800000|-0.25|0|持平
+川湖(2059)|6.79|550000|0.24|0|持平
+欣興(3037)|6.74|5800000|0.24|0|持平
+南亞(1303)|5.45|15000000|-0.04|0|持平
+健策(3653)|5.06|480000|0.08|0|持平
+日月光投控(3711)|4.77|4800000|-0.08|0|持平
+智邦(2345)|4.74|1450000|-0.07|0|持平
+景碩(3189)|3.74|5000000|0.13|0|持平
+信驊(5274)|3.35|175500|-0.06|0|持平
+力旺(3529)|3.12|410000|-0.06|0|持平
+旺矽(6223)|2.99|500000|0.00|0|持平
+南電(8046)|2.76|2900000|0.10|0|持平
+台指期(FITXN01.TF)|2.24|150|-0.07|0|持平
+華通(2313)|2.18|6000000|0.05|0|持平
+研華(2395)|1.04|650000|-0.02|0|持平
+長榮(2603)|0.30|600000|-0.01|0|持平
+鈊象(3293)|0.30|190000|-0.01|0|持平
+漢唐(2404)|0.27|150000|-0.01|0|持平
+長榮航(2618)|0.26|3000000|-0.02|0|持平
+健鼎(3044)|0.24|250000|-0.01|0|持平
+聚陽(1477)|0.22|400000|-0.02|0|持平
+儒鴻(1476)|0.19|270000|-0.01|0|持平
+興富發(2542)|0.18|2500000|-0.01|0|持平
+藥華藥(6446)|0.00|1000|0.00|0|持平
+緯穎(6669)|0.00|1000|0.00|0|持平
+世界(5347)|0.00|8000|0.00|0|持平
+鴻海(2317)|0.00|5000|0.00|0|持平
+台達電(2308)|0.00|1000|0.00|0|持平
+廣達(2382)|0.00|4000|0.00|0|持平
+緯創(3231)|0.00|7000|0.00|0|持平
+富邦金(2881)|0.00|9000|0.00|0|持平
+國泰金(2882)|0.00|9000|0.00|0|持平
+元大金(2885)|0.00|9360|0.00|0|持平
+統一證(2855)|0.00|9000|0.00|0|持平
+華南金(2880)|0.00|8090|0.00|0|持平
+南亞科(2408)|0.00|1000|0.00|0|持平
+中華電(2412)|0.00|1000|0.00|0|持平
+可成(2474)|0.00|1000|0.00|0|持平
+統一(1216)|0.00|1000|0.00|0|持平
+台灣大(3045)|0.00|1000|0.00|0|持平
+台新新光金(2887)|0.00|8000|0.00|0|持平
+永豐金(2890)|0.00|311|0.00|0|持平
+統一超(2912)|0.00|1000|0.00|0|持平
+神基(3005)|0.00|1000|0.00|0|持平
+陽明(2609)|0.00|1000|0.00|0|持平
+華航(2610)|0.00|1000|0.00|0|持平
+萬海(2615)|0.00|1000|0.00|0|持平`,
+
+      '00992A': `台積電(2330)|7.07|1246000|-0.33|0|持平
+智邦(2345)|6.14|1355000|-0.06|0|持平
+奇鋐(3017)|6.13|921000|-0.15|0|持平
+高力(8996)|5.75|1743000|0.21|0|持平
+台光電(2383)|5.67|617000|0.17|0|持平
+大立光(3008)|4.67|414000|-0.04|0|持平
+聯發科(2454)|4.59|471000|0.01|0|持平
+創意(3443)|4.43|252000|0.18|0|持平
+欣興(3037)|4.34|2691000|0.17|0|持平
+川湖(2059)|4.14|242000|0.16|0|持平
+世芯-KY(3661)|3.74|366000|-0.16|0|持平
+旺矽(6223)|3.02|364000|0.01|0|持平
+富喬(1815)|2.96|12620868|-0.02|0|持平
+南亞(1303)|2.64|5245000|-0.01|0|持平
+昇達科(3491)|2.36|598000|-0.16|0|持平
+健策(3653)|2.35|161000|0.33|20000|加碼
+信驊(5274)|2.17|82000|-0.04|0|持平
+漢唐(2404)|1.92|766000|-0.07|0|持平
+緯穎(6669)|1.92|440675|-0.04|0|持平
+中砂(1560)|1.73|1098000|-0.02|0|持平
+文曄(3036)|1.68|2922000|-0.15|0|持平
+南電(8046)|1.53|1157000|0.06|0|持平
+禾伸堂(3026)|1.46|1700000|-0.02|0|持平
+景碩(3189)|1.38|1334013|0.05|0|持平
+健鼎(3044)|1.34|1010000|-0.02|0|持平
+聯亞(3081)|1.10|298000|0.00|0|持平
+日月光投控(3711)|1.04|755000|-0.01|0|持平
+緯創(3231)|1.02|2553000|-0.03|0|持平
+研華(2395)|1.01|456000|-0.02|0|持平
+尖點(8021)|0.98|1769253|0.02|0|持平
+華通(2313)|0.96|1900000|0.96|1900000|新增
+欣銓(3264)|0.81|2057000|0.01|0|持平
+台燿(6274)|0.78|533000|0.02|0|持平
+全新(2455)|0.69|917000|0.03|0|持平
+聯茂(6213)|0.65|579000|-0.01|0|持平
+亞翔(6139)|0.57|351000|-0.02|0|持平
+勤誠(8210)|0.53|450000|-0.01|0|持平
+南亞科(2408)|0.50|650000|0.01|0|持平
+群聯(8299)|0.48|102000|0.01|0|持平
+華碩(2357)|0.44|206000|-0.01|0|持平
+順德(2351)|0.32|1075000|0.00|0|持平
+華邦電(2344)|0.31|1160000|0.00|0|持平
+貿聯-KY(3665)|0|0|0|0|清倉`,
+
+      '00993A': `台積電(2330)|12.36|405000|-0.50|0|持平
+台光電(2383)|8.05|163000|-0.30|-12000|減碼
+創意(3443)|5.10|54000|0.77|6000|加碼
+穩懋(3105)|5.01|609000|-1.27|-190000|減碼
+聯發科(2454)|4.66|89000|2.63|50000|加碼
+健策(3653)|3.62|46000|0.71|8000|加碼
+奇鋐(3017)|3.51|98000|0.66|20000|加碼
+欣興(3037)|3.49|403000|-0.35|-60000|減碼
+力旺(3529)|3.30|58000|3.30|58000|新增
+日月光投控(3711)|3.17|427000|-0.70|-92000|減碼
+鈊象(3293)|2.82|242000|2.82|242000|新增
+南亞(1303)|2.34|862000|-0.70|-264000|減碼
+川湖(2059)|2.30|25000|0.10|0|持平
+景碩(3189)|2.12|380000|-0.97|-200000|減碼
+智邦(2345)|1.98|81000|1.22|50000|加碼
+聯茂(6213)|1.92|316000|1.92|316000|新增
+大立光(3008)|1.70|28000|1.03|17000|加碼
+旺矽(6223)|1.52|34000|-0.56|-13000|減碼
+台達電(2308)|1.08|69000|0.72|46000|加碼
+南亞科(2408)|1.05|255000|-1.41|-354000|減碼
+啟碁(6285)|0.99|261000|0.33|93000|加碼
+大聯大(3702)|0.96|734000|0.48|400000|加碼
+信驊(5274)|0.94|6600|-0.73|-5000|減碼
+玉晶光(3406)|0.89|89000|0.01|0|持平
+全新(2455)|0.87|214000|0.58|140000|加碼
+昇達科(3491)|0.85|40000|-5.58|-245000|減碼
+健鼎(3044)|0.83|117000|0.49|70000|加碼
+聯亞(3081)|0.83|42000|-0.22|-11000|減碼
+亞翔(6139)|0.82|93000|0.82|93000|新增
+愛普*(6531)|0.82|131000|0.82|131000|新增
+金像電(2368)|0.75|82000|-0.25|-29000|減碼
+新代(7750)|0.69|30000|0.53|23000|加碼
+技嘉(2376)|0.69|187000|0.69|187000|新增
+研華(2395)|0.68|57000|-0.41|-33000|減碼
+瑞昱(2379)|0.66|51000|0.66|51000|新增
+高力(8996)|0.59|33000|0.03|0|持平
+富世達(6805)|0.57|30000|0.02|0|持平
+慧洋-KY(2637)|0.55|441000|0.55|441000|新增
+藥華藥(6446)|0.52|25000|-0.02|0|持平
+視陽(6782)|0.46|93000|0.46|93000|新增
+光寶科(2301)|0.44|133000|0.44|133000|新增
+寶雅*(5904)|0.44|500000|0.44|500000|新增
+達發(6526)|0.43|33000|0.43|33000|新增
+中砂(1560)|0.39|46000|0.39|46000|新增
+文曄(3036)|0.38|122000|0.06|28000|加碼
+王品(2727)|0.38|118000|0.38|118000|新增
+信邦(3023)|0.36|77000|0.36|77000|新增
+崇越(5434)|0.31|52000|0.31|52000|新增
+台灣大(3045)|0.31|174000|0.31|174000|新增
+矽創(8016)|0.28|74000|0.28|74000|新增`,
+
+      '00985A': `台積電(2330)|10.27|1193000|-0.32|0|持平
+愛普*(6531)|4.29|2427000|0.09|0|持平
+日月光投控(3711)|3.95|1889000|0.01|0|持平
+景碩(3189)|3.73|2368000|1.40|805000|加碼
+台光電(2383)|3.29|236000|0.14|0|持平
+文曄(3036)|3.17|3618000|-0.30|-83000|減碼
+南電(8046)|3.17|1582000|2.11|1024000|加碼
+欣興(3037)|3.14|1285000|0.17|0|持平
+川湖(2059)|3.14|121000|0.17|0|持平
+聯電(2303)|2.93|8583000|0.00|0|持平
+啟碁(6285)|2.76|2587000|-0.08|0|持平
+健策(3653)|2.75|124000|0.09|0|持平
+緯穎(6669)|2.71|411036|-0.02|0|持平
+貿聯-KY(3665)|2.52|520000|0.85|166000|加碼
+智邦(2345)|2.52|367000|0.01|0|持平
+奇鋐(3017)|2.28|226000|-0.02|0|持平
+技嘉(2376)|2.23|2129000|0.00|0|持平
+聯亞(3081)|2.18|389000|0.03|0|持平
+遠東新(1402)|2.16|20602000|-0.13|0|持平
+鴻勁(7769)|1.96|191000|0.04|0|持平
+聯發科(2454)|1.95|132000|0.03|0|持平
+鴻海(2317)|1.89|2047000|-0.02|0|持平
+大立光(3008)|1.88|110000|0.01|0|持平
+台玻(1802)|1.85|8854000|0.01|0|持平
+國巨*(2327)|1.83|1334000|0.00|0|持平
+華通(2313)|1.71|2234000|0.07|0|持平
+金像電(2368)|1.65|643000|0.03|0|持平
+環球晶(6488)|1.60|689000|0.07|0|持平
+台達電(2308)|1.54|348000|0.02|0|持平
+光聖(6442)|1.50|375000|0.05|0|持平
+新代(7750)|1.49|231000|0.01|0|持平
+大聯大(3702)|1.42|3839000|-0.76|-1620000|減碼
+華邦電(2344)|1.39|3410000|0.01|0|持平
+高力(8996)|1.32|264000|0.07|0|持平
+宏碁(2353)|1.24|9877000|1.24|9877000|新增
+世芯-KY(3661)|1.04|67000|-0.03|0|持平
+達發(6526)|1.03|280000|0.00|0|持平
+華新(1605)|0.97|8295000|-0.01|0|持平
+南亞科(2408)|0.84|726000|0.02|0|持平
+穩懋(3105)|0.57|247000|0.03|0|持平
+昇達科(3491)|0.56|93000|-0.03|0|持平
+藥華藥(6446)|0.49|84000|-0.02|0|持平
+中華電(2412)|0.18|253000|0.00|0|持平
+遠傳(4904)|0.17|421000|-0.01|0|持平
+緯創(3231)|0.11|177000|0.00|0|持平
+長榮(2603)|0.10|92000|0.00|0|持平
+陽明(2609)|0.10|403000|0.00|0|持平
+微星(2377)|0.10|186000|0.00|0|持平
+台泥(1101)|0.07|759000|-0.01|0|持平
+華航(2610)|0.04|508000|0.00|0|持平`,
+
+      '00994A': `台積電(2330)|16.45|192000|-0.52|0|持平
+聯發科(2454)|7.95|54101|0.11|0|持平
+健策(3653)|6.73|30500|1.50|6000|加碼
+奇鋐(3017)|6.68|66500|-0.07|0|持平
+欣興(3037)|6.18|254001|0.32|0|持平
+台光電(2383)|4.57|33002|0.19|0|持平
+創意(3443)|4.39|16550|0.23|0|持平
+智邦(2345)|3.97|58000|0.01|0|持平
+日月光投控(3711)|3.45|166002|0.00|0|持平
+台達電(2308)|2.77|63000|0.02|0|持平
+健鼎(3044)|2.77|139000|-0.02|0|持平
+高力(8996)|2.59|52000|0.13|0|持平
+信驊(5274)|2.40|6000|0.00|0|持平
+旺矽(6223)|2.25|18000|0.04|0|持平
+緯穎(6669)|2.16|33000|-0.02|0|持平
+大立光(3008)|1.87|11000|0.35|2000|加碼
+達發(6526)|1.87|51000|0.00|0|持平
+世芯-KY(3661)|1.46|9500|-0.69|-4000|減碼
+穩懋(3105)|1.36|59000|0.07|0|持平
+研華(2395)|1.11|33000|0.00|0|持平
+聯電(2303)|1.05|310000|-0.01|0|持平
+光寶科(2301)|1.02|111000|0.62|66000|加碼
+聯亞(3081)|1.00|18000|0.01|0|持平
+崇越(5434)|1.00|60000|-0.04|0|持平
+昇達科(3491)|0.95|16000|-0.05|0|持平
+貿聯-KY(3665)|0.67|14000|0.01|0|持平
+台燿(6274)|0.53|24000|0.53|24000|新增
+啟碁(6285)|0.53|50000|-0.02|0|持平
+中砂(1560)|0.48|20000|0.00|0|持平
+欣銓(3264)|0.36|60000|0.01|0|持平
+洋基工程(6691)|0.34|15000|-0.01|0|持平
+上銀(2049)|0.33|21000|-0.01|0|持平
+廣達(2382)|0.23|20000|-0.02|0|持平
+鴻海(2317)|0.01|1000|0.01|1000|新增`,
+
+      '00403A': `台積電(2330)|17.58|9000000|-0.51|0|持平
+聯發科(2454)|7.31|2180000|0.13|0|持平
+奇鋐(3017)|6.87|3000000|-0.06|0|持平
+健策(3653)|6.04|1200000|0.21|0|持平
+台光電(2383)|5.12|1620000|0.23|0|持平
+創意(3443)|5.11|845000|0.28|0|持平
+欣興(3037)|4.23|7620000|0.23|0|持平
+緯穎(6669)|3.85|2570956|-0.01|0|持平
+日月光投控(3711)|3.16|6650000|0.02|0|持平
+旺矽(6223)|2.86|1000000|0.06|0|持平
+智邦(2345)|2.70|1730000|0.19|110000|加碼
+南亞(1303)|2.27|13100000|0.03|0|持平
+高力(8996)|2.14|1880000|0.12|0|持平
+信驊(5274)|1.78|195500|0.00|0|持平
+大立光(3008)|1.75|450000|0.02|0|持平
+世芯-KY(3661)|1.41|400000|-0.04|0|持平
+國巨*(2327)|1.37|4400000|0.01|0|持平
+華通(2313)|1.08|6200000|0.13|500000|加碼
+鴻海(2317)|0.71|3400000|-0.01|0|持平
+國泰金(2882)|0.63|7300000|-0.01|0|持平
+中砂(1560)|0.60|1100000|0.01|0|持平
+中信金(2891)|0.60|11500000|0.07|1500000|加碼
+瑞昱(2379)|0.54|650000|-0.01|0|持平
+文曄(3036)|0.54|2700000|-0.03|0|持平
+致茂(2360)|0.43|500000|0.01|0|持平
+穎崴(6515)|0.43|170000|0.00|0|持平
+上銀(2049)|0.36|1000000|0.00|0|持平
+健鼎(3044)|0.32|700000|0.00|0|持平
+富邦金(2881)|0.23|2000000|0.00|0|持平
+富世達(6805)|0.19|160000|-0.18|-160000|減碼
+華城(1519)|0.12|200000|0.00|0|持平
+凱基金(2883)|0.11|4000000|0.00|0|持平
+川湖(2059)|0.10|17000|0.10|17000|新增
+元太(8069)|0.10|700000|0.00|0|持平
+嘉澤(3533)|0.08|50000|0.00|0|持平
+研華(2395)|0.06|80000|0.00|0|持平
+萬潤(6187)|0.06|100000|0.00|0|持平
+台達電(2308)|0.05|50000|0.05|50000|新增
+全新(2455)|0.05|200000|0.00|0|持平
+宜鼎(5289)|0.04|50000|0.00|0|持平
+長興(1717)|0.04|900000|0.00|0|持平
+穩懋(3105)|0.03|50000|0.01|0|持平
+世界(5347)|0.03|300000|0.00|0|持平
+群聯(8299)|0.02|10000|0.02|9000|加碼
+台塑化(6505)|0.02|300000|0.00|0|持平
+同欣電(6271)|0.02|100000|0.00|0|持平
+台表科(6278)|0.00|1000|0.00|0|持平
+聯電(2303)|0.00|1000|0.00|0|持平
+光寶科(2301)|0.00|1000|0.00|0|持平
+力成(6239)|0.00|1000|0.00|0|持平`,
+
+      '00406A': `臺指期貨202701(FITXN01.TF)|24.63|6360|0.66|260|加碼
+台積電(2330)|8.77|8279000|-0.29|0|持平
+聯發科(2454)|6.55|3595000|0.37|156000|加碼
+奇鋐(3017)|6.14|4939000|0.15|180000|加碼
+台光電(2383)|6.10|3550000|0.43|110000|加碼
+健策(3653)|4.67|1707000|0.15|0|持平
+日月光投控(3711)|4.61|17882000|0.25|950000|加碼
+創意(3443)|3.68|1120000|0.19|0|持平
+智邦(2345)|3.54|4177000|0.24|280000|加碼
+旺矽(6223)|3.34|2150000|0.44|250000|加碼
+台達電(2308)|2.56|4703000|0.18|300000|加碼
+南亞(1303)|2.27|24158000|0.11|1000000|加碼
+金像電(2368)|1.77|5603000|0.02|0|持平
+貿聯-KY(3665)|1.75|2935800|0.03|0|持平
+穩懋(3105)|1.73|6066000|0.08|0|持平
+川湖(2059)|1.59|496000|0.08|0|持平
+欣興(3037)|1.53|5078000|0.08|0|持平
+緯穎(6669)|1.11|1371711|-0.01|0|持平
+富世達(6805)|1.09|1643000|0.06|0|持平
+大立光(3008)|1.06|504000|0.00|0|持平
+力旺(3529)|1.04|527000|0.29|150000|加碼
+聯電(2303)|1.02|24368000|-0.01|0|持平
+華城(1519)|1.02|3057000|0.20|445000|加碼
+信驊(5274)|1.01|204000|0.19|39000|加碼
+藥華藥(6446)|0.95|1316000|-0.03|0|持平
+鴻海(2317)|0.92|8145000|0.19|1800000|加碼
+國泰金(2882)|0.79|16906000|-0.02|0|持平
+高力(8996)|0.75|1209000|0.04|0|持平
+富喬(1815)|0.72|16400000|0.10|2200000|加碼
+台化(1326)|0.72|22900000|0.01|0|持平
+大聯大(3702)|0.66|14500000|-0.05|0|持平
+和碩(4938)|0.64|13800000|0.00|0|持平
+穎崴(6515)|0.63|463000|0.00|0|持平
+世芯-KY(3661)|0.61|320000|-0.02|0|持平
+中砂(1560)|0.56|1888000|0.00|0|持平
+兆豐金(2886)|0.50|23630000|-0.02|0|持平
+精測(6510)|0.50|581000|0.00|0|持平
+元大金(2885)|0.49|16656000|0.00|0|持平
+鴻勁(7769)|0.47|374000|0.00|0|持平
+欣銓(3264)|0.46|6181000|0.01|0|持平
+台新新光金(2887)|0.45|28760000|-0.02|0|持平
+富邦金(2881)|0.39|6200000|0.00|0|持平
+研華(2395)|0.38|917000|0.00|0|持平
+聯茂(6213)|0.38|1821000|-0.01|0|持平
+玉山金(2884)|0.31|17036000|-0.01|0|持平
+廣達(2382)|0.30|2054000|-0.01|0|持平
+金居(8358)|0.28|2353000|0.01|0|持平
+啟碁(6285)|0.27|2077000|-0.01|0|持平
+大量(3167)|0.26|1051000|0.01|0|持平
+昇達科(3491)|0.24|330000|-0.02|0|持平`,
+
+      '00919': `國泰金(2882)|13.35|809798000|0.06|1000000|加碼
+富邦金(2881)|12.87|581940000|0.26|0|持平
+廣達(2382)|12.29|240912000|-0.23|1470000|加碼
+台新新光金(2887)|8.50|1536816000|0.01|6030000|加碼
+華碩(2357)|6.29|44535000|0.15|0|持平
+長榮(2603)|6.19|135634000|0.06|0|持平
+凱基金(2883)|5.39|1065456000|0.05|2000000|加碼
+文曄(3036)|3.34|87900000|-0.13|300000|加碼
+聯詠(3034)|2.89|36875000|0.06|0|持平
+和碩(4938)|2.76|169660000|0.08|0|持平
+技嘉(2376)|2.00|44000000|0.05|0|持平
+大聯大(3702)|1.96|122500000|-0.06|2500000|加碼
+中租-KY(5871)|1.70|101938000|0.01|0|持平
+創見(2451)|1.61|30480000|0.00|0|持平
+威剛(3260)|1.33|24264000|-0.08|0|持平
+遠東新(1402)|1.27|277652000|0.01|8000000|加碼
+聯強(2347)|1.24|95980000|0.05|4000000|加碼
+統一證(2855)|1.03|121810000|0.00|300000|加碼
+正新(2105)|0.98|200378000|-0.01|1000000|加碼
+可成(2474)|0.94|26920000|-0.02|0|持平
+遠雄(5522)|0.86|75689000|-0.03|0|持平
+聚陽(1477)|0.79|15910000|-0.02|0|持平
+國產(2504)|0.69|117699000|-0.01|0|持平
+台指期202701(FITXN01.TF)|0.67|492|-0.22|-172|減碼
+興富發(2542)|0.65|98480000|0.00|200000|加碼
+群光(2385)|0.65|36790000|0.01|0|持平
+至上(8112)|0.63|45522899|0.00|600000|加碼
+慧洋-KY(2637)|0.61|39390000|0.01|100000|加碼
+中工(2597)|0.60|17081000|0.00|30000|加碼
+華固(2548)|0.60|31140000|0.00|500000|加碼
+新普(6121)|0.56|10904000|0.00|350000|加碼
+裕民(2606)|0.55|46909000|0.00|200000|加碼
+富邦媒(8454)|0.51|12968000|0.04|0|持平
+復盛應用(6670)|0.48|9355000|0.00|60000|加碼
+豐泰(9910)|0.47|46250000|0.03|0|持平
+台汽電(8926)|0.45|44080000|0.01|1200000|加碼
+東陽(1319)|0.43|32903000|0.00|0|持平
+大成(1210)|0.42|45831000|0.00|100000|加碼
+裕融(9941)|0.41|34339800|0.01|100000|加碼
+中再保(2851)|0.40|46016000|0.00|1000000|加碼
+義隆(2458)|0.34|19396000|0.01|0|持平
+中信金(2891)|0.20|20000000|-0.10|-10000000|減碼
+瑞昱(2379)|0.06|400000|-0.03|-200000|減碼
+長榮航(2618)|0.05|6000000|-0.02|-3000000|減碼
+致伸(4915)|0|0|0|0|清倉
+長榮鋼(2211)|0|0|0|0|清倉
+來億-KY(6890)|0|0|0|0|清倉
+鈊象(3293)|0|0|0|0|清倉
+材料*-KY(4763)|0|0|0|0|清倉`,
+
+      '00929': `華碩(2357)|4.36|8357000|0.28|565000|加碼
+聯詠(3034)|3.93|13552000|-0.02|6000|加碼
+瑞昱(2379)|3.91|6565000|-0.13|-742000|減碼
+台灣大(3045)|3.57|43006000|-0.30|-3185000|減碼
+可成(2474)|3.32|24735000|-0.25|-1980000|減碼
+中華電(2412)|3.24|28609000|-0.39|-3372000|減碼
+聯強(2347)|2.85|58107000|-0.20|-3837000|減碼
+大聯大(3702)|2.57|40346000|0.05|322000|加碼
+遠傳(4904)|2.56|37802000|-0.48|-7229000|減碼
+廣達(2382)|2.52|12730000|-0.54|-2775000|減碼
+漢唐(2404)|2.41|3881000|0.16|157000|加碼
+台指期(FITXN01.TF)|2.34|460|-0.01|0|持平
+技嘉(2376)|2.31|13747000|0.33|1470000|加碼
+大立光(3008)|2.28|840000|0.30|70000|加碼
+亞翔(6139)|2.27|5657000|0.05|34000|加碼
+威剛(3260)|2.22|10101609|-0.37|-1359000|減碼
+旭隼(6409)|2.21|4245000|-0.24|-504000|減碼
+神達(3706)|2.19|47132500|-0.27|-1910000|減碼
+祥碩(5269)|2.08|2556000|-0.36|-164000|減碼
+緯創(3231)|2.05|20923000|-0.54|-5553000|減碼
+世界(5347)|2.05|27130000|0.34|4339000|加碼
+中美晶(5483)|1.99|19991000|0.10|566000|加碼
+崇越(5434)|1.97|7104000|-0.13|-829000|減碼
+洋基工程(6691)|1.97|5236400|-0.27|-582000|減碼
+信邦(3023)|1.96|9480000|-0.30|-1451000|減碼
+元太(8069)|1.95|19710000|0.29|2617000|加碼
+光寶科(2301)|1.89|13127000|0.50|3366000|加碼
+微星(2377)|1.86|22338000|-0.57|-6119000|減碼
+健鼎(3044)|1.67|5187000|-0.37|-1148000|減碼
+至上(8112)|1.47|27808004|0.00|-114000|減碼
+英業達(2356)|1.47|53978000|0.23|7673000|加碼
+新普(6121)|1.40|7011000|-0.09|-584000|減碼
+鴻海(2317)|1.40|9359000|-0.42|-2775000|減碼
+台表科(6278)|1.23|11837000|-0.34|-2970000|減碼
+群聯(8299)|1.23|1111000|1.23|1111000|新增
+精成科(6191)|1.14|22700000|-0.02|-994000|減碼
+聖暉*(5536)|1.13|2272000|0.16|232000|加碼
+佳世達(2352)|1.03|56593000|-0.07|-4194000|減碼
+牧德(3563)|0.98|2738000|-0.13|-203000|減碼
+義隆(2458)|0.92|14137000|-0.16|-1203000|減碼
+譜瑞-KY(4966)|0.92|3633000|-0.12|-402000|減碼
+禾伸堂(3090)|0.91|11318000|0.12|1222000|加碼
+原相(3227)|0.91|6671000|-0.01|-62000|減碼
+環球晶(6488)|0.88|2482000|0.88|2482000|新增
+可寧衛*(8422)|0.86|55143000|0.02|-740000|減碼
+聯電(2303)|0.80|14636000|-0.15|-2621000|減碼
+欣銓(3264)|0.76|8179000|-0.35|-3344000|減碼
+瀚宇博(5469)|0.76|16246000|-0.06|-1435000|減碼
+矽格(6257)|0.74|8750000|-0.34|-3675000|減碼
+新盛力/順達(3211)|0.72|7089000|-0.09|-1056000|減碼`,
+
+      '009816': `台積電(2330)|43.59|44441000|-0.62|68000|加碼
+聯發科(2454)|6.20|3680000|0.19|0|持平
+富邦金(2881)|3.89|67080000|0.04|120000|加碼
+中信金(2891)|3.38|128310000|0.02|120000|加碼
+鴻海(2317)|3.17|30171000|0.01|28000|加碼
+國泰金(2882)|2.79|64547000|-0.02|100000|加碼
+中華電(2412)|2.65|33555000|-0.01|48000|加碼
+台達電(2308)|2.59|5129000|0.08|12000|加碼
+日月光投控(3711)|1.93|8091000|0.04|6000|加碼
+長榮(2603)|1.67|13977000|-0.01|22000|加碼
+臺指期貨202701(FITXN01.TF)|1.61|450|0.00|0|持平
+永豐金(2890)|1.46|98911100|-0.04|0|持平
+台光電(2383)|1.26|795000|0.07|0|持平
+南亞(1303)|1.17|13424000|0.03|0|持平
+第一金(2892)|1.14|77069000|-0.03|0|持平
+統一(1216)|1.12|31746000|-0.03|30000|加碼
+聯電(2303)|1.11|28475000|0.02|31000|加碼
+華南金(2880)|1.11|66663880|-0.01|0|持平
+廣達(2382)|0.95|7108000|-0.04|0|持平
+智邦(2345)|0.95|1213000|0.02|0|持平
+奇鋐(3017)|0.94|813000|0.02|10000|加碼
+欣興(3037)|0.94|3373000|0.06|0|持平
+合庫金(5880)|0.86|77618175|-0.02|0|持平
+台新新光金(2887)|0.86|59269350|-0.01|0|持平
+元大金(2885)|0.86|32077320|0.00|30000|加碼
+玉山金(2884)|0.70|42112000|-0.02|0|持平
+國巨*(2327)|0.70|4503000|0.01|0|持平
+南亞科(2408)|0.69|5203000|0.03|0|持平
+健策(3653)|0.66|262000|0.04|5000|加碼
+緯穎(6669)|0.64|851524|0.01|0|持平
+創意(3443)|0.63|209000|0.04|0|持平
+華碩(2357)|0.63|1696000|0.01|0|持平
+藥華藥(6446)|0.59|888000|-0.01|0|持平
+緯創(3231)|0.55|8016000|0.00|0|持平
+兆豐金(2886)|0.55|28164000|-0.01|0|持平
+凱基金(2883)|0.54|40515000|0.00|30000|加碼
+光寶科(2301)|0.54|5096000|0.02|0|持平
+川湖(2059)|0.48|161000|0.04|0|持平
+研華(2395)|0.47|1215000|0.01|0|持平
+大立光(3008)|0.43|219000|0.01|0|持平
+致茂(2360)|0.39|917000|0.01|0|持平
+華邦電(2344)|0.36|7672000|0.01|6000|加碼
+台塑(1301)|0.35|12869000|0.00|14000|加碼
+台灣大(3045)|0.33|5655000|0.00|0|持平
+台化(1326)|0.31|10565000|0.01|12000|加碼
+鴻勁(7769)|0.30|252000|0.02|0|持平
+金像電(2368)|0.25|853000|0.01|3000|加碼
+臻鼎-KY(4958)|0.24|1936000|0.00|0|持平
+台塑化(6505)|0.20|5568000|0.01|8000|加碼
+景碩(3189)|0.14|789000|0.01|0|持平`,
+
+      '00988A': `SpaceX(SPCX.US)|9.24|665000|0.05|0|持平
+Anthropic(ANT.US)|8.11|585157|-0.08|0|持平
+Palantir Technologies(PLTR.US)|7.63|410000|0.03|0|持平
+Palo Alto(PANW.US)|7.20|160000|0.06|0|持平
+Netskope(NTSK.US)|6.17|1700000|0.11|0|持平
+Cloudflare(NET.US)|4.25|120000|0.01|0|持平
+Bloom Energy(BE.US)|4.04|210000|0.07|0|持平
+Applovin(APP.US)|3.95|88000|-0.01|0|持平
+Okta(OKTA.US)|3.95|190000|0.05|0|持平
+創意(3443)|3.94|240000|-0.23|0|持平
+CrowdStrike Holdings(CRWD.US)|3.03|130000|0.02|0|持平
+SHIFT(3697.JP)|2.89|4000000|0.03|0|持平
+Zscaler(ZS.US)|2.61|100145|0.03|0|持平
+Microsoft(MSFT.US)|2.50|60000|1.25|30000|加碼
+Amazon(AMZN.US)|2.46|100000|0.02|0|持平
+Snowflake(SNOW.US)|2.17|80000|0.04|0|持平
+Moderna(MRNA.US)|2.11|100000|-0.13|0|持平
+奇鋐(3017)|2.06|310000|0.12|0|持平
+日月光投控(3711)|2.03|1500000|-0.02|0|持平
+Meta(META.US)|1.97|30000|0.00|0|持平
+SailPoint(SAIL.US)|1.89|750000|0.02|0|持平
+Harmonic(6324.JP)|1.51|405000|0.47|130900|加碼
+聯發科(2454)|1.49|157000|0.00|0|持平
+Coherent(COHR.US)|1.46|64569|-0.02|0|持平
+AMD(AMD.US)|1.18|27000|0.02|0|持平
+Alphabet A(GOOGL.US)|1.15|44000|0.00|0|持平
+A10 Networks(ATEN.US)|0.67|160000|0.01|0|持平
+Cerebras(CBRS.US)|0.67|60000|-0.03|0|持平
+台光電(2383)|0.61|70000|0.00|0|持平
+Samsung Elec Mech(009150.KS)|0.56|9000|-0.57|-9000|減碼
+欣興(3037)|0.53|353000|0.00|0|持平
+BayCurrent(6532.JP)|0.51|60000|0.00|0|持平`,
+
+      '00990A': `Anthropic(ANT.US)|7.37|387800|-0.08|0|持平
+Meta(META.US)|6.99|77800|-0.02|0|持平
+Palantir Technologies(PLTR.US)|5.88|230642|0.01|0|持平
+Palo Alto(PANW.US)|5.82|94440|0.04|0|持平
+Cloudflare(NET.US)|5.82|119820|0.01|0|持平
+Alphabet A(GOOGL.US)|5.70|159480|-0.01|0|持平
+Applovin(APP.US)|4.99|81120|-0.02|0|持平
+CrowdStrike Holdings(CRWD.US)|4.70|147063|0.03|0|持平
+Bloom Energy(BE.US)|4.68|177407|0.07|0|持平
+Broadcom(AVGO.US)|4.22|84680|0.10|0|持平
+Amazon(AMZN.US)|4.02|118980|0.03|0|持平
+Arista Networks(ANET.US)|3.45|119300|-0.97|-34800|減碼
+台積電(2330)|3.04|385000|-0.50|-66000|減碼
+Roblox(RBLX.US)|2.70|279100|0.05|0|持平
+Shopify(SHOP.US)|2.67|123600|-0.05|0|持平
+Netskope(NTSK.US)|2.60|521700|0.05|0|持平
+Okta(OKTA.US)|2.53|88844|0.03|0|持平
+JFrog(FROG.US)|2.44|170308|-0.01|0|持平
+Microsoft(MSFT.US)|2.07|36160|0.01|0|持平
+Cisco(CSCO.US)|1.92|117996|0.00|0|持平
+F5(FFIV.US)|1.75|31640|0.01|0|持平
+Snowflake(SNOW.US)|1.59|42600|0.04|0|持平
+AMD(AMD.US)|1.08|18099|-0.68|-11880|減碼
+聯發科(2454)|1.05|81000|0.00|0|持平
+Unity Software(U.US)|1.02|154400|0.03|3300|加碼
+Zscaler(ZS.US)|1.01|28400|0.01|0|持平
+Harmonic(6324.JP)|0.84|163600|-0.01|0|持平
+高力(8996)|0.78|184000|-0.60|-122000|減碼
+Meiko Electronics(6787.JP)|0.55|69400|-0.01|0|持平
+創意(3443)|0.49|22000|-0.58|-23000|減碼
+Lumentum(LITE.US)|0.11|1444|0.00|0|持平
+Semtech(SMTC.US)|0|0|0|0|清倉`,
+
+      '00997A': `Meta(META.US)|5.75|21757|-0.01|0|持平
+Palantir Technologies(PLTR.US)|5.65|75335|0.48|6246|加碼
+Palo Alto(PANW.US)|5.24|28909|0.04|0|持平
+Apple(AAPL.US)|5.20|41772|0.01|0|持平
+Fortinet(FTNT.US)|4.75|64663|0.05|0|持平
+CrowdStrike Holdings(CRWD.US)|4.25|45209|0.03|0|持平
+Applovin(APP.US)|3.63|20061|-0.02|0|持平
+Arista Networks(ANET.US)|3.56|41873|0.03|0|持平
+Microsoft(MSFT.US)|3.35|19946|0.01|0|持平
+台積電(2330)|3.07|132000|0.03|0|持平
+NVIDIA(NVDA.US)|3.01|58576|0.02|0|持平
+Broadcom(AVGO.US)|3.00|20468|0.07|0|持平
+Alphabet A(GOOGL.US)|2.83|26903|0.00|0|持平
+Western Digital(WDC.US)|2.76|21282|-0.70|-5464|減碼
+Cisco(CSCO.US)|2.65|55328|0.00|0|持平
+SpaceX(SPCX.US)|2.17|38822|0.01|0|持平
+SharkNinja(SN.US)|2.04|22618|0.04|0|持平
+Cloudflare(NET.US)|2.00|14000|0.00|0|持平
+AMD(AMD.US)|1.95|11102|0.03|0|持平
+Monolithic Power(MPWR.US)|1.92|3666|0.03|0|持平
+Seagate(STX.US)|1.90|8652|-0.28|-1453|減碼
+Texas Instruments(TXN.US)|1.90|17765|0.02|0|持平
+Micron(MU.US)|1.76|6522|-0.02|0|持平
+Charles River(CRL.US)|1.60|12230|0.02|0|持平
+Amphenol(APH.US)|1.50|52516|0.02|0|持平
+GE Aerospace(GE.US)|1.42|10935|0.00|0|持平
+Unity Software(U.US)|1.30|66793|0.02|0|持平
+Dell(DELL.US)|1.29|9945|-0.03|0|持平
+KLA(KLAC.US)|1.26|24570|0.04|0|持平
+Parker Hannifin(PH.US)|1.15|3321|0.01|0|持平
+Johnson Controls(JCI.US)|1.13|21950|0.01|0|持平
+Samsung Elec Mech(009150.KS)|1.12|4500|-0.02|0|持平
+JFrog(FROG.US)|1.10|26000|0.00|0|持平
+Sandisk(SNDK.US)|1.02|31945|0.02|0|持平
+Zeta(ZETA.US)|0.96|72413|-0.01|0|持平
+Vertiv(VRT.US)|0.82|12136|0.01|0|持平
+Cadence(CDNS.US)|0.79|7874|0.00|0|持平
+Shopify(SHOP.US)|0.70|11000|-0.01|0|持平
+Marvell(MRVL.US)|0.64|10939|0.01|0|持平
+Lam Research(LRCX.US)|0.59|8744|-0.04|-975|減碼
+QUALCOMM(QCOM.US)|0.50|8346|0.01|0|持平`,
+
+      '00412A': `台積電(2330)|9.80|290000|0.08|0|持平
+健策(3653)|4.43|54236|0.60|5000|加碼
+Advantest(6857.JP)|4.26|50000|-0.13|0|持平
+創意(3443)|4.13|43000|-0.25|0|持平
+奇鋐(3017)|3.14|81000|0.16|0|持平
+聯發科(2454)|3.05|55000|-0.01|0|持平
+力旺(3529)|3.05|50000|0.56|7000|加碼
+Broadcom(AVGO.US)|2.77|13000|0.07|0|持平
+SUMCO(3436.JP)|2.68|360100|-0.05|0|持平
+WUS Printed Circuit Kunshan|2.58|484700|-0.02|0|持平
+SK hynix(000660.KS)|2.53|5683|-0.09|0|持平
+大立光(3008)|2.52|39000|0.13|0|持平
+SAMSUNG ELEC(005930.KS)|2.18|31047|-0.05|0|持平
+AMD(AMD.US)|2.14|8380|0.03|0|持平
+Intel(INTC.US)|2.09|67800|0.07|0|持平
+智邦(2345)|2.03|78000|0.07|0|持平
+世芯-KY(3661)|2.00|32890|-0.14|0|持平
+台達電(2308)|1.82|109000|0.04|0|持平
+高力(8996)|1.76|97000|-0.10|0|持平
+Lumentum(LITE.US)|1.63|4900|0.01|0|持平
+Marvell(MRVL.US)|1.62|19000|0.03|0|持平
+聚和/勝高(1347)|1.61|377000|-0.09|0|持平
+日月光投控(3711)|1.59|200000|-0.18|-20000|減碼
+玉晶光(3406)|1.58|150000|0.04|0|持平
+Cisco(CSCO.US)|1.43|20600|0.30|4300|加碼
+啟碁(6285)|1.42|341000|-0.08|0|持平
+IBIDEN(4062.JP)|1.18|67000|-0.03|0|持平
+Renesas(6723.JP)|1.16|144800|-0.03|0|持平
+NVIDIA(NVDA.US)|1.11|14800|0.01|0|持平
+SpaceX(SPCX.US)|1.09|13400|0.70|8600|加碼
+信驊(5274)|1.07|7000|0.00|0|持平
+HOYA(7741.JP)|1.04|13000|0.00|0|持平
+Texas Instruments(TXN.US)|0.99|6400|0.01|0|持平
+緯創(3231)|0.96|411000|0.01|0|持平
+Tokyo Electron(8035.JP)|0.89|34400|-0.02|0|持平
+Resonac(4004.JP)|0.88|19000|-0.02|0|持平
+Semtech(SMTC.US)|0.85|14700|-0.01|0|持平
+Murata Mfg.(6981.JP)|0.84|50000|-0.02|0|持平
+SiTime(SITM.US)|0.82|9840|0.01|0|持平
+旺矽(6223)|0.80|17000|-0.04|-1000|減碼
+矽力*-KY(6415)|0.70|143000|-0.13|-21000|減碼
+川湖(2059)|0.66|7000|0.02|-275|減碼
+緯穎(6669)|0.58|23000|-0.06|-1000|減碼
+Anthropic(ANT.US)|0.50|6100|0.00|0|持平
+Lattice(LSCC.US)|0.48|5100|-0.01|0|持平
+穩懋(3105)|0.47|56000|-0.01|0|持平
+華通(2313)|0.46|165000|0.18|64000|加碼
+Furukawa Electric(5801.JP)|0.43|67000|-0.01|0|持平
+萬潤(6187)|0.19|20000|0.00|0|持平
+致茂(2360)|0|0|0|0|清倉`,
+
+      '009828': `NITTO DENKO(6988.JP)|11.43|1649400|0.05|4000|加碼
+欣興(3037)|9.52|1806600|0.01|5000|加碼
+台光電(2383)|9.13|300700|-0.03|1000|加碼
+IBIDEN(4062.JP)|8.92|843200|-0.17|2400|加碼
+JX Advanced Metals(5016.JP)|5.36|1452000|0.04|4100|加碼
+健鼎(3044)|4.88|1065000|0.06|3000|加碼
+金像電(2368)|4.87|847000|0.01|2000|加碼
+臻鼎-KY(4958)|4.79|1943000|0.00|3000|加碼
+華通(2313)|4.21|2519000|-0.01|7000|加碼
+Mitsui Kinzoku(5706.JP)|3.22|1356300|-0.02|3800|加碼
+Doosan(000150.KS)|3.13|20200|0.00|0|持平
+台燿(6274)|2.99|615000|-0.02|0|持平
+景碩(3189)|2.65|780000|0.03|2000|加碼
+南電(8046)|2.61|603000|0.01|2000|加碼
+DOWA HOLDINGS(5714.JP)|2.25|147700|0.02|400|加碼
+ISUPETASYS(007660.KS)|2.22|131800|-0.04|400|加碼
+聯茂(6213)|2.06|527800|0.06|5000|加碼
+Meiko Electronics(6787.JP)|2.01|98200|-0.02|300|加碼
+TAIYO HOLDINGS(4626.JP)|1.74|197000|0.01|600|加碼
+Nittobo(3110.JP)|1.66|380500|0.00|1100|加碼
+DAEDUCK ELEC(353200.KS)|1.50|81900|-0.01|200|加碼
+SIMMTECH(222800.KS)|1.42|61200|-0.01|200|加碼
+台玻(1802)|1.18|2485000|0.01|7000|加碼
+金居(8358)|1.03|489000|0.00|1000|加碼
+富喬(1815)|0.92|1143950|-0.01|3000|加碼
+台表科(6278)|0.89|599000|-0.01|2000|加碼
+C. Uyemura(4966.JP)|0.82|27300|0.00|100|加碼
+弘塑(3131)|0.50|48500|0.01|1000|加碼
+精成科(6191)|0.49|692000|0.02|2000|加碼
+台虹(8039)|0.46|407000|0.00|1000|加碼`,
+
+      '00965': `NEC(6701.JP)|7.75|545600|0.01|-3300|減碼
+Palantir Technologies(PLTR.US)|7.27|89626|-0.03|-534|減碼
+Palo Alto(PANW.US)|6.60|33627|0.01|-200|減碼
+GE Aerospace(GE.US)|6.07|43089|0.00|-261|減碼
+Mitsubishi Heavy(7011.JP)|4.88|588100|-0.03|-3600|減碼
+台積電(2330)|4.66|185000|0.02|-1000|減碼
+RTX(RTX.US)|4.59|55617|-0.01|-337|減碼
+Mitsubishi Electric(6503.JP)|4.36|341400|-0.04|-2000|減碼
+HANWHA AEROSPACE(012450.KS)|3.88|18025|-0.01|-108|減碼
+NVIDIA(NVDA.US)|3.66|65785|0.01|-392|減碼
+IHI(7013.JP)|3.28|498300|-0.07|-3000|減碼
+Analog Devices(ADI.US)|2.83|19872|0.04|-119|減碼
+HD HYUNDAI HEAVY(329180.KS)|2.41|30379|-0.07|-181|減碼
+Lockheed Martin(LMT.US)|2.33|9522|0.00|-58|減碼
+Eaton(ETN.US)|2.11|16002|0.01|-95|減碼
+ROLLS-ROYCE HOLDINGS|2.10|279407|0.02|0|持平
+Boeing(BA.US)|2.06|32486|0.00|-193|減碼
+AIRBUS SE|1.97|22419|0.00|-135|減碼
+Parker Hannifin(PH.US)|1.96|5208|0.01|-31|減碼
+Kawasaki Heavy(7012.JP)|1.84|386400|0.01|-2300|減碼
+SAMSUNG HVY IND(010140.KS)|1.79|404059|-0.08|-2409|減碼
+HANWHA SYSTEMS(272210.KS)|1.78|86744|-0.02|-517|減碼
+General Dynamics(GD.US)|1.67|11169|0.00|-68|減碼
+SAFRAN SA|1.65|11910|0.00|-72|減碼
+Howmet Aerospace(HWM.US)|1.62|16524|0.00|-101|減碼
+小S&P500期貨202703|1.47|10|0.01|0|持平
+Korea Aerospace(047810.KS)|1.39|44757|-0.03|-267|減碼
+Northrop Grumman(NOC.US)|1.34|5866|0.00|-36|減碼
+LIG Defense&Aerospace(079550.KS)|1.27|10102|0.00|-60|減碼
+Honeywell(HON.US)|1.21|13085|0.01|-79|減碼
+TransDigm Group(TDG.US)|1.18|2310|0.01|-14|減碼
+Hyundai-Rotem(064350.KS)|1.04|50114|-0.03|-299|減碼
+BAE SYSTEMS PLC|0.92|84562|0.01|0|持平
+AMETEK(AME.US)|0.90|9446|0.01|-56|減碼
+日經225(OSE)202703|0.72|5|-0.01|0|持平
+RHEINMETALL AG|0.69|1928|0.03|-11|減碼
+Rocket Lab(RKLB.US)|0.51|23855|-0.02|-142|減碼
+VENTIA SERVICES|0.46|340195|0.00|0|持平
+長榮航太(2645)|0.34|172000|-0.01|-2000|減碼
+漢翔(2634)|0.28|433000|-0.01|-3000|減碼
+CACI International(CACI.US)|0.25|911|0.00|-5|減碼
+Poongsan(103140.KS)|0.20|12868|-0.01|-77|減碼
+ELECTRO OPTIC SYSTEMS|0.19|97785|0.00|0|持平
+WooriTG Inc.(032820.KS)|0.19|78794|0.00|-470|減碼
+DRONESHIELD LTD|0.17|426446|0.00|0|持平
+Astroscale(186A.JP)|0.15|62500|0.00|-300|減碼
+AST SpaceMobile(ASTS.US)|0.13|12312|0.00|-73|減碼
+QPS Holdings(464A.JP)|0.09|25700|0.01|-200|減碼
+STX Engine(077970.KS)|0.08|18435|0.00|-110|減碼
+EXOSENS SAS|0.06|1939|0.00|-12|減碼`,
+
+      '00646': `Apple(AAPL.US)|7.67|347229|-0.03|4306|加碼
+Microsoft(MSFT.US)|5.29|177440|-0.02|2200|加碼
+NVIDIA(NVDA.US)|5.25|575840|0.01|7140|加碼
+Amazon(AMZN.US)|4.14|235114|0.00|2916|加碼
+Broadcom(AVGO.US)|2.96|114060|0.05|1414|加碼
+Alphabet A(GOOGL.US)|2.62|140687|-0.02|1745|加碼
+Meta(META.US)|2.48|52912|-0.02|656|加碼
+Alphabet C(GOOG.US)|2.11|114641|-0.02|1422|加碼
+小S&P500期貨202703|1.90|79|-0.02|0|持平
+Berkshire B(BRK.B.US)|1.67|44164|0.00|548|加碼
+Tesla(TSLA.US)|1.67|67406|-0.03|836|加碼
+Eli Lilly(LLY.US)|1.65|19106|0.00|237|加碼
+Micron(MU.US)|1.30|27034|-0.02|335|加碼
+JPMorgan Chase(JPM.US)|1.27|63453|0.00|787|加碼
+AMD(AMD.US)|1.22|39188|0.01|486|加碼
+Visa(V.US)|1.18|41204|0.00|511|加碼
+ExxonMobil(XOM.US)|1.01|97468|0.01|1209|加碼
+Johnson & Johnson(JNJ.US)|0.96|57520|0.01|714|加碼
+Walmart(WMT.US)|0.85|106158|0.00|1317|加碼
+Mastercard(MA.US)|0.84|19214|0.00|239|加碼
+AbbVie(ABBV.US)|0.80|42235|0.01|524|加碼
+Cisco(CSCO.US)|0.80|94069|0.00|1166|加碼
+Palantir Technologies(PLTR.US)|0.73|55116|-0.01|684|加碼
+Costco(COST.US)|0.72|10588|0.01|131|加碼
+Chevron(CVX.US)|0.64|46961|0.01|582|加碼
+Palo Alto(PANW.US)|0.63|19564|0.00|243|加碼
+Procter & Gamble(PG.US)|0.62|55381|-0.01|687|加碼
+GE Aerospace(GE.US)|0.57|24691|0.00|306|加碼
+Coca-Cola(KO.US)|0.56|92510|0.00|1147|加碼
+Merck(MRK.US)|0.52|58904|0.00|730|加碼
+Home Depot(HD.US)|0.51|23839|0.00|296|加碼
+UnitedHealth(UNH.US)|0.49|21409|0.01|265|加碼
+Bank of America(BAC.US)|0.47|153331|0.00|1901|加碼
+Philip Morris(PM.US)|0.44|37242|0.00|462|加碼
+RTX(RTX.US)|0.44|32243|0.00|400|加碼
+Netflix(NFLX.US)|0.41|98116|0.00|1217|加碼
+Texas Instruments(TXN.US)|0.41|21833|0.00|270|加碼
+Thermo Fisher(TMO.US)|0.41|8853|0.00|110|加碼
+CrowdStrike(CRWD.US)|0.41|24518|0.00|304|加碼
+Caterpillar(CAT.US)|0.41|10934|0.00|136|加碼
+IBM(IBM.US)|0.41|22583|0.00|281|加碼
+Intel(INTC.US)|0.40|106106|0.01|0|持平
+Amgen(AMGN.US)|0.39|12924|-0.01|160|加碼
+Arista Networks(ANET.US)|0.38|25056|0.00|311|加碼
+Applied Materials(AMAT.US)|0.37|18962|0.01|235|加碼
+Wells Fargo(WFC.US)|0.37|71726|0.00|890|加碼
+Oracle(ORCL.US)|0.36|46931|0.00|582|加碼
+Linde(LIN.US)|0.36|10969|0.00|136|加碼
+Lam Research(LRCX.US)|0.36|29847|0.02|370|加碼
+Disney(DIS.US)|0.36|41257|0.00|512|加碼`,
+
+      '00662': `Apple(AAPL.US)|7.44|780977|-0.02|0|持平
+Microsoft(MSFT.US)|5.13|399093|-0.02|0|持平
+NVIDIA(NVDA.US)|5.09|1295164|0.02|0|持平
+Amazon(AMZN.US)|4.42|581111|0.01|0|持平
+Broadcom(AVGO.US)|4.30|383367|0.07|0|持平
+Meta(META.US)|3.60|177843|-0.03|0|持平
+SpaceX(SPCX.US)|3.50|816838|-0.01|0|持平
+AMD(AMD.US)|3.45|257088|0.03|0|持平
+Tesla(TSLA.US)|3.40|317446|-0.06|0|持平
+Micron(MU.US)|3.38|163164|-0.05|0|持平
+Walmart(WMT.US)|2.99|866403|0.00|0|持平
+Anthropic(ANT.US)|2.87|671996|-0.05|0|持平
+Alphabet A(GOOGL.US)|2.55|316428|-0.02|0|持平
+Alphabet C(GOOG.US)|2.38|299822|-0.02|0|持平
+Cisco(CSCO.US)|2.24|612397|-0.01|0|持平
+Palantir(PLTR.US)|2.05|358308|-0.01|0|持平
+Costco(COST.US)|2.01|68833|0.01|0|持平
+Palo Alto(PANW.US)|1.77|127533|0.00|0|持平
+Intel(INTC.US)|1.34|825601|0.04|0|持平
+Texas Instruments(TXN.US)|1.16|141936|0.01|0|持平
+CrowdStrike(CRWD.US)|1.15|160087|0.00|0|持平
+Netflix(NFLX.US)|1.14|637852|-0.01|0|持平
+Amgen(AMGN.US)|1.11|84022|0.00|0|持平
+小那斯達克100期貨2027/03|1.09|70|0.00|0|持平
+Applied Materials(AMAT.US)|1.04|123273|0.03|0|持平
+Linde(LIN.US)|1.01|71311|0.01|0|持平
+Lam Research(LRCX.US)|1.00|194039|0.04|0|持平
+Shopify(SHOP.US)|0.91|187713|-0.02|0|持平
+Gilead Sciences(GILD.US)|0.88|192667|0.01|0|持平
+PepsiCo(PEP.US)|0.84|214123|0.00|0|持平
+KLA(KLAC.US)|0.80|202394|0.02|0|持平
+T-Mobile US(TMUS.US)|0.78|164544|-0.01|0|持平
+QUALCOMM(QCOM.US)|0.76|166207|0.00|0|持平
+Analog Devices(ADI.US)|0.75|74976|0.01|0|持平
+Intuitive Surgical(ISRG.US)|0.65|53846|0.00|0|持平
+Applovin(APP.US)|0.65|46796|-0.01|0|持平
+Fortinet(FTNT.US)|0.64|114125|0.00|0|持平
+Marvell(MRVL.US)|0.61|136381|0.01|0|持平
+Seagate(STX.US)|0.60|35661|0.01|0|持平
+Western Digital(WDC.US)|0.58|58146|0.00|0|持平
+Vertex(VRTX.US)|0.57|39388|0.00|0|持平
+ASML(ASML.US)|0.56|14282|0.02|0|持平
+ADP(ADP.US)|0.54|61320|0.00|0|持平
+Starbucks(SBUX.US)|0.53|177095|0.01|0|持平
+Booking(BKNG.US)|0.49|115522|0.00|0|持平
+Regeneron(REGN.US)|0.46|15786|0.00|0|持平
+Marriott(MAR.US)|0.45|39999|0.00|0|持平
+Sandisk(SNDK.US)|0.44|181949|0.00|0|持平
+Comcast(CMCSA.US)|0.42|550125|0.00|0|持平
+Constellation(CEG.US)|0.42|54617|-0.01|0|持平`,
+
+      '00910': `Satrec Initiative(099320.KS)|5.29|116406|0.03|0|持平
+Avio SpA|5.14|182307|0.08|0|持平
+Telesat Corp|4.81|143789|0.08|0|持平
+INTELLIAN TECH(189300.KS)|4.55|135068|0.21|0|持平
+EchoStar(ECHO.US)|4.49|72068|-0.06|0|持平
+Crane(CR.US)|4.39|30403|0.05|0|持平
+MDA Space Ltd|4.34|215702|0.07|0|持平
+Globalstar(GSAT.US)|4.17|76390|0.06|0|持平
+SpaceX(SPCX.US)|4.17|43354|0.04|0|持平
+Gogo(GOGO.US)|3.85|2472055|-0.08|0|持平
+SKY Perfect JSAT(9412.JP)|3.82|479828|-0.04|0|持平
+OHB SE|3.81|26618|0.03|0|持平
+ROLLS-ROYCE|3.58|300168|0.05|0|持平
+Firefly Aerospace(FLY.US)|3.53|294961|-0.08|0|持平
+NOK Group(641A.JP)|3.50|331221|0.03|0|持平
+Viasat(VSAT.US)|3.45|92605|-0.01|0|持平
+Rocket Lab(RKLB.US)|3.29|97459|-0.08|0|持平
+Park Aerospace(PKE.US)|2.94|192010|0.02|0|持平
+BlackSky(BKSY.US)|2.85|269679|-0.09|0|持平
+Voyager Tech(VOYG.US)|2.55|185238|-0.07|0|持平
+Applied Aerospace(AADX.US)|2.50|471937|0.02|0|持平
+Spire Global(SPIR.US)|2.39|469448|0.05|0|持平
+Planet(PL.US)|2.37|313832|-0.05|0|持平
+Redwire(RDW.US)|2.23|582204|-0.03|0|持平
+Satellogic(SATL.US)|2.10|1279173|-0.03|0|持平
+全新(2455)|2.02|414000|-0.03|0|持平
+Gilat Satellite(GILT.US)|1.94|629250|-0.04|0|持平
+AST SpaceMobile(ASTS.US)|1.74|105407|-0.06|0|持平
+York Space Systems(YSS.US)|1.67|685321|-0.07|0|持平
+Virgin Galactic(SPCE.US)|1.49|2133411|0.00|0|持平
+那斯達克100期貨202703|0.05|2|0.03|1|加碼
+標普500期貨202703|0.03|1|-0.02|-1|減碼
+道瓊期貨202703|0.02|1|-0.03|-1|減碼`,
+
+      '00685L': `台指期202701(FITXN01.TF)|200.22|24301|0.32|700|加碼`,
+
+      '00631L': `臺指期貨202701(FITXN01.TF)|151.04|53900|1.98|1700|加碼
+台積電(2330)|33.61|43800000|-1.30|0|持平
+台積電期貨202701(FICDFN01.TF)|8.75|5650|-0.29|0|持平
+台灣50ETF股票期貨202701|6.55|20000|-0.16|0|持平`,
+
+      '00407A': `台積電(2330)|13.27|1122000|-0.49|0|持平
+聯發科(2454)|7.72|380000|0.08|0|持平
+台光電(2383)|6.57|343000|0.25|0|持平
+奇鋐(3017)|6.47|466000|-0.09|0|持平
+智邦(2345)|5.24|554000|0.00|0|持平
+健策(3653)|4.85|159000|0.14|0|持平
+創意(3443)|4.80|131000|0.24|0|持平
+日月光投控(3711)|4.14|1439000|0.00|0|持平
+欣興(3037)|3.93|1170000|0.19|0|持平
+台達電(2308)|2.32|381000|0.02|0|持平
+世芯-KY(3661)|2.24|105000|-0.07|0|持平
+貿聯-KY(3665)|1.96|294000|0.04|0|持平
+信驊(5274)|1.87|33900|-0.01|0|持平
+高力(8996)|1.84|268000|0.08|0|持平
+旺矽(6223)|1.82|105000|0.03|0|持平
+南亞(1303)|1.65|1567000|0.01|0|持平
+大立光(3008)|1.62|69000|0.38|16000|加碼
+光寶科(2301)|1.51|1189000|0.03|0|持平
+力旺(3529)|1.50|68000|0.00|0|持平
+萬海(2615)|1.21|2072000|-0.03|0|持平
+聯亞(3081)|1.21|157000|0.01|0|持平
+嘉澤(3533)|1.03|107000|-0.04|0|持平
+緯創(3231)|0.98|1178000|-0.02|0|持平
+華通(2313)|0.90|860000|0.03|0|持平
+鈊象(3293)|0.86|191000|-0.02|0|持平
+緯穎(6669)|0.86|94644|-0.01|0|持平
+金像電(2368)|0.85|242000|0.01|0|持平
+中砂(1560)|0.82|249000|0.00|0|持平
+玉晶光(3406)|0.80|206000|0.01|0|持平
+川湖(2059)|0.75|21000|0.04|0|持平
+儒鴻(1476)|0.70|339000|-0.04|0|持平
+長榮航(2618)|0.65|2566000|-0.03|0|持平
+昇達科(3491)|0.64|78000|-0.04|0|持平
+穩懋(3105)|0.61|190000|0.03|0|持平
+致茂(2360)|0.56|108000|0.01|0|持平
+藥華藥(6446)|0.53|66000|-0.02|0|持平
+創見(2451)|0.47|282000|-0.02|0|持平
+聯電(2303)|0.42|900000|0.00|0|持平
+健鼎(3044)|0.41|149000|0.00|0|持平
+國巨*(2327)|0.41|218000|0.00|0|持平
+瑞昱(2379)|0.39|78000|-0.01|0|持平
+萬潤(6187)|0.39|109000|0.01|0|持平
+富世達(6805)|0.38|51000|0.02|0|持平
+南亞科(2408)|0.37|230000|0.01|0|持平
+群聯(8299)|0.35|35000|0.02|0|持平
+威剛(3260)|0.34|197828|-0.04|0|持平
+精測(6510)|0.31|32000|0.00|0|持平
+崇越(5434)|0.21|91000|-0.01|0|持平
+愛普*(6531)|0.19|79000|0.00|0|持平
+南電(8046)|0.15|53000|0.01|0|持平`,
+
+      '00400A': `台積電(2330)|11.06|1378000|-0.35|0|持平
+聯發科(2454)|8.33|604000|0.13|0|持平
+台光電(2383)|6.07|467000|0.26|0|持平
+奇鋐(3017)|5.48|582000|-0.05|0|持平
+健策(3653)|5.34|258000|0.18|0|持平
+健鼎(3044)|4.66|2489000|-0.01|0|持平
+川湖(2059)|4.46|184000|0.24|0|持平
+世芯-KY(3661)|3.93|272000|-0.12|0|持平
+智邦(2345)|3.19|498000|0.01|0|持平
+力旺(3529)|3.05|204000|0.00|0|持平
+信驊(5274)|2.86|76400|-0.01|0|持平
+貿聯-KY(3665)|2.78|616000|0.06|0|持平
+金像電(2368)|2.53|1054000|0.05|0|持平
+創意(3443)|2.06|83000|0.11|0|持平
+文曄(3036)|1.80|2208000|-0.13|0|持平
+旺矽(6223)|1.70|145000|0.03|0|持平
+欣興(3037)|1.60|700000|0.09|0|持平
+日月光投控(3711)|1.51|773000|0.01|0|持平
+台達電(2308)|1.46|355000|0.01|0|持平
+京元電子(2449)|1.20|1864000|0.03|0|持平
+頎邦(6147)|1.16|2322000|0.02|0|持平
+光寶科(2301)|1.15|1335000|0.03|0|持平
+緯穎(6669)|1.11|180000|0.00|0|持平
+信邦(3023)|1.09|900000|0.00|0|持平
+萬潤(6187)|1.08|449000|0.03|0|持平
+大立光(3008)|1.07|67000|0.01|0|持平
+鴻海(2317)|1.07|1249000|-0.02|0|持平
+世界(5347)|1.03|2284000|0.02|0|持平
+瑞昱(2379)|0.96|281000|-0.02|0|持平
+嘉澤(3533)|0.94|145000|-0.04|0|持平
+緯創(3231)|0.91|1614000|-0.01|0|持平
+中信金(2891)|0.86|4012000|-0.01|0|持平
+華通(2313)|0.79|1107336|0.03|0|持平
+聖暉*(5536)|0.74|251000|0.40|133000|加碼
+研華(2395)|0.73|231000|0.00|0|持平
+智易(3596)|0.69|875000|-0.04|0|持平
+永豐金(2890)|0.66|5484000|-0.03|0|持平
+富邦金(2881)|0.62|1314000|-0.01|0|持平
+聚陽(1477)|0.62|581000|-0.04|0|持平
+Fujishoji(6257.JP)|0.62|1249000|0.00|0|持平
+穎崴(6515)|0.59|57000|0.00|0|持平
+大聯大(3702)|0.58|1699000|-0.05|0|持平
+新普(6121)|0.45|410000|-0.03|0|持平
+鈊象(3293)|0.41|133000|0.00|0|持平
+景碩(3189)|0.40|274000|0.02|0|持平
+裕民(2606)|0.36|1441000|-0.02|0|持平
+崇越(5434)|0.35|222000|-0.01|0|持平
+同欣電(6271)|0.26|340000|0.00|0|持平
+台表科(6278)|0.19|321000|0.00|0|持平
+欣銓(3264)|0.11|191000|0.01|0|持平`,
+
+      '00995A': `台積電(2330)|9.18|145000|-0.31|0|持平
+聯發科(2454)|7.59|70000|0.08|0|持平
+奇鋐(3017)|5.93|80000|-0.09|0|持平
+健策(3653)|5.37|33000|0.15|0|持平
+台光電(2383)|5.22|51000|0.20|0|持平
+日月光投控(3711)|5.07|330000|-0.01|0|持平
+創意(3443)|3.52|18000|0.17|0|持平
+台達電(2308)|3.15|97000|0.02|0|持平
+大立光(3008)|3.14|25000|0.13|1000|加碼
+信驊(5274)|2.89|9800|-0.02|0|持平
+智邦(2345)|2.52|50000|-0.01|0|持平
+欣興(3037)|2.48|138000|0.12|0|持平
+緯穎(6669)|2.43|50260|-0.03|0|持平
+達發(6526)|2.19|81000|-0.01|0|持平
+旺矽(6223)|2.13|23000|0.03|0|持平
+同欣電(6271)|2.11|346000|0.02|0|持平
+華城(1519)|2.08|105000|0.48|20000|加碼
+啟碁(6285)|1.99|255000|-0.07|0|持平
+世芯-KY(3661)|1.93|17000|-0.07|0|持平
+穩懋(3105)|1.87|110000|0.20|7000|加碼
+鴻海(2317)|1.77|262000|-0.03|0|持平
+藥華藥(6446)|1.77|41000|-0.06|0|持平
+高力(8996)|1.73|47000|0.08|0|持平
+貿聯-KY(3665)|1.60|45000|0.03|0|持平
+華碩(2357)|1.57|66000|-0.02|0|持平
+金像電(2368)|1.43|76000|0.01|0|持平
+中砂(1560)|1.35|77000|-0.01|0|持平
+川湖(2059)|1.33|7000|0.60|3000|加碼
+欣銓(3264)|1.11|252000|0.02|0|持平
+京元電子(2449)|1.04|206000|0.02|0|持平
+頎邦(6147)|1.03|263000|0.01|0|持平
+洋基工程(6691)|1.01|60000|-0.53|-29000|減碼
+廣達(2382)|0.97|112000|-0.05|0|持平
+統一(1216)|0.93|410000|-0.04|0|持平
+元大金(2885)|0.86|492720|-0.01|0|持平
+台化(1326)|0.75|400000|0.01|0|持平
+聯茂(6213)|0.63|50000|0.00|0|持平
+大聯大(3702)|0.56|207000|-0.05|0|持平
+力旺(3529)|0.35|3000|0.00|0|持平
+全新(2455)|0.21|25000|0.01|0|持平
+中華化(1727)|0.21|130000|0.00|0|持平
+中華電(2412)|0.21|42000|-0.01|0|持平
+南電(8046)|0.10|7000|0.00|0|持平
+富世達(6805)|0.08|2000|0.04|1000|加碼
+光聖(6442)|0.03|1000|0.00|0|持平
+台燿(6274)|0.02|1000|0.00|0|持平
+宜鼎(5289)|0.01|438|0.00|0|持平
+上品(4770)|0.01|1000|-0.25|-34000|減碼
+健鼎(3044)|0.01|1000|-0.14|-9000|減碼
+聯電(2303)|0.00|1000|-0.41|-163000|減碼`,
+
+      '00984A': `創意(3443)|3.86|50000|0.22|0|持平
+聯發科(2454)|3.47|81000|0.07|0|持平
+長榮(2603)|3.04|1001000|-0.05|0|持平
+台積電(2330)|2.87|115000|-0.07|0|持平
+長榮航(2618)|2.83|5287000|-0.10|0|持平
+台塑化(6505)|2.71|2983000|0.07|0|持平
+日月光投控(3711)|2.62|432000|0.02|0|持平
+中鼎(9933)|2.36|3481000|-0.06|0|持平
+南亞(1303)|2.35|1063000|0.03|0|持平
+台化(1326)|2.28|3095000|0.05|0|持平
+台指期2027/01|2.05|23|-0.02|0|持平
+大榮(8415)|2.01|3379000|-0.08|0|持平
+健策(3653)|1.99|31000|0.07|0|持平
+中砂(1560)|1.85|267000|0.01|0|持平
+同欣電(6271)|1.72|712000|0.04|0|持平
+藥華藥(6446)|1.67|98424|-0.05|0|持平
+陽明(2609)|1.67|2352000|-0.03|0|持平
+健鼎(3044)|1.66|286000|0.00|0|持平
+東鋼(2006)|1.66|1601000|-0.08|0|持平
+鈊象(3293)|1.53|161000|-0.02|0|持平
+奇鋐(3017)|1.49|51000|-0.01|0|持平
+復盛應用(6670)|1.46|429000|-0.04|0|持平
+中華電(2412)|1.43|714000|-0.03|0|持平
+台玻(1802)|1.42|2347000|0.01|0|持平
+富邦金(2881)|1.37|931000|-0.01|0|持平
+國泰金(2882)|1.33|1213000|-0.03|0|持平
+大銀微系統(4576)|1.32|377000|0.01|0|持平
+騰輝電子-KY(6672)|1.29|343000|0.02|0|持平
+元大金(2885)|1.21|1765880|-0.01|0|持平
+中信金(2891)|1.19|1778000|-0.01|0|持平
+盟立(2464)|1.16|496000|0.00|0|持平
+漢唐(2404)|1.14|104000|-0.02|0|持平
+精誠(6214)|1.03|409000|-0.03|0|持平
+大一(8099)|1.02|447000|0.06|0|持平
+台光電(2383)|1.01|25000|0.05|0|持平
+穩懋(3105)|1.01|150000|0.06|0|持平
+鴻海(2317)|0.98|367000|-0.01|0|持平
+視陽(6782)|0.94|233000|-0.04|0|持平
+冠德(2597)|0.91|384000|-0.01|0|持平
+達發(6526)|0.90|84000|0.01|0|持平
+群益證/佑全(6957)|0.90|166000|0.01|0|持平
+洋基工程(6691)|0.88|133000|-0.02|0|持平
+宏正(2466)|0.86|181000|0.01|0|持平
+華碩(2357)|0.85|90000|0.00|0|持平
+新纖(1409)|0.85|3478000|-0.03|0|持平
+達能(3149)|0.84|1213000|-0.03|0|持平
+微星(2377)|0.83|557000|-0.01|0|持平
+瑞昱(2379)|0.83|78000|-0.01|0|持平
+勤誠(3693)|0.83|144000|0.05|0|持平
+高力(8996)|0.78|54000|0.04|0|持平`,
+
+      '00405A': `台積電(2330)|9.52|769000|-0.28|0|持平
+聯發科(2454)|7.95|374000|0.14|0|持平
+智邦(2345)|7.71|780000|0.05|0|持平
+信驊(5274)|5.97|103300|0.01|0|持平
+創意(3443)|5.33|139000|0.29|0|持平
+奇鋐(3017)|5.20|358000|-0.04|0|持平
+健策(3653)|5.10|160000|0.18|0|持平
+台光電(2383)|4.25|212000|0.19|0|持平
+世芯-KY(3661)|4.15|186000|-0.11|0|持平
+日月光投控(3711)|3.56|1183000|0.02|0|持平
+旺矽(6223)|3.31|183000|0.07|0|持平
+欣興(3037)|2.74|780000|0.15|0|持平
+藥華藥(6446)|2.30|272000|-0.07|0|持平
+瑞昱(2379)|2.10|400000|-0.03|0|持平
+貿聯-KY(3665)|2.09|300000|0.05|0|持平
+川湖(2059)|1.87|50000|0.10|0|持平
+金像電(2368)|1.76|477000|0.03|0|持平
+高力(8996)|1.58|220000|0.08|0|持平
+緯穎(6669)|0.94|99139|0.00|0|持平
+嘉澤(3533)|0.71|71000|-0.02|0|持平
+研華(2395)|0.65|135000|0.00|0|持平
+台達電(2308)|0.60|94000|0.01|0|持平
+華城(1519)|0.58|150000|0.03|0|持平
+萬潤(6187)|0.55|148000|0.01|0|持平
+啟碁(6285)|0.15|100000|0.00|0|持平
+世界(5347)|0.15|211000|0.00|0|持平
+京元電子(2449)|0.04|42650|0.00|0|持平
+大立光(3008)|0.02|1000|0.00|0|持平
+聯電(2303)|0.01|28000|0.00|0|持平
+昇達科(3491)|0.01|1000|0.00|0|持平
+亞德客-KY(1590)|0.01|1000|0.00|0|持平
+南亞(1303)|0.01|5000|0.00|0|持平
+達發(6526)|0.01|1000|0.00|0|持平
+南茂(8150)|0.00|10000|0.00|0|持平
+大銀微系統(4576)|0.00|2000|0.00|0|持平`,
+
+      '00987A': `台光電(2383)|7.69|38000|-0.10|0|持平
+奇鋐(3017)|7.62|52000|-0.53|0|持平
+台積電(2330)|6.75|54000|-0.62|0|持平
+創意(3443)|6.58|17000|-0.01|0|持平
+健策(3653)|5.80|18000|-0.13|0|持平
+聯發科(2454)|5.79|27000|-0.24|0|持平
+中鼎(9933)|5.06|1488000|-0.46|0|持平
+欣銓(3264)|4.61|530000|-0.15|0|持平
+昇達科(3491)|4.52|52000|-0.51|0|持平
+欣興(3037)|4.12|116000|-0.01|0|持平
+旺矽(6223)|3.84|21000|-0.15|0|持平
+南亞(1303)|3.52|317000|-0.16|0|持平
+研華(2395)|3.28|67000|-0.20|0|持平
+高力(8996)|3.13|43000|-0.01|0|持平
+金居(8358)|2.85|200000|-0.01|0|持平
+聯亞(3081)|2.42|29800|-0.11|0|持平
+穩懋(3105)|2.02|60000|-0.01|0|持平
+全新(2455)|1.91|115000|-0.01|0|持平`,
+
+      '00999A': `台積電(2330)|7.12|288000|-0.18|0|持平
+聯發科(2454)|4.71|111000|0.10|0|持平
+健策(3653)|4.27|67000|0.17|0|持平
+廣達(2382)|3.54|1048500|-0.16|0|持平
+川湖(2059)|3.36|45000|0.20|0|持平
+台光電(2383)|3.32|83000|0.16|0|持平
+長榮(2603)|2.78|921000|-0.03|0|持平
+欣興(3037)|2.35|334000|0.14|0|持平
+力旺(3529)|2.26|49000|0.02|0|持平
+緯穎(6669)|2.24|118225|0.00|0|持平
+華碩(2357)|2.22|238000|0.00|0|持平
+台新新光金(2887)|2.14|5861360|-0.06|0|持平
+大立光(3008)|2.06|42000|0.02|0|持平
+台達電(2308)|1.98|156000|0.03|0|持平
+奇鋐(3017)|1.94|67000|-0.01|0|持平
+南亞(1303)|1.93|878000|0.04|0|持平
+玉山金(2884)|1.78|4251000|-0.06|0|持平
+長榮航(2618)|1.76|3309000|-0.06|0|持平
+元大金(2885)|1.69|2481040|-0.01|0|持平
+元太(8069)|1.65|955000|-0.03|0|持平
+鴻勁(7769)|1.59|54000|0.04|0|持平
+新普(6121)|1.58|463000|-0.07|0|持平
+創見(2451)|1.58|454000|-0.04|0|持平
+健鼎(3044)|1.54|267000|0.01|0|持平
+兆豐金(2886)|1.54|3133000|-0.04|0|持平
+大聯大(3702)|1.47|1389000|-0.11|0|持平
+創意(3443)|1.45|19000|0.08|0|持平
+金像電(2368)|1.42|192000|0.04|0|持平
+鈊象(3293)|1.42|150000|-0.01|0|持平
+聯亞(3081)|1.36|84700|0.02|0|持平
+第一金(2892)|1.36|3651000|-0.04|0|持平
+台指期(FITXN01.TF)|1.35|15|-0.01|0|持平
+永豐金(2890)|1.26|3385438|-0.04|0|持平
+智邦(2345)|1.26|64000|0.01|0|持平
+華南金(2880)|1.23|2936388|-0.03|0|持平
+旺矽(6223)|1.23|34000|0.03|0|持平
+亞德客-KY(1590)|1.19|100000|-0.02|0|持平
+遠傳(4904)|1.18|1008000|-0.04|0|持平
+神達(3706)|1.13|1409356|-0.04|0|持平
+信驊(5274)|1.04|9000|0.01|0|持平
+穎崴(6515)|0.98|31000|0.00|0|持平
+大成鋼(2027)|0.98|1813000|-0.02|0|持平
+寶雅*(5904)|0.97|1363000|0.00|0|持平
+超豐(2441)|0.95|890000|0.00|0|持平
+禾伸堂(3026)|0.92|246000|0.00|0|持平
+欣銓(3264)|0.84|486000|0.03|0|持平
+禾伸堂(3090)|0.84|599000|-0.02|0|持平
+視陽(6782)|0.81|203000|-0.04|0|持平
+AES-KY(6781)|0.77|97000|0.01|0|持平
+崇越(5434)|0.77|160000|-0.02|0|持平`,
+
+      '00980A': `台積電(2330)|11.00|753000|-0.41|0|持平
+聯發科(2454)|6.65|265000|0.07|0|持平
+台光電(2383)|5.51|233000|0.20|0|持平
+南亞(1303)|3.76|2900000|0.02|0|持平
+川湖(2059)|3.70|84000|0.17|0|持平
+健策(3653)|3.61|96000|0.10|0|持平
+鴻海(2317)|3.30|2108000|-0.06|0|持平
+台達電(2308)|3.03|404000|0.01|0|持平
+欣興(3037)|3.01|725000|0.14|0|持平
+聯茂(6213)|2.81|969000|-0.03|0|持平
+台指期2027/01|2.77|52|-0.05|0|持平
+日月光投控(3711)|2.74|771000|-0.01|0|持平
+奇鋐(3017)|2.69|157000|-0.04|0|持平
+健鼎(3044)|2.67|785000|-0.03|0|持平
+創意(3443)|2.67|59000|0.13|0|持平
+南亞科(2408)|2.02|1028000|0.04|0|持平
+大立光(3008)|2.00|69000|0.00|0|持平
+金像電(2368)|1.88|431000|0.02|0|持平
+緯創(3231)|1.82|1763000|-0.03|0|持平
+中信金(2891)|1.63|4151000|-0.02|0|持平
+廣達(2382)|1.58|791000|-0.09|0|持平
+聯亞(3081)|1.55|163600|0.01|0|持平
+信驊(5274)|1.45|21300|-0.01|0|持平
+華邦電(2344)|1.43|2057000|0.01|0|持平
+文曄(3036)|1.35|906000|-0.10|0|持平
+聯電(2303)|1.32|2279000|-0.01|0|持平
+技嘉(2376)|1.31|739000|-0.01|0|持平
+鴻勁(7769)|1.31|75000|0.02|0|持平
+玉山金(2884)|1.27|5156622|-0.06|0|持平
+台燿(6274)|1.19|314000|0.04|0|持平
+智邦(2345)|1.17|100000|0.00|0|持平
+景碩(3189)|1.10|410000|0.06|0|持平
+力旺(3529)|1.06|39000|-0.01|0|持平
+旺矽(6223)|1.05|49000|0.02|0|持平
+緯穎(6669)|0.90|80105|-0.01|0|持平
+南電(8046)|0.85|251000|0.04|0|持平
+禾伸堂(3026)|0.85|381000|0.00|0|持平
+群聯(8299)|0.80|66000|0.02|0|持平
+國巨*(2327)|0.75|320000|0.00|0|持平
+致茂(2360)|0.70|110000|0.00|0|持平
+欣銓(3264)|0.66|650000|0.01|0|持平
+穎崴(6515)|0.62|33000|-0.01|0|持平
+鈊象(3293)|0.61|110000|-0.02|0|持平
+貿聯-KY(3665)|0.58|70336|0.01|0|持平
+高力(8996)|0.49|58000|0.02|0|持平
+富世達(6805)|0.49|54000|0.02|0|持平
+鴻勁/印能(7751)|0.46|91000|0.01|0|持平
+寶雅*(5904)|0.09|209500|0.00|0|持平`,
+
+      '00888': `台積電(2330)|32.80|3109728|-0.59|0|持平
+聯電(2303)|13.22|31610654|0.15|0|持平
+日月光投控(3711)|6.27|2445764|0.10|0|持平
+台灣大(3045)|4.28|6894776|-0.05|0|持平
+中信金(2891)|3.36|11878114|0.01|0|持平
+緯創(3231)|3.17|4257594|0.01|0|持平
+光寶科(2301)|2.88|2538192|0.11|0|持平
+台達電(2308)|2.66|491175|0.06|0|持平
+聯發科(2454)|2.20|121612|0.06|0|持平
+臻鼎-KY(4958)|2.11|1580314|0.04|0|持平
+創意(3443)|1.87|57311|0.12|0|持平
+南亞科(2408)|1.81|1275860|0.06|0|持平
+鴻海(2317)|1.77|1566832|0.00|0|持平
+元太(8069)|1.59|2148872|-0.02|0|持平
+世界(5347)|1.45|2433836|0.06|0|持平
+緯穎(6669)|1.30|161271|0.01|0|持平
+廣達(2382)|1.08|747472|-0.04|0|持平
+玉山金(2884)|1.07|5967766|-0.02|0|持平
+致茂(2360)|0.91|197869|0.02|0|持平
+聯詠(3034)|0.90|405680|0.01|0|持平
+兆豐金(2886)|0.81|3844182|-0.01|0|持平
+國巨*(2327)|0.79|470923|0.01|0|持平
+力積電(6770)|0.74|3136627|0.00|0|持平
+華碩(2357)|0.62|154447|0.01|0|持平
+群創(3481)|0.50|3292906|0.00|0|持平
+群聯(8299)|0.48|54757|0.02|0|持平
+國泰金(2882)|0.47|1003585|0.00|0|持平
+友達(2409)|0.41|3912691|0.00|0|持平
+元大金(2885)|0.36|1240009|0.00|0|持平
+仁寶(2324)|0.35|2659315|0.00|0|持平
+瑞昱(2379)|0.29|64784|0.00|0|持平
+奇鋐(3017)|0.27|22160|0.00|0|持平
+亞泥(1102)|0.27|1710522|-0.01|0|持平
+文曄(3036)|0.22|209063|-0.02|0|持平
+群光(2385)|0.21|430853|-0.01|0|持平
+力成(6239)|0.16|168156|0.00|0|持平
+凱基金(2883)|0.15|1035901|0.00|0|持平
+永豐金(2890)|0.15|911836|0.00|0|持平
+華邦電(2344)|0.12|237285|0.00|0|持平
+遠東新(1402)|0.11|869268|-0.01|0|持平
+智邦(2345)|0.10|11492|0.00|0|持平
+技嘉(2376)|0.10|79917|0.00|0|持平
+環球晶(6488)|0.10|33843|0.01|0|持平
+富邦媒(8454)|0.09|78519|0.01|0|持平
+中華電(2412)|0.08|89972|0.00|0|持平
+儒鴻(1476)|0.07|35919|0.00|0|持平
+華通(2313)|0.06|61513|0.01|0|持平
+宏碁(2353)|0.06|396731|0.00|0|持平
+萬海(2615)|0.06|117076|0.00|0|持平
+台光電(2383)|0.05|3057|0.00|0|持平`,
+
+      '00878': `廣達(2382)|9.25|186286000|-0.33|0|持平
+中信金(2891)|8.20|839667000|0.06|0|持平
+中華電(2412)|6.62|226287000|-0.04|0|持平
+兆豐金(2886)|4.81|664125964|-0.08|0|持平
+聯電(2303)|4.75|329233000|0.07|0|持平
+華碩(2357)|4.58|33343000|0.06|0|持平
+聯發科(2454)|3.71|5942000|0.12|0|持平
+光寶科(2301)|3.62|92669000|0.14|0|持平
+瑞昱(2379)|3.58|23160000|-0.01|0|持平
+台灣大(3045)|3.53|164698000|-0.02|0|持平
+統一(1216)|3.29|251901000|-0.08|0|持平
+群聯(8299)|3.05|10046000|0.17|0|持平
+日月光投控(3711)|2.88|32546000|0.06|0|持平
+遠傳(4904)|2.75|159456000|-0.05|0|持平
+元大金(2885)|2.66|265771056|0.01|0|持平
+台新新光金(2887)|2.61|484346270|-0.03|0|持平
+國泰金(2882)|2.52|157108486|-0.02|0|持平
+華南金(2880)|2.42|393087250|-0.04|0|持平
+富邦金(2881)|2.41|112200945|0.02|0|持平
+緯創(3231)|2.37|92473000|0.01|0|持平
+台指期2027/01|2.28|1714|0.01|0|持平
+永豐金(2890)|2.25|409329000|-0.04|0|持平
+第一金(2892)|2.25|410437000|-0.05|0|持平
+聯詠(3034)|2.07|27221000|0.02|0|持平
+臻鼎-KY(4958)|2.06|44740000|0.05|0|持平
+長榮航(2618)|1.88|240566000|-0.04|0|持平
+上海商銀(5876)|1.84|217071845|-0.02|0|持平
+世界(5347)|1.72|84145442|0.07|0|持平
+統一超(2912)|1.58|45876000|-0.02|0|持平
+技嘉(2376)|1.33|30041000|0.02|0|持平
+英業達(2356)|1.13|160654000|-0.01|0|持平`,
+
+      '00939': `富邦金(2881)|7.42|14059650|0.11|0|持平
+國泰金(2882)|6.28|15955000|-0.01|0|持平
+台新新光金(2887)|6.05|45845690|-0.05|0|持平
+華碩(2357)|5.89|1746000|0.12|0|持平
+玉山金(2884)|5.16|34139000|-0.09|0|持平
+元大金(2885)|5.11|20837428|0.03|0|持平
+中信金(2891)|5.02|20942000|0.07|0|持平
+兆豐金(2886)|4.90|27569000|-0.05|0|持平
+長榮(2603)|4.79|4399000|0.02|0|持平
+凱基金(2883)|4.35|36048937|0.00|0|持平
+華南金(2880)|4.25|28151330|-0.04|0|持平
+中華電(2412)|4.15|5786000|0.00|0|持平
+第一金(2892)|3.68|27363000|-0.06|0|持平
+台灣大(3045)|3.55|6759000|-0.01|0|持平
+瑞昱(2379)|3.55|936000|0.01|0|持平
+彰銀(2801)|3.17|33379750|-0.05|0|持平
+緯創(3231)|2.90|4604000|0.04|0|持平
+聯詠(3034)|2.43|1301000|0.04|0|持平
+台指期2027/01|2.28|70|0.02|0|持平
+長榮航(2618)|1.87|9751000|-0.03|0|持平
+統一(1216)|1.71|5332000|-0.03|0|持平
+遠傳(4904)|1.70|4022000|-0.02|0|持平
+微星(2377)|1.04|1957000|0.01|0|持平
+鈊象(3293)|0.66|194000|0.01|0|持平
+英業達(2356)|0.65|3754000|0.00|0|持平
+晶技(3042)|0.63|1207000|0.02|0|持平
+裕民(2606)|0.61|2181000|-0.01|0|持平
+陽明(2609)|0.55|2142000|0.01|0|持平
+統一超(2912)|0.53|625000|0.00|0|持平
+漢唐(2404)|0.52|133000|0.00|0|持平
+大成鋼(2027)|0.50|2583000|-0.01|0|持平
+華航(2610)|0.48|5564000|-0.01|0|持平
+中租-KY(5871)|0.47|1192212|0.00|0|持平
+旭隼(6409)|0.46|144000|-0.01|0|持平
+遠東新(1402)|0.42|3892000|-0.02|0|持平
+中興電(1513)|0.42|686000|0.01|0|持平
+聯強(2347)|0.39|1249000|0.00|0|持平
+亞翔(6139)|0.38|149000|0.00|0|持平
+正新(2105)|0.37|3177000|-0.01|0|持平
+大聯大(3702)|0.36|936000|-0.02|0|持平
+群光(2385)|0.35|834000|0.00|0|持平`,
+
+      '00404A': `台積電(2330)|22.70|377000|-0.41|0|持平
+臺指期貨01/27|16.71|76|17.18|512|加碼
+聯發科(2454)|6.77|65500|0.19|0|持平
+日月光投控(3711)|3.38|231000|0.05|0|持平
+鴻海(2317)|3.27|507000|0.00|0|持平
+元大金(2885)|3.20|1931960|-0.01|0|持平
+瑞昱(2379)|2.77|108000|-0.01|0|持平
+研華(2395)|2.50|106000|0.03|0|持平
+台光電(2383)|2.34|24000|0.13|0|持平
+台新新光金(2887)|2.23|2500150|-0.04|0|持平
+創意(3443)|2.05|11000|0.13|0|持平
+聯詠(3034)|2.03|161000|0.01|0|持平
+中再保(2851)|1.92|1382000|-0.11|0|持平
+矽創(8016)|1.89|258000|0.00|0|持平
+健策(3653)|1.86|12000|0.08|0|持平
+信驊(5274)|1.81|6440|0.02|0|持平
+天鈺(4961)|1.80|341000|-0.01|0|持平
+鈊象(3293)|1.80|78000|0.01|0|持平
+長榮(2603)|1.78|242000|-0.01|0|持平
+崇越(5434)|1.72|146000|-0.03|0|持平
+聯電(2303)|1.66|697000|0.02|0|持平
+帆宣(6196)|1.56|177000|-0.01|0|持平
+長榮航(2618)|1.42|1095000|-0.03|0|持平
+文曄(3036)|1.38|226000|-0.08|0|持平
+東鋼(2006)|1.34|534000|-0.05|0|持平
+奇鋐(3017)|1.27|18000|0.00|0|持平
+華碩(2357)|1.25|55000|0.01|0|持平
+聯陽(3014)|1.22|320000|0.08|0|持平
+慧洋-KY(2637)|1.12|452000|-0.02|0|持平
+健鼎(3044)|0.98|70000|0.01|0|持平
+晶碩(6491)|0.91|86000|-0.01|0|持平
+視陽(6782)|0.82|84000|-0.03|0|持平
+漢唐(2404)|0.72|27000|0.00|0|持平
+矽格(6257)|0.67|179000|0.02|0|持平
+致新(8081)|0.60|95000|-0.02|0|持平
+南亞(1303)|0.60|112000|0.02|0|持平
+光寶科(2301)|0.53|82000|0.02|0|持平
+零壹(3029)|0.50|104000|0.01|0|持平
+旺矽(6223)|0.48|5500|0.01|0|持平
+群聯(8299)|0.45|9000|0.02|0|持平
+微星(2377)|0.38|106000|0.00|0|持平
+寶雅*(5904)|0.37|217000|0.00|0|持平
+欣銓(3264)|0.35|84000|0.01|0|持平
+緯穎(6669)|0.32|7000|0.00|0|持平
+鴻勁(7769)|0.29|4000|0.01|0|持平
+台塑化(6505)|0.27|124000|0.01|0|持平
+欣興(3037)|0.26|15000|0.02|0|持平
+愛普*(6531)|0.25|20000|0.01|0|持平
+敦陽科(2480)/芮特(6206)|0.24|64000|0.00|0|持平
+精材(3374)|0.16|21000|0.01|0|持平`,
+    };
+
+    // =========================================================================
+    // 3. 解析資料並建立索引
+    // =========================================================================
+    function getStockKey(rawName) {
+      const m = rawName.match(/\(([^)]+)\)/);
+      return m ? m[1].trim().toUpperCase() : rawName.trim().toUpperCase();
+    }
+
+    function fmtNum(n) {
+      if (isNaN(n)) return '—';
+      return n.toLocaleString('en-US');
+    }
+
+    function fmtSigned(n, decimals = 0) {
+      if (isNaN(n)) return '—';
+      const s = decimals > 0 ? Math.abs(n).toFixed(decimals) : Math.abs(n).toLocaleString('en-US');
+      if (n > 0) return '+' + s;
+      if (n < 0) return '-' + s;
+      return decimals > 0 ? (0).toFixed(decimals) : '0';
+    }
+
+    const ENRICHED_ETFS = ETF_META.map(meta => {
+      const raw = RAW_HOLDINGS[meta.code] || '';
+      const holdings = raw.trim().split('\n').filter(Boolean).map((line, idx) => {
+        const [stock, w, sh, wd, sd, action] = line.split('|');
+        const weight = parseFloat(w) || 0;
+        const shares = parseInt(sh, 10) || 0;
+        const weightDiff = parseFloat(wd) || 0;
+        const shareDiff = parseInt(sd, 10) || 0;
+        return {
+          rank: idx + 1,
+          etfCode: meta.code,
+          etfName: meta.name,
+          market: meta.market,
+          date: meta.date,
+          stock: stock.trim(),
+          stockKey: getStockKey(stock),
+          weight,
+          shares,
+          weightDiff,
+          shareDiff,
+          action: action.trim(),
+        };
+      });
+
+      const changedItems = holdings.filter(h => h.action !== '持平');
+      const buyItems = changedItems.filter(h => h.action === '新增' || h.action === '加碼');
+      const sellItems = changedItems.filter(h => h.action === '減碼' || h.action === '清倉');
+      const maxWeight = holdings.reduce((m, h) => Math.max(m, h.weight), 0) || 1;
+      const maxAbsWDiff = holdings.reduce((m, h) => Math.max(m, Math.abs(h.weightDiff)), 0) || 1;
+
+      let direction = '全數持平';
+      if (changedItems.length > 0) {
+        if (buyItems.length >= 5 && sellItems.length >= 5) direction = '大幅換股';
+        else if (buyItems.length > sellItems.length) direction = '加碼為主';
+        else if (sellItems.length > buyItems.length) direction = '減碼為主';
+        else direction = '多空平衡';
+      }
+
+      return {
+        ...meta,
+        holdings,
+        changedItems,
+        buyItems,
+        sellItems,
+        buyCount: buyItems.length,
+        sellCount: sellItems.length,
+        totalChanges: changedItems.length,
+        maxWeight,
+        maxAbsWDiff,
+        direction,
+      };
+    });
+
+    const ALL_CHANGES = ENRICHED_ETFS.flatMap(e => e.changedItems);
+
+    function buildResonance() {
+      const map = new Map();
+      ALL_CHANGES.forEach(item => {
+        if (!map.has(item.stockKey)) {
+          map.set(item.stockKey, { key: item.stockKey, displayName: item.stock, buys: [], sells: [] });
+        }
+        const entry = map.get(item.stockKey);
+        if (item.action === '新增' || item.action === '加碼') entry.buys.push(item);
+        else entry.sells.push(item);
+      });
+      const list = [];
+      map.forEach(v => {
+        const buyEtfs = [...new Set(v.buys.map(x => x.etfCode))];
+        const sellEtfs = [...new Set(v.sells.map(x => x.etfCode))];
+        const total = new Set([...buyEtfs, ...sellEtfs]).size;
+        let type = 'split', netLabel = '分歧對作';
+        if (buyEtfs.length > 0 && sellEtfs.length === 0) { type = 'buy'; netLabel = '同步加碼'; }
+        else if (sellEtfs.length > 0 && buyEtfs.length === 0) { type = 'sell'; netLabel = '同步減碼'; }
+        else if (buyEtfs.length > sellEtfs.length) { netLabel = `偏多 (+${buyEtfs.length - sellEtfs.length})`; }
+        else if (sellEtfs.length > buyEtfs.length) { netLabel = `偏空 (-${sellEtfs.length - buyEtfs.length})`; }
+        list.push({ ...v, buyEtfs, sellEtfs, buyCount: buyEtfs.length, sellCount: sellEtfs.length, total, type, netLabel });
+      });
+      return list;
+    }
+    const RESONANCE_ALL = buildResonance();
+    const RESONANCE_MULTI = RESONANCE_ALL.filter(r => r.total >= 2).sort((a, b) => b.total - a.total || (b.buyCount - b.sellCount) - (a.buyCount - a.sellCount));
+
+    // =========================================================================
+    // 4. 樣式輔助函式
+    // =========================================================================
+    function getDirectionClass(dir) {
+      if (dir === '大幅換股') return 'bg-indigo-50 text-indigo-700 border-indigo-200';
+      if (dir === '加碼為主') return 'bg-emerald-50 text-emerald-700 border-emerald-200';
+      if (dir === '減碼為主') return 'bg-rose-50 text-rose-700 border-rose-200';
+      if (dir === '多空平衡') return 'bg-amber-50 text-amber-700 border-amber-200';
+      return 'bg-slate-100 text-slate-500 border-slate-200';
+    }
+
+    function getActionClass(action) {
+      if (action === '新增' || action === '加碼') return 'bg-emerald-50 text-emerald-700 border border-emerald-200';
+      if (action === '減碼' || action === '清倉') return 'bg-rose-50 text-rose-700 border border-rose-200';
+      return 'bg-slate-100 text-slate-500';
+    }
+
+    function renderDivergingBar(val, maxAbs) {
+      const pct = maxAbs > 0 ? Math.min(100, (Math.abs(val) / maxAbs) * 100) : 0;
+      const isPos = val > 0;
+      const isNeg = val < 0;
+      return `
+        <div class="flex items-center gap-2">
+          <div class="flex-1 flex items-center h-2.5">
+            <div class="w-1/2 flex justify-end pr-[1px]">
+              ${isNeg ? `<div class="h-2 rounded-l-full bg-rose-500" style="width:${pct}%"></div>` : ''}
+            </div>
+            <div class="w-[1px] h-3.5 bg-slate-300 shrink-0"></div>
+            <div class="w-1/2 flex justify-start pl-[1px]">
+              ${isPos ? `<div class="h-2 rounded-r-full bg-emerald-500" style="width:${pct}%"></div>` : ''}
+            </div>
+          </div>
+          <span class="w-12 text-right text-xs tabular-nums font-medium ${isPos ? 'text-emerald-600' : isNeg ? 'text-rose-600' : 'text-slate-400'}">${fmtSigned(val, 2)}%</span>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 5. 狀態管理
+    // =========================================================================
+    const state = {
+      search: '',
+      activeTab: 'top50',
+      resChartMode: 'buy',
+      top50Code: '00919',
+      top50Limit: '50',
+      top50Search: '',
+      top50SortKey: 'weight',
+      top50SortDir: 'desc',
+      buyExpanded: false,
+      sellExpanded: false,
+      cardFilter: 'all',
+      rFilter: 'all',
+      sFilter: 'all',
+      sSortKey: 'totalChanges',
+      sSortDir: 'desc',
+      dAction: 'all',
+      dMarket: 'all',
+    };
+
+    // =========================================================================
+    // 6. 渲染：KPI 與三大長條視覺化圖表
+    // =========================================================================
+    function renderKPIs() {
+      const total = ENRICHED_ETFS.length;
+      const active = ENRICHED_ETFS.filter(e => e.totalChanges > 0).length;
+      const buys = ALL_CHANGES.filter(i => i.action === '新增' || i.action === '加碼').length;
+      const sells = ALL_CHANGES.filter(i => i.action === '減碼' || i.action === '清倉').length;
+      const withPrem = ENRICHED_ETFS.filter(e => e.premPctNum !== null);
+      const maxP = withPrem.reduce((a, b) => b.premPctNum > a.premPctNum ? b : a, withPrem[0]);
+      const minP = withPrem.reduce((a, b) => b.premPctNum < a.premPctNum ? b : a, withPrem[0]);
+
+      document.getElementById('kpiGrid').innerHTML = `
+        <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
+          <div class="text-xs font-medium text-slate-500">監控 ETF 總檔數</div>
+          <div class="mt-1.5 flex items-baseline gap-2">
+            <span class="text-2xl font-bold text-slate-900 tabular-nums">${total}</span>
+            <span class="text-xs text-slate-500">台股 26 / 海外 9</span>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
+          <div class="text-xs font-medium text-slate-500">有異動 ETF 檔數</div>
+          <div class="mt-1.5 flex items-baseline gap-2">
+            <span class="text-2xl font-bold text-slate-900 tabular-nums">${active}</span>
+            <span class="text-xs text-slate-500">/ ${total - active} 檔全數持平</span>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl border border-emerald-200 p-4 shadow-sm">
+          <div class="text-xs font-medium text-emerald-700">新增 / 加碼總筆數</div>
+          <div class="mt-1.5 flex items-baseline gap-2">
+            <span class="text-2xl font-bold text-emerald-600 tabular-nums">${buys}</span>
+            <span class="text-xs text-emerald-600/80">筆買進</span>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl border border-rose-200 p-4 shadow-sm">
+          <div class="text-xs font-medium text-rose-700">減碼 / 清倉總筆數</div>
+          <div class="mt-1.5 flex items-baseline gap-2">
+            <span class="text-2xl font-bold text-rose-600 tabular-nums">${sells}</span>
+            <span class="text-xs text-rose-600/80">筆賣出</span>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm col-span-2 lg:col-span-1">
+          <div class="text-xs font-medium text-slate-500">最高溢價 / 最大折價</div>
+          <div class="mt-1.5 space-y-1 text-xs tabular-nums">
+            <div class="flex justify-between items-center">
+              <span class="font-semibold text-slate-700">${maxP.code}</span>
+              <span class="px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-700 font-semibold">${maxP.premPct}</span>
+            </div>
+            <div class="flex justify-between items-center">
+              <span class="font-semibold text-slate-700">${minP.code}</span>
+              <span class="px-1.5 py-0.5 rounded bg-rose-50 text-rose-700 font-semibold">${minP.premPct}</span>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderCharts() {
+      // (a) 折溢價雙向長條圖
+      const premList = ENRICHED_ETFS.filter(e => e.premPctNum !== null).sort((a, b) => b.premPctNum - a.premPctNum);
+      const maxAbsPrem = Math.max(...premList.map(e => Math.abs(e.premPctNum)), 0.1);
+      document.getElementById('chartPremiumBar').innerHTML = premList.map(e => {
+        const pct = (Math.abs(e.premPctNum) / maxAbsPrem) * 100;
+        const pos = e.premPctNum > 0;
+        const neg = e.premPctNum < 0;
+        return `
+          <div onclick="jumpToTop50('${e.code}')" class="cursor-pointer group flex items-center gap-2 text-xs hover:bg-slate-50 p-1 rounded-lg transition-colors">
+            <span class="w-14 font-bold text-slate-800 tabular-nums shrink-0 group-hover:text-indigo-700">${e.code}</span>
+            <div class="flex-1 flex items-center h-4">
+              <div class="w-1/2 flex justify-end pr-[1px]">
+                ${neg ? `<div class="h-3 rounded-l-md bg-rose-500 transition-all" style="width:${pct}%"></div>` : ''}
+              </div>
+              <div class="w-[1px] h-4 bg-slate-300 shrink-0"></div>
+              <div class="w-1/2 flex justify-start pl-[1px]">
+                ${pos ? `<div class="h-3 rounded-r-md bg-emerald-500 transition-all" style="width:${pct}%"></div>` : ''}
+              </div>
+            </div>
+            <span class="w-16 text-right tabular-nums font-semibold shrink-0 ${pos ? 'text-emerald-600' : neg ? 'text-rose-600' : 'text-slate-400'}">${e.premPct.replace('(最高)', '')}</span>
+          </div>
+        `;
+      }).join('');
+
+      // (b) 異動筆數堆疊長條圖
+      const activeList = ENRICHED_ETFS.filter(e => e.totalChanges > 0).sort((a, b) => b.totalChanges - a.totalChanges);
+      const maxChg = Math.max(...activeList.map(e => e.totalChanges), 1);
+      document.getElementById('chartActivityStack').innerHTML = activeList.map(e => {
+        const buyW = (e.buyCount / maxChg) * 100;
+        const sellW = (e.sellCount / maxChg) * 100;
+        return `
+          <div onclick="jumpToTop50('${e.code}')" class="cursor-pointer group flex items-center gap-2 text-xs hover:bg-slate-50 px-1 py-0.5 rounded-lg transition-colors">
+            <span class="w-14 font-bold text-slate-800 tabular-nums shrink-0 group-hover:text-indigo-700">${e.code}</span>
+            <div class="flex-1 h-3.5 bg-slate-100 rounded-md overflow-hidden flex">
+              ${buyW > 0 ? `<div class="h-full bg-emerald-500" style="width:${buyW}%" title="買進 ${e.buyCount} 筆"></div>` : ''}
+              ${sellW > 0 ? `<div class="h-full bg-rose-500" style="width:${sellW}%" title="賣出 ${e.sellCount} 筆"></div>` : ''}
+            </div>
+            <span class="w-12 text-right tabular-nums text-[11px] shrink-0">
+              <span class="text-emerald-600 font-semibold">${e.buyCount}</span>/<span class="text-rose-600 font-semibold">${e.sellCount}</span>
+            </span>
+          </div>
+        `;
+      }).join('');
+
+      // (c) 跨基金共振 Top 10 長條圖
+      renderResonanceChart();
+    }
+
+    function renderResonanceChart() {
+      const isBuy = state.resChartMode === 'buy';
+      const sorted = [...RESONANCE_ALL]
+        .filter(r => isBuy ? r.buyCount > 0 : r.sellCount > 0)
+        .sort((a, b) => isBuy ? (b.buyCount - a.buyCount) : (b.sellCount - a.sellCount))
+        .slice(0, 10);
+      const maxVal = Math.max(...sorted.map(r => isBuy ? r.buyCount : r.sellCount), 1);
+
+      document.getElementById('chartResonanceBar').innerHTML = sorted.map(r => {
+        const cnt = isBuy ? r.buyCount : r.sellCount;
+        const pct = (cnt / maxVal) * 100;
+        const barColor = isBuy ? 'bg-emerald-500' : 'bg-rose-500';
+        const txtColor = isBuy ? 'text-emerald-700' : 'text-rose-700';
+        return `
+          <div class="flex items-center gap-2 text-xs py-0.5">
+            <span class="w-24 truncate font-medium text-slate-700 shrink-0" title="${r.displayName}">${r.displayName}</span>
+            <div class="flex-1 h-3.5 bg-slate-100 rounded-md overflow-hidden">
+              <div class="h-full ${barColor} rounded-md transition-all" style="width:${pct}%"></div>
+            </div>
+            <span class="w-10 text-right font-bold tabular-nums shrink-0 ${txtColor}">${cnt} 檔</span>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // =========================================================================
+    // 7. 渲染：Tab 1 各檔基金 Top 50 持股
+    // =========================================================================
+    function populateTop50Select() {
+      const sel = document.getElementById('top50EtfSelect');
+      sel.innerHTML = ENRICHED_ETFS.map(e =>
+        `<option value="${e.code}">${e.code} ${e.name}（${e.market === 'TW' ? '台股' : '海外'}｜${e.holdings.length} 檔｜異動 ${e.totalChanges}）</option>`
+      ).join('');
+      sel.value = state.top50Code;
+    }
+
+    function jumpToTop50(code) {
+      state.top50Code = code;
+      state.buyExpanded = false;
+      state.sellExpanded = false;
+      document.getElementById('top50EtfSelect').value = code;
+      switchTab('top50');
+      renderTop50();
+      document.getElementById('tab-top50').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    function toggleMiniList(side) {
+      if (side === 'buy') state.buyExpanded = !state.buyExpanded;
+      else state.sellExpanded = !state.sellExpanded;
+      renderTop50();
+    }
+
+    function renderMiniActionTable(items, side, expanded) {
+      const isBuy = side === 'buy';
+      const title = isBuy ? '今日新增／加碼標的' : '今日減碼／清倉標的';
+      const topBorder = isBuy ? 'border-t-4 border-t-emerald-600' : 'border-t-4 border-t-rose-600';
+      const titleColor = isBuy ? 'text-emerald-800' : 'text-rose-800';
+      const countBadge = isBuy
+        ? 'bg-emerald-50 text-emerald-700 border border-emerald-200'
+        : 'bg-rose-50 text-rose-700 border border-rose-200';
+      const barBg = isBuy ? 'bg-emerald-100/90' : 'bg-rose-100/90';
+      const numColor = isBuy ? 'text-emerald-700' : 'text-rose-700';
+
+      // 自動依異動量級（股數增減絕對值、其次權重增減絕對值）由大到小排序
+      const sorted = [...items].sort((a, b) => {
+        const diff = Math.abs(b.shareDiff) - Math.abs(a.shareDiff);
+        if (diff !== 0) return diff;
+        return Math.abs(b.weightDiff) - Math.abs(a.weightDiff);
+      });
+      const maxAbsShares = sorted.reduce((m, i) => Math.max(m, Math.abs(i.shareDiff)), 0) || 1;
+      const limit = 8;
+      const visible = expanded ? sorted : sorted.slice(0, limit);
+      const hasMore = sorted.length > limit;
+
+      const rowsHtml = sorted.length === 0
+        ? `<tr><td colspan="4" class="py-6 text-center text-xs text-slate-400">今日無${isBuy ? '新增或加碼' : '減碼或清倉'}標的</td></tr>`
+        : visible.map(i => {
+            const pct = i.shareDiff !== 0 ? Math.max(6, (Math.abs(i.shareDiff) / maxAbsShares) * 100) : 0;
+            const actionStyle = (i.action === '新增')
+              ? 'bg-emerald-600 text-white'
+              : (i.action === '加碼')
+                ? 'bg-emerald-50 text-emerald-700 border border-emerald-200'
+                : (i.action === '清倉')
+                  ? 'bg-rose-600 text-white'
+                  : 'bg-rose-50 text-rose-700 border border-rose-200';
+            const shareText = i.shareDiff !== 0 ? fmtSigned(i.shareDiff) : '—';
+            const wText = (i.weightDiff !== 0 && !isNaN(i.weightDiff)) ? `${fmtSigned(i.weightDiff, 2)}%` : '—';
+            const wColor = i.weightDiff > 0 ? 'text-emerald-600' : i.weightDiff < 0 ? 'text-rose-600' : 'text-slate-400';
+
+            return `
+              <tr class="hover:bg-slate-50 transition-colors border-t border-slate-100">
+                <td class="py-1.5 pl-3 pr-1.5 w-14 shrink-0">
+                  <span class="inline-block px-1.5 py-0.5 rounded text-[10px] font-bold leading-none ${actionStyle}">${i.action}</span>
+                </td>
+                <td class="py-1.5 px-1.5 text-xs font-medium text-slate-800 whitespace-nowrap">${i.stock}</td>
+                <td class="py-1.5 px-2 text-right tabular-nums relative min-w-[110px]">
+                  <div class="relative h-5 flex items-center justify-end">
+                    ${pct > 0 ? `<div class="absolute right-0 top-0.5 bottom-0.5 rounded-sm ${barBg}" style="width:${pct}%"></div>` : ''}
+                    <span class="relative z-10 text-xs font-semibold ${i.shareDiff !== 0 ? numColor : 'text-slate-400'}">${shareText}</span>
+                  </div>
+                </td>
+                <td class="py-1.5 pl-1.5 pr-3 text-right tabular-nums text-xs font-medium ${wColor} w-16">${wText}</td>
+              </tr>
+            `;
+          }).join('');
+
+      const footerBtn = hasMore
+        ? `
+          <button
+            type="button"
+            onclick="toggleMiniList('${side}')"
+            class="w-full py-2 text-xs font-semibold text-slate-600 hover:text-slate-900 bg-slate-50/80 hover:bg-slate-100 border-t border-slate-200 transition-colors flex items-center justify-center gap-1"
+          >
+            ${expanded ? '收合清單 ▲' : `展開全部（共 ${sorted.length} 筆）▼`}
+          </button>
+        `
+        : '';
+
+      return `
+        <div class="bg-white rounded-xl border border-slate-200 ${topBorder} overflow-hidden flex flex-col">
+          <div class="px-3 py-2.5 flex items-center justify-between border-b border-slate-100 bg-slate-50/40">
+            <span class="text-xs font-bold ${titleColor}">${title}</span>
+            <span class="px-2 py-0.5 rounded-full text-[11px] font-bold tabular-nums ${countBadge}">${sorted.length} 筆</span>
+          </div>
+          <div class="overflow-x-auto flex-1">
+            <table class="w-full border-collapse text-left">
+              <thead>
+                <tr class="text-[10px] font-semibold text-slate-400 bg-slate-50/60">
+                  <th class="py-1.5 pl-3 pr-1.5">動作</th>
+                  <th class="py-1.5 px-1.5">個股名稱 (代號)</th>
+                  <th class="py-1.5 px-2 text-right">股數增減</th>
+                  <th class="py-1.5 pl-1.5 pr-3 text-right">權重增減</th>
+                </tr>
+              </thead>
+              <tbody>${rowsHtml}</tbody>
+            </table>
+          </div>
+          ${footerBtn}
+        </div>
+      `;
+    }
+
+    function renderTop50() {
+      const etf = ENRICHED_ETFS.find(e => e.code === state.top50Code) || ENRICHED_ETFS[0];
+      const premBadgeClass = etf.premPctNum > 0
+        ? 'bg-emerald-50 text-emerald-700 border border-emerald-200'
+        : etf.premPctNum < 0
+          ? 'bg-rose-50 text-rose-700 border border-rose-200'
+          : 'bg-slate-100 text-slate-600 border border-slate-200';
+
+      document.getElementById('top50SummaryCard').innerHTML = `
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
+          <div class="space-y-1">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="text-xl font-bold text-[#1E3A8A] tabular-nums">${etf.code}</span>
+              <h3 class="text-lg font-bold text-slate-900">${etf.name}</h3>
+              <span class="px-2 py-0.5 rounded-md text-[11px] font-medium ${etf.market === 'TW' ? 'bg-slate-200/70 text-slate-700' : 'bg-sky-50 text-sky-700 border border-sky-200'}">${etf.market === 'TW' ? '台股' : '海外'}</span>
+              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold border ${getDirectionClass(etf.direction)}">${etf.direction}</span>
+            </div>
+            <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-slate-600 tabular-nums">
+              <span>基準日：<strong class="text-slate-800">${etf.date}</strong></span>
+              <span>市價：<strong class="text-slate-800">${etf.price}</strong></span>
+              <span>淨值：<strong class="text-slate-800">${etf.nav}</strong></span>
+              <span class="inline-flex items-center gap-1">
+                折溢價：
+                <span class="px-2 py-0.5 rounded-full text-[11px] font-bold ${premBadgeClass}">
+                  ${etf.premAmt !== '—' && etf.premPct !== '—' ? `${etf.premAmt} (${etf.premPct})` : etf.premPct}
+                </span>
+              </span>
+              <span class="text-slate-400">來源：${etf.source}</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-2.5 text-xs tabular-nums shrink-0">
+            <div class="px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-center min-w-[74px]">
+              <div class="text-slate-400 text-[11px]">成分股數</div>
+              <div class="font-bold text-slate-900 text-base">${etf.holdings.length}</div>
+            </div>
+            <div class="px-3.5 py-2 rounded-xl bg-emerald-50 border border-emerald-200 text-center min-w-[74px]">
+              <div class="text-emerald-700 text-[11px]">新增/加碼</div>
+              <div class="font-bold text-emerald-700 text-base">${etf.buyCount}</div>
+            </div>
+            <div class="px-3.5 py-2 rounded-xl bg-rose-50 border border-rose-200 text-center min-w-[74px]">
+              <div class="text-rose-700 text-[11px]">減碼/清倉</div>
+              <div class="font-bold text-rose-700 text-base">${etf.sellCount}</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 左右雙欄結構化明細表 -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 pt-3 border-t border-slate-200/80">
+          ${renderMiniActionTable(etf.buyItems, 'buy', state.buyExpanded)}
+          ${renderMiniActionTable(etf.sellItems, 'sell', state.sellExpanded)}
+        </div>
+      `;
+
+      // 篩選與排序
+      const q = (state.top50Search || state.search).trim().toLowerCase();
+      let list = [...etf.holdings];
+      if (state.top50Limit === 'changed') list = list.filter(h => h.action !== '持平');
+      if (q) list = list.filter(h => h.stock.toLowerCase().includes(q));
+
+      const k = state.top50SortKey;
+      const d = state.top50SortDir === 'asc' ? 1 : -1;
+      list.sort((a, b) => (a[k] - b[k]) * d);
+
+      if (state.top50Limit === '20') list = list.slice(0, 20);
+      else if (state.top50Limit === '10') list = list.slice(0, 10);
+
+      const tbody = document.getElementById('top50TableBody');
+      if (list.length === 0) {
+        tbody.innerHTML = `<tr><td colspan="7" class="py-10 text-center text-slate-400 text-sm">查無符合篩選條件的持股</td></tr>`;
+        return;
+      }
+
+      tbody.innerHTML = list.map((h, i) => {
+        const wPct = etf.maxWeight > 0 ? (h.weight / etf.maxWeight) * 100 : 0;
+        return `
+          <tr class="hover:bg-slate-50/90 transition-colors">
+            <td class="py-2.5 px-3 text-center text-xs text-slate-400 tabular-nums">${h.rank}</td>
+            <td class="py-2.5 px-3.5 font-medium text-slate-900">${h.stock}</td>
+            <td class="py-2.5 px-3.5">
+              <div class="flex items-center gap-2 justify-end">
+                <div class="w-24 h-2 bg-slate-100 rounded-full overflow-hidden shrink-0">
+                  <div class="h-full bg-indigo-500 rounded-full" style="width:${wPct}%"></div>
+                </div>
+                <span class="w-12 text-right font-semibold tabular-nums text-slate-800">${h.weight.toFixed(2)}%</span>
+              </div>
+            </td>
+            <td class="py-2.5 px-3.5 text-right tabular-nums text-slate-600">${fmtNum(h.shares)}</td>
+            <td class="py-2.5 px-3.5">${renderDivergingBar(h.weightDiff, etf.maxAbsWDiff)}</td>
+            <td class="py-2.5 px-3.5 text-right tabular-nums font-medium ${h.shareDiff > 0 ? 'text-emerald-600' : h.shareDiff < 0 ? 'text-rose-600' : 'text-slate-400'}">${fmtSigned(h.shareDiff)}</td>
+            <td class="py-2.5 px-3.5 text-center">
+              <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold ${getActionClass(h.action)}">${h.action}</span>
+            </td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    // =========================================================================
+    // 8. 渲染：Tab 2 ~ Tab 5
+    // =========================================================================
+    function renderCards() {
+      const q = state.search.trim().toLowerCase();
+      const filtered = ENRICHED_ETFS.filter(e => {
+        if (q && !(e.code.toLowerCase().includes(q) || e.name.toLowerCase().includes(q) || e.holdings.some(h => h.stock.toLowerCase().includes(q)))) return false;
+        if (state.cardFilter === 'active') return e.totalChanges > 0;
+        if (state.cardFilter === 'flat') return e.totalChanges === 0;
+        if (state.cardFilter === 'TW' || state.cardFilter === 'OVERSEAS') return e.market === state.cardFilter;
+        return true;
+      }).sort((a, b) => b.totalChanges - a.totalChanges);
+
+      document.getElementById('cardResultCount').textContent = `顯示 ${filtered.length} / 35 檔`;
+      document.getElementById('etfCardGrid').innerHTML = filtered.map(e => `
+        <article onclick="jumpToTop50('${e.code}')" class="cursor-pointer group bg-white rounded-2xl border border-slate-200 hover:border-slate-400 hover:shadow-md transition-all p-4 flex flex-col justify-between gap-3">
+          <div>
+            <div class="flex items-start justify-between gap-2">
+              <div>
+                <div class="flex items-center gap-2">
+                  <span class="text-base font-bold text-slate-900 tabular-nums group-hover:text-indigo-700">${e.code}</span>
+                  <span class="px-2 py-0.5 text-[10px] font-medium rounded ${e.market === 'TW' ? 'bg-slate-100 text-slate-600' : 'bg-sky-50 text-sky-700'}">${e.market === 'TW' ? '台股' : '海外'}</span>
+                </div>
+                <h3 class="text-sm font-medium text-slate-700 mt-0.5">${e.name}</h3>
+              </div>
+              <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold border ${getDirectionClass(e.direction)}">${e.direction}</span>
+            </div>
+            <div class="mt-3 grid grid-cols-3 gap-2 bg-slate-50 rounded-xl p-2.5 text-xs tabular-nums">
+              <div><div class="text-slate-400 text-[10px]">基準日</div><div class="font-medium text-slate-700">${e.date.slice(5)}</div></div>
+              <div><div class="text-slate-400 text-[10px]">持股數</div><div class="font-medium text-slate-700">${e.holdings.length} 檔</div></div>
+              <div class="text-right"><div class="text-slate-400 text-[10px]">折溢價</div><div class="font-semibold ${e.premPctNum > 0 ? 'text-emerald-600' : e.premPctNum < 0 ? 'text-rose-600' : 'text-slate-400'}">${e.premPct}</div></div>
+            </div>
+          </div>
+          <div class="pt-2 border-t border-slate-100 flex items-center justify-between text-xs">
+            <div class="flex gap-3 tabular-nums">
+              <span class="text-emerald-700 font-medium">買 ${e.buyCount}</span>
+              <span class="text-rose-700 font-medium">賣 ${e.sellCount}</span>
+            </div>
+            <span class="text-slate-400 group-hover:text-slate-700">檢視前 50 檔 →</span>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function renderResonanceTable() {
+      const q = state.search.trim().toLowerCase();
+      const filtered = RESONANCE_MULTI.filter(r => {
+        if (state.rFilter !== 'all' && r.type !== state.rFilter) return false;
+        if (q && !(r.displayName.toLowerCase().includes(q) || [...r.buyEtfs, ...r.sellEtfs].some(c => c.toLowerCase().includes(q)))) return false;
+        return true;
+      });
+      document.getElementById('resonanceCount').textContent = `共 ${filtered.length} 檔共振標的`;
+      document.getElementById('resonanceTableBody').innerHTML = filtered.map(r => {
+        const badge = r.type === 'buy' ? 'bg-emerald-50 text-emerald-700 border-emerald-200' : r.type === 'sell' ? 'bg-rose-50 text-rose-700 border-rose-200' : 'bg-amber-50 text-amber-700 border-amber-200';
+        const bTags = r.buyEtfs.map(c => `<button onclick="jumpToTop50('${c}')" class="px-2 py-0.5 rounded-full text-[11px] font-medium bg-emerald-50 text-emerald-700 border border-emerald-200 hover:bg-emerald-100">+${c}</button>`).join('');
+        const sTags = r.sellEtfs.map(c => `<button onclick="jumpToTop50('${c}')" class="px-2 py-0.5 rounded-full text-[11px] font-medium bg-rose-50 text-rose-700 border border-rose-200 hover:bg-rose-100">-${c}</button>`).join('');
+        return `
+          <tr class="hover:bg-slate-50/80">
+            <td class="py-2.5 px-4 font-semibold text-slate-900 whitespace-nowrap">${r.displayName}</td>
+            <td class="py-2.5 px-4 text-center tabular-nums font-bold text-emerald-600">${r.buyCount || '—'}</td>
+            <td class="py-2.5 px-4 text-center tabular-nums font-bold text-rose-600">${r.sellCount || '—'}</td>
+            <td class="py-2.5 px-4 text-center whitespace-nowrap"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold border ${badge}">${r.netLabel}</span></td>
+            <td class="py-2.5 px-4"><div class="flex flex-wrap gap-1">${bTags}${sTags}</div></td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function renderSummaryTable() {
+      const q = state.search.trim().toLowerCase();
+      let list = ENRICHED_ETFS.filter(e => {
+        if (q && !(e.code.toLowerCase().includes(q) || e.name.toLowerCase().includes(q))) return false;
+        if (state.sFilter === 'active') return e.totalChanges > 0;
+        if (state.sFilter === 'flat') return e.totalChanges === 0;
+        if (state.sFilter === 'TW' || state.sFilter === 'OVERSEAS') return e.market === state.sFilter;
+        return true;
+      });
+      const k = state.sSortKey;
+      const d = state.sSortDir === 'asc' ? 1 : -1;
+      list.sort((a, b) => {
+        if (k === 'premPct') return (((a.premPctNum ?? -999) - (b.premPctNum ?? -999)) * d);
+        if (typeof a[k] === 'number') return (a[k] - b[k]) * d;
+        return String(a[k]).localeCompare(String(b[k]), 'zh-Hant') * d;
+      });
+      document.getElementById('summaryCount').textContent = `顯示 ${list.length} 檔`;
+      document.getElementById('summaryTableBody').innerHTML = list.map(e => `
+        <tr onclick="jumpToTop50('${e.code}')" class="cursor-pointer hover:bg-slate-50">
+          <td class="py-2.5 px-3.5 font-bold text-slate-900 tabular-nums">${e.code}</td>
+          <td class="py-2.5 px-3.5 text-slate-700">${e.name}</td>
+          <td class="py-2.5 px-3.5 text-xs">${e.market === 'TW' ? '台股' : '<span class="text-sky-700 font-medium">海外</span>'}</td>
+          <td class="py-2.5 px-3.5 text-xs text-slate-500 tabular-nums">${e.date}</td>
+          <td class="py-2.5 px-3.5 text-right tabular-nums">${e.price}</td>
+          <td class="py-2.5 px-3.5 text-right tabular-nums">${e.nav}</td>
+          <td class="py-2.5 px-3.5 text-right tabular-nums font-semibold ${e.premPctNum > 0 ? 'text-emerald-600' : e.premPctNum < 0 ? 'text-rose-600' : 'text-slate-400'}">${e.premPct}</td>
+          <td class="py-2.5 px-3.5 text-right tabular-nums ${e.buyCount > 0 ? 'text-emerald-600 font-semibold' : 'text-slate-400'}">${e.buyCount}</td>
+          <td class="py-2.5 px-3.5 text-right tabular-nums ${e.sellCount > 0 ? 'text-rose-600 font-semibold' : 'text-slate-400'}">${e.sellCount}</td>
+          <td class="py-2.5 px-3.5 text-center"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold border ${getDirectionClass(e.direction)}">${e.direction}</span></td>
+        </tr>
+      `).join('');
+    }
+
+    function renderDetailTable() {
+      const q = state.search.trim().toLowerCase();
+      const filtered = ALL_CHANGES.filter(i => {
+        if (state.dAction !== 'all' && i.action !== state.dAction) return false;
+        if (state.dMarket !== 'all' && i.market !== state.dMarket) return false;
+        if (q && !(i.etfCode.toLowerCase().includes(q) || i.etfName.toLowerCase().includes(q) || i.stock.toLowerCase().includes(q))) return false;
+        return true;
+      });
+      const maxAbs = filtered.reduce((m, i) => Math.max(m, Math.abs(i.weightDiff)), 1);
+      document.getElementById('detailCount').textContent = `共 ${filtered.length} 筆異動紀錄`;
+      document.getElementById('detailTableBody').innerHTML = filtered.map(i => `
+        <tr class="hover:bg-slate-50/80">
+          <td class="py-2 px-3.5 font-bold tabular-nums"><button onclick="jumpToTop50('${i.etfCode}')" class="hover:text-indigo-700 hover:underline">${i.etfCode}</button></td>
+          <td class="py-2 px-3.5 text-slate-700">${i.etfName}</td>
+          <td class="py-2 px-3.5 text-xs text-slate-500 tabular-nums">${i.date}</td>
+          <td class="py-2 px-3.5 font-medium text-slate-900">${i.stock}</td>
+          <td class="py-2 px-3.5 text-center"><span class="px-2 py-0.5 rounded-full text-[11px] font-semibold ${getActionClass(i.action)}">${i.action}</span></td>
+          <td class="py-2 px-3.5 text-right tabular-nums font-medium ${i.shareDiff > 0 ? 'text-emerald-600' : 'text-rose-600'}">${fmtSigned(i.shareDiff)}</td>
+          <td class="py-2 px-3.5">${renderDivergingBar(i.weightDiff, maxAbs)}</td>
+          <td class="py-2 px-3.5 text-right tabular-nums text-slate-700">${i.weight.toFixed(2)}%</td>
+        </tr>
+      `).join('');
+    }
+
+    function switchTab(target) {
+      state.activeTab = target;
+      document.querySelectorAll('.tab-btn').forEach(b => {
+        const active = b.dataset.tab === target;
+        b.className = active
+          ? 'tab-btn whitespace-nowrap px-4 py-2 rounded-xl text-sm font-semibold transition-all bg-slate-900 text-white shadow-sm'
+          : 'tab-btn whitespace-nowrap px-4 py-2 rounded-xl text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-200/60 transition-all';
+      });
+      document.querySelectorAll('.tab-panel').forEach(p => {
+        p.classList.toggle('hidden', p.id !== `tab-${target}`);
+      });
+    }
+
+    function renderAll() {
+      renderTop50();
+      renderCards();
+      renderResonanceTable();
+      renderSummaryTable();
+      renderDetailTable();
+    }
+
+    // =========================================================================
+    // 9. 初始化事件綁定
+    // =========================================================================
+    document.addEventListener('DOMContentLoaded', () => {
+      renderKPIs();
+      renderCharts();
+      populateTop50Select();
+      renderAll();
+
+      // 全域搜尋
+      const gSearch = document.getElementById('globalSearch');
+      const clearBtn = document.getElementById('clearSearchBtn');
+      gSearch.addEventListener('input', e => {
+        state.search = e.target.value;
+        clearBtn.classList.toggle('hidden', !state.search);
+        renderAll();
+      });
+      clearBtn.addEventListener('click', () => {
+        state.search = '';
+        gSearch.value = '';
+        clearBtn.classList.add('hidden');
+        renderAll();
+      });
+
+      // 共振長條圖切換多空
+      const buyBtn = document.getElementById('resChartBuyBtn');
+      const sellBtn = document.getElementById('resChartSellBtn');
+      buyBtn.addEventListener('click', () => {
+        state.resChartMode = 'buy';
+        buyBtn.className = 'px-2 py-0.5 rounded-md bg-white text-emerald-700 shadow-sm transition-all';
+        sellBtn.className = 'px-2 py-0.5 rounded-md text-slate-500 hover:text-rose-700 transition-all';
+        renderResonanceChart();
+      });
+      sellBtn.addEventListener('click', () => {
+        state.resChartMode = 'sell';
+        sellBtn.className = 'px-2 py-0.5 rounded-md bg-white text-rose-700 shadow-sm transition-all';
+        buyBtn.className = 'px-2 py-0.5 rounded-md text-slate-500 hover:text-emerald-700 transition-all';
+        renderResonanceChart();
+      });
+
+      // 主分頁切換
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+      });
+
+      // Top 50 控制項
+      document.getElementById('top50EtfSelect').addEventListener('change', e => {
+        state.top50Code = e.target.value;
+        state.buyExpanded = false;
+        state.sellExpanded = false;
+        renderTop50();
+      });
+      document.querySelectorAll('.t50-limit-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.top50Limit = btn.dataset.limit;
+          document.querySelectorAll('.t50-limit-btn').forEach(b => {
+            const active = b.dataset.limit === state.top50Limit;
+            b.className = active
+              ? 't50-limit-btn px-2.5 py-1 rounded-lg bg-white text-slate-900 shadow-sm'
+              : 't50-limit-btn px-2.5 py-1 rounded-lg text-slate-600 hover:text-slate-900';
+          });
+          renderTop50();
+        });
+      });
+      document.getElementById('top50StockSearch').addEventListener('input', e => {
+        state.top50Search = e.target.value;
+        renderTop50();
+      });
+      document.querySelectorAll('#tab-top50 th.sortable').forEach(th => {
+        th.addEventListener('click', () => {
+          const k = th.dataset.t50sort;
+          if (state.top50SortKey === k) state.top50SortDir = state.top50SortDir === 'asc' ? 'desc' : 'asc';
+          else { state.top50SortKey = k; state.top50SortDir = 'desc'; }
+          renderTop50();
+        });
+      });
+
+      // 卡片篩選
+      document.querySelectorAll('.filter-chip').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.cardFilter = btn.dataset.filter;
+          document.querySelectorAll('.filter-chip').forEach(b => {
+            const active = b.dataset.filter === state.cardFilter;
+            b.className = active
+              ? 'filter-chip px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-900 text-white shadow-sm'
+              : 'filter-chip px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-600 hover:bg-slate-200';
+          });
+          renderCards();
+        });
+      });
+
+      // 共振表篩選
+      document.querySelectorAll('.rfilter-chip').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.rFilter = btn.dataset.rfilter;
+          renderResonanceTable();
+        });
+      });
+
+      // 總表篩選與排序
+      document.querySelectorAll('.sfilter-chip').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.sFilter = btn.dataset.sfilter;
+          document.querySelectorAll('.sfilter-chip').forEach(b => {
+            const active = b.dataset.sfilter === state.sFilter;
+            b.className = active
+              ? 'sfilter-chip px-3 py-1 rounded-full text-xs font-medium bg-slate-900 text-white'
+              : 'sfilter-chip px-3 py-1 rounded-full text-xs font-medium bg-slate-100 text-slate-600 hover:bg-slate-200';
+          });
+          renderSummaryTable();
+        });
+      });
+      document.querySelectorAll('#tab-summary th.sortable').forEach(th => {
+        th.addEventListener('click', () => {
+          const k = th.dataset.sort;
+          if (state.sSortKey === k) state.sSortDir = state.sSortDir === 'asc' ? 'desc' : 'asc';
+          else { state.sSortKey = k; state.sSortDir = (k === 'code' || k === 'name' || k === 'market' || k === 'date' || k === 'direction') ? 'asc' : 'desc'; }
+          renderSummaryTable();
+        });
+      });
+
+      // 異動明細篩選
+      document.getElementById('detailActionFilter').addEventListener('change', e => {
+        state.dAction = e.target.value;
+        renderDetailTable();
+      });
+      document.getElementById('detailMarketFilter').addEventListener('change', e => {
+        state.dMarket = e.target.value;
+        renderDetailTable();
+      });
+    });
+  </script>
+</body>
+</html>
