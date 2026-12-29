@@ -1,0 +1,10 @@
+etf-dashboard/
+   ├── index.html                        # 把右邊的 etf_dashboard_20261229.html 改名成這個
+   ├── build_data.py                     # 下方提供的 Python 腳本
+   ├── data.json                         # 自動產生的資料檔（不用手動建）
+   ├── data/                             # 每天把新的 CSV 丟進這裡！
+   │   ├── 00981a-20261229.csv
+   │   └── 00646-20261228.csv
+   └── .github/
+       └── workflows/
+           └── update-etf.yml            # 下方提供的自動化設定檔
