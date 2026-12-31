@@ -1539,7 +1539,7 @@
     "code": "00406A",
     "name": "主動中信台灣",
     "market": "TW",
-    "date": "2026/12/30",
+    "date": "2026/12/31",
     "price": "—",
     "nav": "—",
     "premAmt": "—",
@@ -1549,175 +1549,167 @@
     "holdings": [
       {
         "stock": "臺股期貨 202701(FITXN01.TF)",
-        "weight": 22.29,
-        "shares": 5750,
-        "weightDiff": -2.34,
-        "shareDiff": -610,
-        "action": "減碼"
+        "weight": 23.61,
+        "shares": 6170,
+        "weightDiff": 1.32,
+        "shareDiff": 420,
+        "action": "加碼"
       },
       {
         "stock": "台積電(2330)",
-        "weight": 8.88,
-        "shares": 8279000,
-        "weightDiff": 0.11,
-        "shareDiff": 0,
-        "action": "持平"
+        "weight": 9.23,
+        "shares": 8779000,
+        "weightDiff": 0.35,
+        "shareDiff": 500000,
+        "action": "加碼"
       },
       {
         "stock": "聯發科(2454)",
-        "weight": 6.61,
+        "weight": 6.62,
         "shares": 3595000,
-        "weightDiff": 0.06,
+        "weightDiff": 0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "台光電(2383)",
-        "weight": 6.16,
-        "shares": 3650000,
+        "weight": 6.22,
+        "shares": 3750000,
         "weightDiff": 0.06,
         "shareDiff": 100000,
         "action": "加碼"
       },
       {
         "stock": "奇鋐(3017)",
-        "weight": 5.96,
+        "weight": 5.8,
         "shares": 4939000,
-        "weightDiff": -0.18,
+        "weightDiff": -0.16,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "健策(3653)",
-        "weight": 4.7,
+        "weight": 4.59,
         "shares": 1707000,
-        "weightDiff": 0.03,
+        "weightDiff": -0.11,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "日月光投控(3711)",
-        "weight": 4.55,
+        "weight": 4.5,
         "shares": 17882000,
-        "weightDiff": -0.06,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "創意(3443)",
-        "weight": 3.8,
-        "shares": 1120000,
-        "weightDiff": 0.12,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "智邦(2345)",
-        "weight": 3.52,
-        "shares": 4177000,
-        "weightDiff": -0.02,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "旺矽(6223)",
-        "weight": 3.25,
-        "shares": 2150000,
-        "weightDiff": -0.09,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "台達電(2308)",
-        "weight": 2.63,
-        "shares": 4873000,
-        "weightDiff": 0.07,
-        "shareDiff": 170000,
-        "action": "加碼"
-      },
-      {
-        "stock": "南亞(1303)",
-        "weight": 2.32,
-        "shares": 24158000,
-        "weightDiff": 0.05,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "欣興(3037)",
-        "weight": 2.21,
-        "shares": 7078000,
-        "weightDiff": 0.68,
-        "shareDiff": 2000000,
-        "action": "加碼"
-      },
-      {
-        "stock": "貿聯-KY(3665)",
-        "weight": 1.75,
-        "shares": 2935800,
-        "weightDiff": 0.0,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "金像電(2368)",
-        "weight": 1.72,
-        "shares": 5603000,
         "weightDiff": -0.05,
         "shareDiff": 0,
         "action": "持平"
       },
       {
-        "stock": "穩懋(3105)",
-        "weight": 1.7,
-        "shares": 6066000,
+        "stock": "智邦(2345)",
+        "weight": 3.85,
+        "shares": 4177000,
+        "weightDiff": 0.33,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "創意(3443)",
+        "weight": 3.75,
+        "shares": 1120000,
+        "weightDiff": -0.05,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "旺矽(6223)",
+        "weight": 3.22,
+        "shares": 2150000,
         "weightDiff": -0.03,
         "shareDiff": 0,
         "action": "持平"
       },
       {
+        "stock": "欣興(3037)",
+        "weight": 2.68,
+        "shares": 8678000,
+        "weightDiff": 0.47,
+        "shareDiff": 1600000,
+        "action": "加碼"
+      },
+      {
+        "stock": "台達電(2308)",
+        "weight": 2.67,
+        "shares": 4873000,
+        "weightDiff": 0.04,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "南亞(1303)",
+        "weight": 2.16,
+        "shares": 24158000,
+        "weightDiff": -0.16,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "貿聯-KY(3665)",
+        "weight": 1.91,
+        "shares": 3235800,
+        "weightDiff": 0.16,
+        "shareDiff": 300000,
+        "action": "加碼"
+      },
+      {
+        "stock": "穩懋(3105)",
+        "weight": 1.68,
+        "shares": 6066000,
+        "weightDiff": -0.02,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
         "stock": "川湖(2059)",
-        "weight": 1.53,
+        "weight": 1.51,
         "shares": 496000,
-        "weightDiff": -0.06,
+        "weightDiff": -0.02,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "緯穎(6669)",
-        "weight": 1.24,
+        "weight": 1.19,
         "shares": 1524711,
-        "weightDiff": 0.13,
-        "shareDiff": 153000,
-        "action": "加碼"
+        "weightDiff": -0.05,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "大立光(3008)",
+        "weight": 1.08,
+        "shares": 504000,
+        "weightDiff": 0.03,
+        "shareDiff": 0,
+        "action": "持平"
       },
       {
         "stock": "富世達(6805)",
-        "weight": 1.08,
+        "weight": 1.07,
         "shares": 1643000,
         "weightDiff": -0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
-        "stock": "大立光(3008)",
-        "weight": 1.05,
-        "shares": 504000,
-        "weightDiff": -0.01,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
         "stock": "力旺(3529)",
-        "weight": 1.04,
+        "weight": 1.05,
         "shares": 527000,
-        "weightDiff": 0.0,
+        "weightDiff": 0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "聯電(2303)",
-        "weight": 1.01,
+        "weight": 1.0,
         "shares": 24368000,
         "weightDiff": -0.01,
         "shareDiff": 0,
@@ -1725,43 +1717,51 @@
       },
       {
         "stock": "信驊(5274)",
-        "weight": 0.98,
+        "weight": 1.0,
         "shares": 204000,
-        "weightDiff": -0.03,
+        "weightDiff": 0.02,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "華城(1519)",
-        "weight": 0.98,
+        "weight": 0.97,
         "shares": 3057000,
-        "weightDiff": -0.04,
+        "weightDiff": -0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "藥華藥(6446)",
-        "weight": 0.93,
+        "weight": 0.94,
         "shares": 1316000,
-        "weightDiff": -0.02,
+        "weightDiff": 0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "世芯-KY(3661)",
-        "weight": 0.93,
+        "weight": 0.94,
         "shares": 480000,
-        "weightDiff": 0.32,
-        "shareDiff": 160000,
-        "action": "加碼"
+        "weightDiff": 0.01,
+        "shareDiff": 0,
+        "action": "持平"
       },
       {
         "stock": "鴻海(2317)",
-        "weight": 0.91,
+        "weight": 0.9,
         "shares": 8145000,
         "weightDiff": -0.01,
         "shareDiff": 0,
         "action": "持平"
+      },
+      {
+        "stock": "金像電(2368)",
+        "weight": 0.85,
+        "shares": 2803000,
+        "weightDiff": -0.87,
+        "shareDiff": -2800000,
+        "action": "減碼"
       },
       {
         "stock": "國泰金(2882)",
@@ -1773,33 +1773,25 @@
       },
       {
         "stock": "高力(8996)",
-        "weight": 0.76,
+        "weight": 0.75,
         "shares": 1209000,
-        "weightDiff": 0.01,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "台化(1326)",
-        "weight": 0.72,
-        "shares": 22900000,
-        "weightDiff": 0.0,
+        "weightDiff": -0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "富喬(1815)",
-        "weight": 0.71,
+        "weight": 0.7,
         "shares": 16400000,
         "weightDiff": -0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
-        "stock": "和碩(4938)",
-        "weight": 0.64,
-        "shares": 13800000,
-        "weightDiff": 0.0,
+        "stock": "台化(1326)",
+        "weight": 0.68,
+        "shares": 22900000,
+        "weightDiff": -0.04,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -1807,15 +1799,23 @@
         "stock": "大聯大(3702)",
         "weight": 0.64,
         "shares": 14500000,
-        "weightDiff": -0.02,
+        "weightDiff": 0.0,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "和碩(4938)",
+        "weight": 0.63,
+        "shares": 13800000,
+        "weightDiff": -0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "穎崴(6515)",
-        "weight": 0.61,
+        "weight": 0.6,
         "shares": 463000,
-        "weightDiff": -0.02,
+        "weightDiff": -0.01,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -1823,7 +1823,7 @@
         "stock": "中砂(1560)",
         "weight": 0.55,
         "shares": 1888000,
-        "weightDiff": -0.01,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -1837,17 +1837,17 @@
       },
       {
         "stock": "精測(6510)",
-        "weight": 0.5,
+        "weight": 0.49,
         "shares": 581000,
-        "weightDiff": 0.0,
+        "weightDiff": -0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "元大金(2885)",
-        "weight": 0.49,
+        "weight": 0.48,
         "shares": 16656000,
-        "weightDiff": 0.0,
+        "weightDiff": -0.01,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -1855,7 +1855,7 @@
         "stock": "鴻勁(7769)",
         "weight": 0.46,
         "shares": 374000,
-        "weightDiff": -0.01,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -1869,17 +1869,9 @@
       },
       {
         "stock": "台新新光金(2887)",
-        "weight": 0.45,
+        "weight": 0.43,
         "shares": 28760000,
-        "weightDiff": 0.0,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "聯茂(6213)",
-        "weight": 0.39,
-        "shares": 1821000,
-        "weightDiff": 0.01,
+        "weightDiff": -0.02,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -1892,9 +1884,9 @@
         "action": "持平"
       },
       {
-        "stock": "研華(2395)",
-        "weight": 0.37,
-        "shares": 917000,
+        "stock": "聯茂(6213)",
+        "weight": 0.38,
+        "shares": 1821000,
         "weightDiff": -0.01,
         "shareDiff": 0,
         "action": "持平"
@@ -1903,9 +1895,17 @@
         "stock": "嘉澤(3533)",
         "weight": 0.36,
         "shares": 412000,
-        "weightDiff": 0.12,
-        "shareDiff": 137000,
-        "action": "加碼"
+        "weightDiff": 0.0,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "研華(2395)",
+        "weight": 0.36,
+        "shares": 917000,
+        "weightDiff": -0.01,
+        "shareDiff": 0,
+        "action": "持平"
       },
       {
         "stock": "玉山金(2884)",
@@ -1916,18 +1916,18 @@
         "action": "持平"
       },
       {
-        "stock": "廣達(2382)",
+        "stock": "啟碁(6285)",
         "weight": 0.29,
-        "shares": 2054000,
-        "weightDiff": -0.01,
+        "shares": 2077000,
+        "weightDiff": 0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
-        "stock": "啟碁(6285)",
-        "weight": 0.28,
-        "shares": 2077000,
-        "weightDiff": 0.01,
+        "stock": "廣達(2382)",
+        "weight": 0.29,
+        "shares": 2054000,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -1935,7 +1935,7 @@
         "stock": "金居(8358)",
         "weight": 0.27,
         "shares": 2353000,
-        "weightDiff": -0.01,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -1953,7 +1953,7 @@
     "code": "00407A",
     "name": "主動凱基台灣",
     "market": "TW",
-    "date": "2026/12/30",
+    "date": "2026/12/31",
     "price": "—",
     "nav": "—",
     "premAmt": "—",
@@ -1963,87 +1963,87 @@
     "holdings": [
       {
         "stock": "台積電(2330)",
-        "weight": 13.47,
+        "weight": 13.31,
         "shares": 1122000,
-        "weightDiff": 0.2,
+        "weightDiff": -0.16,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "聯發科(2454)",
-        "weight": 7.8,
+        "weight": 7.84,
         "shares": 380000,
-        "weightDiff": 0.08,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "台光電(2383)",
-        "weight": 6.46,
-        "shares": 343000,
-        "weightDiff": -0.11,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "奇鋐(3017)",
-        "weight": 6.27,
-        "shares": 466000,
-        "weightDiff": -0.2,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "智邦(2345)",
-        "weight": 5.21,
-        "shares": 554000,
-        "weightDiff": -0.03,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "創意(3443)",
-        "weight": 4.96,
-        "shares": 131000,
-        "weightDiff": 0.16,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "健策(3653)",
-        "weight": 4.89,
-        "shares": 159000,
         "weightDiff": 0.04,
         "shareDiff": 0,
         "action": "持平"
       },
       {
+        "stock": "台光電(2383)",
+        "weight": 6.38,
+        "shares": 343000,
+        "weightDiff": -0.08,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "奇鋐(3017)",
+        "weight": 6.13,
+        "shares": 466000,
+        "weightDiff": -0.14,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "智邦(2345)",
+        "weight": 5.73,
+        "shares": 554000,
+        "weightDiff": 0.52,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "創意(3443)",
+        "weight": 4.92,
+        "shares": 131000,
+        "weightDiff": -0.04,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "健策(3653)",
+        "weight": 4.79,
+        "shares": 159000,
+        "weightDiff": -0.1,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
         "stock": "日月光投控(3711)",
-        "weight": 4.08,
+        "weight": 4.06,
         "shares": 1439000,
-        "weightDiff": -0.06,
+        "weightDiff": -0.02,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "欣興(3037)",
-        "weight": 4.07,
+        "weight": 4.05,
         "shares": 1170000,
-        "weightDiff": 0.14,
+        "weightDiff": -0.02,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "台達電(2308)",
-        "weight": 2.29,
+        "weight": 2.34,
         "shares": 381000,
-        "weightDiff": -0.03,
+        "weightDiff": 0.05,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "世芯-KY(3661)",
-        "weight": 2.27,
+        "weight": 2.3,
         "shares": 105000,
         "weightDiff": 0.03,
         "shareDiff": 0,
@@ -2053,7 +2053,7 @@
         "stock": "貿聯-KY(3665)",
         "weight": 1.95,
         "shares": 294000,
-        "weightDiff": -0.01,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -2061,77 +2061,77 @@
         "stock": "高力(8996)",
         "weight": 1.87,
         "shares": 268000,
-        "weightDiff": 0.03,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "信驊(5274)",
-        "weight": 1.82,
-        "shares": 33900,
-        "weightDiff": -0.05,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "旺矽(6223)",
-        "weight": 1.77,
-        "shares": 105000,
-        "weightDiff": -0.05,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "南亞(1303)",
-        "weight": 1.68,
-        "shares": 1567000,
-        "weightDiff": 0.03,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "大立光(3008)",
-        "weight": 1.6,
-        "shares": 69000,
-        "weightDiff": -0.02,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "力旺(3529)",
-        "weight": 1.49,
-        "shares": 68000,
-        "weightDiff": -0.01,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "光寶科(2301)",
-        "weight": 1.48,
-        "shares": 1189000,
-        "weightDiff": -0.03,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "萬海(2615)",
-        "weight": 1.24,
-        "shares": 2072000,
-        "weightDiff": 0.03,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "聯亞(3081)",
-        "weight": 1.21,
-        "shares": 157000,
         "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
       {
+        "stock": "信驊(5274)",
+        "weight": 1.86,
+        "shares": 33900,
+        "weightDiff": 0.04,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "旺矽(6223)",
+        "weight": 1.76,
+        "shares": 105000,
+        "weightDiff": -0.01,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "大立光(3008)",
+        "weight": 1.66,
+        "shares": 69000,
+        "weightDiff": 0.06,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "南亞(1303)",
+        "weight": 1.57,
+        "shares": 1567000,
+        "weightDiff": -0.11,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "光寶科(2301)",
+        "weight": 1.51,
+        "shares": 1189000,
+        "weightDiff": 0.03,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "力旺(3529)",
+        "weight": 1.51,
+        "shares": 68000,
+        "weightDiff": 0.02,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "萬海(2615)",
+        "weight": 1.23,
+        "shares": 2072000,
+        "weightDiff": -0.01,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "聯亞(3081)",
+        "weight": 1.19,
+        "shares": 157000,
+        "weightDiff": -0.02,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
         "stock": "嘉澤(3533)",
-        "weight": 1.04,
+        "weight": 1.05,
         "shares": 107000,
         "weightDiff": 0.01,
         "shareDiff": 0,
@@ -2139,33 +2139,33 @@
       },
       {
         "stock": "緯創(3231)",
-        "weight": 0.97,
+        "weight": 0.98,
         "shares": 1178000,
-        "weightDiff": -0.01,
+        "weightDiff": 0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "華通(2313)",
-        "weight": 0.88,
+        "weight": 0.87,
         "shares": 860000,
-        "weightDiff": -0.02,
+        "weightDiff": -0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "鈊象(3293)",
-        "weight": 0.86,
+        "weight": 0.85,
         "shares": 191000,
-        "weightDiff": 0.0,
+        "weightDiff": -0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "緯穎(6669)",
-        "weight": 0.86,
+        "weight": 0.83,
         "shares": 94644,
-        "weightDiff": 0.0,
+        "weightDiff": -0.03,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -2173,7 +2173,7 @@
         "stock": "金像電(2368)",
         "weight": 0.83,
         "shares": 242000,
-        "weightDiff": -0.02,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -2181,15 +2181,23 @@
         "stock": "中砂(1560)",
         "weight": 0.81,
         "shares": 249000,
-        "weightDiff": -0.01,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "玉晶光(3406)",
-        "weight": 0.79,
+        "weight": 0.77,
         "shares": 206000,
-        "weightDiff": -0.01,
+        "weightDiff": -0.02,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "儒鴻(1476)",
+        "weight": 0.73,
+        "shares": 339000,
+        "weightDiff": 0.03,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -2197,21 +2205,13 @@
         "stock": "川湖(2059)",
         "weight": 0.72,
         "shares": 21000,
-        "weightDiff": -0.03,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "儒鴻(1476)",
-        "weight": 0.7,
-        "shares": 339000,
         "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "長榮航(2618)",
-        "weight": 0.67,
+        "weight": 0.69,
         "shares": 2566000,
         "weightDiff": 0.02,
         "shareDiff": 0,
@@ -2219,9 +2219,9 @@
       },
       {
         "stock": "昇達科(3491)",
-        "weight": 0.64,
+        "weight": 0.66,
         "shares": 78000,
-        "weightDiff": 0.0,
+        "weightDiff": 0.02,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -2229,47 +2229,39 @@
         "stock": "穩懋(3105)",
         "weight": 0.59,
         "shares": 190000,
-        "weightDiff": -0.02,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "致茂(2360)",
-        "weight": 0.56,
+        "weight": 0.57,
         "shares": 108000,
-        "weightDiff": 0.0,
+        "weightDiff": 0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "藥華藥(6446)",
-        "weight": 0.52,
+        "weight": 0.53,
         "shares": 66000,
-        "weightDiff": -0.01,
+        "weightDiff": 0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "創見(2451)",
-        "weight": 0.47,
+        "weight": 0.48,
         "shares": 282000,
-        "weightDiff": 0.0,
+        "weightDiff": 0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
-        "stock": "聯電(2303)",
-        "weight": 0.42,
-        "shares": 900000,
-        "weightDiff": 0.0,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "國巨*(2327)",
+        "stock": "瑞昱(2379)",
         "weight": 0.41,
-        "shares": 218000,
-        "weightDiff": 0.0,
+        "shares": 78000,
+        "weightDiff": 0.02,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -2282,10 +2274,18 @@
         "action": "持平"
       },
       {
-        "stock": "瑞昱(2379)",
-        "weight": 0.39,
-        "shares": 78000,
-        "weightDiff": 0.0,
+        "stock": "聯電(2303)",
+        "weight": 0.41,
+        "shares": 900000,
+        "weightDiff": -0.01,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "國巨*(2327)",
+        "weight": 0.4,
+        "shares": 218000,
+        "weightDiff": -0.01,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -2293,7 +2293,7 @@
         "stock": "萬潤(6187)",
         "weight": 0.38,
         "shares": 109000,
-        "weightDiff": -0.01,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -2301,29 +2301,29 @@
         "stock": "富世達(6805)",
         "weight": 0.37,
         "shares": 51000,
-        "weightDiff": -0.01,
+        "weightDiff": 0.0,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "群聯(8299)",
+        "weight": 0.36,
+        "shares": 35000,
+        "weightDiff": 0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "南亞科(2408)",
-        "weight": 0.36,
+        "weight": 0.35,
         "shares": 230000,
         "weightDiff": -0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
-        "stock": "群聯(8299)",
-        "weight": 0.35,
-        "shares": 35000,
-        "weightDiff": 0.0,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
         "stock": "威剛(3260)",
-        "weight": 0.33,
+        "weight": 0.32,
         "shares": 197828,
         "weightDiff": -0.01,
         "shareDiff": 0,
@@ -2331,25 +2331,25 @@
       },
       {
         "stock": "精測(6510)",
-        "weight": 0.31,
+        "weight": 0.3,
         "shares": 32000,
-        "weightDiff": 0.0,
+        "weightDiff": -0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "崇越(5434)",
-        "weight": 0.21,
+        "weight": 0.2,
         "shares": 91000,
-        "weightDiff": 0.0,
+        "weightDiff": -0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "愛普*(6531)",
-        "weight": 0.19,
+        "weight": 0.18,
         "shares": 79000,
-        "weightDiff": 0.0,
+        "weightDiff": -0.01,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -2357,7 +2357,7 @@
         "stock": "南電(8046)",
         "weight": 0.14,
         "shares": 53000,
-        "weightDiff": -0.01,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       }
@@ -3233,7 +3233,7 @@
     "code": "00662",
     "name": "富邦NASDAQ",
     "market": "OVERSEAS",
-    "date": "2026/12/29",
+    "date": "2026/12/30",
     "price": "—",
     "nav": "—",
     "premAmt": "—",
@@ -3243,25 +3243,25 @@
     "holdings": [
       {
         "stock": "Apple(AAPL.US)",
-        "weight": 7.48,
+        "weight": 7.46,
         "shares": 780977,
-        "weightDiff": 0.04,
+        "weightDiff": -0.02,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "Microsoft(MSFT.US)",
-        "weight": 5.14,
+        "weight": 5.19,
         "shares": 399093,
-        "weightDiff": 0.01,
+        "weightDiff": 0.04,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "NVIDIA(NVDA.US)",
-        "weight": 5.06,
+        "weight": 4.98,
         "shares": 1295164,
-        "weightDiff": -0.03,
+        "weightDiff": -0.09,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -3269,31 +3269,39 @@
         "stock": "Amazon(AMZN.US)",
         "weight": 4.44,
         "shares": 581111,
-        "weightDiff": 0.03,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "Broadcom(AVGO.US)",
-        "weight": 4.26,
+        "weight": 4.24,
         "shares": 383367,
-        "weightDiff": -0.04,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "Meta(META.US)",
-        "weight": 3.58,
-        "shares": 177843,
         "weightDiff": -0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
+        "stock": "Meta(META.US)",
+        "weight": 3.53,
+        "shares": 177843,
+        "weightDiff": -0.06,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
         "stock": "SpaceX(SPCX.US)",
-        "weight": 3.52,
+        "weight": 3.47,
         "shares": 816838,
-        "weightDiff": 0.02,
+        "weightDiff": -0.05,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "Tesla(TSLA.US)",
+        "weight": 3.46,
+        "shares": 317446,
+        "weightDiff": 0.06,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -3301,93 +3309,85 @@
         "stock": "AMD(AMD.US)",
         "weight": 3.42,
         "shares": 257088,
-        "weightDiff": -0.03,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "Tesla(TSLA.US)",
-        "weight": 3.4,
-        "shares": 317446,
-        "weightDiff": 0.01,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "Micron(MU.US)",
-        "weight": 3.24,
+        "weight": 3.2,
         "shares": 163164,
-        "weightDiff": -0.13,
+        "weightDiff": -0.04,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "Walmart(WMT.US)",
-        "weight": 3.01,
+        "weight": 3.0,
         "shares": 866403,
-        "weightDiff": 0.03,
+        "weightDiff": -0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "Anthropic(ANT.US)",
-        "weight": 2.82,
+        "weight": 2.9,
         "shares": 671996,
-        "weightDiff": -0.05,
+        "weightDiff": 0.08,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "Alphabet - Class A Common Stock(GOOGL.US)",
-        "weight": 2.52,
+        "weight": 2.51,
         "shares": 316428,
-        "weightDiff": -0.03,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "Alphabet - Class C Capital Stock(GOOG.US)",
-        "weight": 2.36,
-        "shares": 299822,
-        "weightDiff": -0.02,
+        "weightDiff": -0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "Cisco(CSCO.US)",
-        "weight": 2.31,
+        "weight": 2.37,
         "shares": 612397,
         "weightDiff": 0.06,
         "shareDiff": 0,
         "action": "持平"
       },
       {
+        "stock": "Alphabet - Class C Capital Stock(GOOG.US)",
+        "weight": 2.35,
+        "shares": 299822,
+        "weightDiff": -0.01,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
         "stock": "Palantir Technologies(PLTR.US)",
-        "weight": 2.08,
+        "weight": 2.14,
         "shares": 358308,
-        "weightDiff": 0.03,
+        "weightDiff": 0.06,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "Costco(COST.US)",
-        "weight": 2.03,
+        "weight": 2.04,
         "shares": 68833,
-        "weightDiff": 0.02,
+        "weightDiff": 0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "Palo Alto(PANW.US)",
-        "weight": 1.81,
+        "weight": 1.87,
         "shares": 127533,
-        "weightDiff": 0.04,
+        "weightDiff": 0.07,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "Intel(INTC.US)",
-        "weight": 1.32,
+        "weight": 1.31,
         "shares": 825601,
         "weightDiff": -0.01,
         "shareDiff": 0,
@@ -3395,25 +3395,17 @@
       },
       {
         "stock": "CrowdStrike Holdings(CRWD.US)",
-        "weight": 1.18,
+        "weight": 1.22,
         "shares": 160087,
-        "weightDiff": 0.02,
+        "weightDiff": 0.05,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "Texas Instruments(TXN.US)",
-        "weight": 1.16,
+        "weight": 1.15,
         "shares": 141936,
         "weightDiff": -0.01,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "Netflix(NFLX.US)",
-        "weight": 1.12,
-        "shares": 637852,
-        "weightDiff": -0.02,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -3421,37 +3413,45 @@
         "stock": "Amgen Inc.(AMGN.US)",
         "weight": 1.12,
         "shares": 84022,
-        "weightDiff": 0.01,
+        "weightDiff": 0.0,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "Netflix(NFLX.US)",
+        "weight": 1.12,
+        "shares": 637852,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "2027/03小型那斯達克100指數",
-        "weight": 1.09,
-        "shares": 70,
+        "weight": 1.05,
+        "shares": 67,
+        "weightDiff": -0.05,
+        "shareDiff": -3,
+        "action": "減碼"
+      },
+      {
+        "stock": "Linde(LIN.US)",
+        "weight": 1.01,
+        "shares": 71311,
         "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "Applied Materials(AMAT.US)",
-        "weight": 1.02,
+        "weight": 1.01,
         "shares": 123273,
-        "weightDiff": -0.01,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "Linde(LIN.US)",
-        "weight": 1.02,
-        "shares": 71311,
-        "weightDiff": 0.01,
+        "weightDiff": -0.02,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "Lam Research(LRCX.US)",
-        "weight": 0.98,
+        "weight": 0.96,
         "shares": 194039,
         "weightDiff": -0.02,
         "shareDiff": 0,
@@ -3461,7 +3461,7 @@
         "stock": "Shopify(SHOP.US)",
         "weight": 0.93,
         "shares": 187713,
-        "weightDiff": 0.02,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -3469,39 +3469,39 @@
         "stock": "Gilead Sciences(GILD.US)",
         "weight": 0.89,
         "shares": 192667,
-        "weightDiff": 0.01,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "PepsiCo(PEP.US)",
-        "weight": 0.85,
+        "weight": 0.84,
         "shares": 214123,
-        "weightDiff": 0.01,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "T-Mobile US(TMUS.US)",
-        "weight": 0.79,
-        "shares": 164544,
-        "weightDiff": 0.01,
+        "weightDiff": -0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "KLA(KLAC.US)",
-        "weight": 0.79,
+        "weight": 0.78,
         "shares": 202394,
         "weightDiff": -0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
+        "stock": "T-Mobile US(TMUS.US)",
+        "weight": 0.78,
+        "shares": 164544,
+        "weightDiff": -0.01,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
         "stock": "QUALCOMM(QCOM.US)",
-        "weight": 0.76,
+        "weight": 0.75,
         "shares": 166207,
-        "weightDiff": 0.0,
+        "weightDiff": -0.01,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -3515,9 +3515,17 @@
       },
       {
         "stock": "Fortinet(FTNT.US)",
-        "weight": 0.66,
+        "weight": 0.69,
         "shares": 114125,
-        "weightDiff": 0.02,
+        "weightDiff": 0.03,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "Applovin(APP.US)",
+        "weight": 0.65,
+        "shares": 46796,
+        "weightDiff": 0.01,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -3530,10 +3538,10 @@
         "action": "持平"
       },
       {
-        "stock": "Applovin(APP.US)",
-        "weight": 0.64,
-        "shares": 46796,
-        "weightDiff": 0.0,
+        "stock": "Seagate(STX.US)",
+        "weight": 0.61,
+        "shares": 35661,
+        "weightDiff": 0.01,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -3541,15 +3549,15 @@
         "stock": "Marvell(MRVL.US)",
         "weight": 0.61,
         "shares": 136381,
-        "weightDiff": -0.01,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
       {
-        "stock": "Seagate(STX.US)",
-        "weight": 0.6,
-        "shares": 35661,
-        "weightDiff": 0.0,
+        "stock": "Western Digital(WDC.US)",
+        "weight": 0.58,
+        "shares": 58146,
+        "weightDiff": 0.01,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -3562,18 +3570,10 @@
         "action": "持平"
       },
       {
-        "stock": "Western Digital(WDC.US)",
-        "weight": 0.57,
-        "shares": 58146,
-        "weightDiff": -0.01,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
         "stock": "Automatic Data Processing(ADP.US)",
         "weight": 0.55,
         "shares": 61320,
-        "weightDiff": 0.01,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -3581,7 +3581,7 @@
         "stock": "ASML Holding(ASML.US)",
         "weight": 0.55,
         "shares": 14282,
-        "weightDiff": -0.01,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -3605,7 +3605,15 @@
         "stock": "Regeneron Pharmaceuticals(REGN.US)",
         "weight": 0.46,
         "shares": 15786,
-        "weightDiff": 0.01,
+        "weightDiff": 0.0,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "Moderna(MRNA.US)",
+        "weight": 0.46,
+        "shares": 62851,
+        "weightDiff": 0.02,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -3613,15 +3621,7 @@
         "stock": "Marriott International(MAR.US)",
         "weight": 0.46,
         "shares": 39999,
-        "weightDiff": 0.01,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "Moderna(MRNA.US)",
-        "weight": 0.44,
-        "shares": 62851,
-        "weightDiff": 0.03,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -3634,12 +3634,34 @@
         "action": "持平"
       },
       {
-        "stock": "Constellation(CEG.US)",
+        "stock": "Comcast(CMCSA.US)",
         "weight": 0.42,
-        "shares": 54617,
-        "weightDiff": 0.01,
+        "shares": 550125,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
+      }
+    ]
+  },
+  {
+    "code": "006685L",
+    "name": "006685L",
+    "market": "TW",
+    "date": "2026/12/31",
+    "price": "—",
+    "nav": "—",
+    "premAmt": "—",
+    "premPct": "—",
+    "premPctNum": null,
+    "source": "CSV自動更新",
+    "holdings": [
+      {
+        "stock": "台指期202701(FITXN01.TF)",
+        "weight": 200.7,
+        "shares": 24231,
+        "weightDiff": 0.72,
+        "shareDiff": -110,
+        "action": "減碼"
       }
     ]
   },
@@ -3669,7 +3691,7 @@
     "code": "00878",
     "name": "國泰永續高股息",
     "market": "TW",
-    "date": "2026/12/30",
+    "date": "2026/12/31",
     "price": "—",
     "nav": "—",
     "premAmt": "—",
@@ -3679,251 +3701,251 @@
     "holdings": [
       {
         "stock": "廣達(2382)",
-        "weight": 9.12,
-        "shares": 186286000,
-        "weightDiff": -0.13,
-        "shareDiff": 0,
-        "action": "持平"
+        "weight": 8.96,
+        "shares": 186406000,
+        "weightDiff": -0.16,
+        "shareDiff": 120000,
+        "action": "加碼"
       },
       {
         "stock": "中信金(2891)",
-        "weight": 8.3,
-        "shares": 839667000,
-        "weightDiff": 0.1,
-        "shareDiff": 0,
-        "action": "持平"
+        "weight": 8.25,
+        "shares": 840089000,
+        "weightDiff": -0.05,
+        "shareDiff": 422000,
+        "action": "加碼"
       },
       {
         "stock": "中華電(2412)",
-        "weight": 6.71,
-        "shares": 226287000,
-        "weightDiff": 0.09,
-        "shareDiff": 0,
-        "action": "持平"
+        "weight": 6.7,
+        "shares": 226401000,
+        "weightDiff": -0.01,
+        "shareDiff": 114000,
+        "action": "加碼"
       },
       {
         "stock": "兆豐金(2886)",
         "weight": 4.86,
-        "shares": 664125964,
-        "weightDiff": 0.05,
-        "shareDiff": 0,
-        "action": "持平"
+        "shares": 664459964,
+        "weightDiff": 0.0,
+        "shareDiff": 334000,
+        "action": "加碼"
       },
       {
         "stock": "聯電(2303)",
-        "weight": 4.69,
-        "shares": 329233000,
-        "weightDiff": -0.06,
-        "shareDiff": 0,
-        "action": "持平"
+        "weight": 4.64,
+        "shares": 329398000,
+        "weightDiff": -0.05,
+        "shareDiff": 165000,
+        "action": "加碼"
       },
       {
         "stock": "華碩(2357)",
-        "weight": 4.52,
-        "shares": 33343000,
-        "weightDiff": -0.06,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "聯發科(2454)",
-        "weight": 3.75,
-        "shares": 5942000,
-        "weightDiff": 0.04,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "台灣大(3045)",
-        "weight": 3.6,
-        "shares": 164698000,
-        "weightDiff": 0.07,
-        "shareDiff": 0,
-        "action": "持平"
+        "weight": 4.53,
+        "shares": 33363000,
+        "weightDiff": 0.01,
+        "shareDiff": 20000,
+        "action": "加碼"
       },
       {
         "stock": "瑞昱(2379)",
-        "weight": 3.6,
-        "shares": 23160000,
+        "weight": 3.77,
+        "shares": 23172000,
+        "weightDiff": 0.17,
+        "shareDiff": 12000,
+        "action": "加碼"
+      },
+      {
+        "stock": "聯發科(2454)",
+        "weight": 3.77,
+        "shares": 5947000,
         "weightDiff": 0.02,
-        "shareDiff": 0,
-        "action": "持平"
+        "shareDiff": 5000,
+        "action": "加碼"
       },
       {
         "stock": "光寶科(2301)",
-        "weight": 3.55,
+        "weight": 3.61,
         "shares": 92669000,
-        "weightDiff": -0.07,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "統一(1216)",
-        "weight": 3.33,
-        "shares": 251901000,
-        "weightDiff": 0.04,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "群聯(8299)",
-        "weight": 3.07,
-        "shares": 10046000,
-        "weightDiff": 0.02,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "日月光投控(3711)",
-        "weight": 2.84,
-        "shares": 32546000,
-        "weightDiff": -0.04,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "遠傳(4904)",
-        "weight": 2.78,
-        "shares": 159456000,
-        "weightDiff": 0.03,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "元大金(2885)",
-        "weight": 2.68,
-        "shares": 265771056,
-        "weightDiff": 0.02,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "台新新光金(2887)",
-        "weight": 2.59,
-        "shares": 484346270,
-        "weightDiff": -0.02,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "國泰金(2882)",
-        "weight": 2.52,
-        "shares": 157108486,
-        "weightDiff": 0.0,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "富邦金(2881)",
-        "weight": 2.43,
-        "shares": 112200945,
-        "weightDiff": 0.02,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "華南金(2880)",
-        "weight": 2.4,
-        "shares": 393087250,
-        "weightDiff": -0.02,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "緯創(3231)",
-        "weight": 2.34,
-        "shares": 92473000,
-        "weightDiff": -0.03,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "台股期貨 2027/01(FITXN01.TF)",
-        "weight": 2.28,
-        "shares": 1714,
-        "weightDiff": 0.0,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "永豐金(2890)",
-        "weight": 2.25,
-        "shares": 409329000,
-        "weightDiff": 0.0,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "第一金(2892)",
-        "weight": 2.25,
-        "shares": 410437000,
-        "weightDiff": 0.0,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "臻鼎-KY(4958)",
-        "weight": 2.04,
-        "shares": 44740000,
-        "weightDiff": -0.02,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "聯詠(3034)",
-        "weight": 2.03,
-        "shares": 27221000,
-        "weightDiff": -0.04,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "長榮航(2618)",
-        "weight": 1.94,
-        "shares": 240566000,
         "weightDiff": 0.06,
         "shareDiff": 0,
         "action": "持平"
       },
       {
-        "stock": "上海商銀(5876)",
-        "weight": 1.81,
-        "shares": 217071845,
-        "weightDiff": -0.03,
+        "stock": "台灣大(3045)",
+        "weight": 3.61,
+        "shares": 164781000,
+        "weightDiff": 0.01,
+        "shareDiff": 83000,
+        "action": "加碼"
+      },
+      {
+        "stock": "統一(1216)",
+        "weight": 3.36,
+        "shares": 251901000,
+        "weightDiff": 0.03,
         "shareDiff": 0,
         "action": "持平"
+      },
+      {
+        "stock": "群聯(8299)",
+        "weight": 3.14,
+        "shares": 10046000,
+        "weightDiff": 0.07,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "日月光投控(3711)",
+        "weight": 2.82,
+        "shares": 32571000,
+        "weightDiff": -0.02,
+        "shareDiff": 25000,
+        "action": "加碼"
+      },
+      {
+        "stock": "遠傳(4904)",
+        "weight": 2.79,
+        "shares": 159456000,
+        "weightDiff": 0.01,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "元大金(2885)",
+        "weight": 2.62,
+        "shares": 265905056,
+        "weightDiff": -0.06,
+        "shareDiff": 134000,
+        "action": "加碼"
+      },
+      {
+        "stock": "國泰金(2882)",
+        "weight": 2.52,
+        "shares": 157187486,
+        "weightDiff": 0.0,
+        "shareDiff": 79000,
+        "action": "加碼"
+      },
+      {
+        "stock": "台新新光金(2887)",
+        "weight": 2.52,
+        "shares": 484589270,
+        "weightDiff": -0.07,
+        "shareDiff": 243000,
+        "action": "加碼"
+      },
+      {
+        "stock": "富邦金(2881)",
+        "weight": 2.42,
+        "shares": 112256945,
+        "weightDiff": -0.01,
+        "shareDiff": 56000,
+        "action": "加碼"
+      },
+      {
+        "stock": "緯創(3231)",
+        "weight": 2.36,
+        "shares": 92553000,
+        "weightDiff": 0.02,
+        "shareDiff": 80000,
+        "action": "加碼"
+      },
+      {
+        "stock": "華南金(2880)",
+        "weight": 2.36,
+        "shares": 393284250,
+        "weightDiff": -0.04,
+        "shareDiff": 197000,
+        "action": "加碼"
+      },
+      {
+        "stock": "永豐金(2890)",
+        "weight": 2.26,
+        "shares": 409535000,
+        "weightDiff": 0.01,
+        "shareDiff": 206000,
+        "action": "加碼"
+      },
+      {
+        "stock": "台股期貨 2027/01(FITXN01.TF)",
+        "weight": 2.26,
+        "shares": 1714,
+        "weightDiff": -0.02,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "第一金(2892)",
+        "weight": 2.26,
+        "shares": 410643000,
+        "weightDiff": 0.01,
+        "shareDiff": 206000,
+        "action": "加碼"
+      },
+      {
+        "stock": "聯詠(3034)",
+        "weight": 2.05,
+        "shares": 27235000,
+        "weightDiff": 0.02,
+        "shareDiff": 14000,
+        "action": "加碼"
+      },
+      {
+        "stock": "臻鼎-KY(4958)",
+        "weight": 2.04,
+        "shares": 44775000,
+        "weightDiff": 0.0,
+        "shareDiff": 35000,
+        "action": "加碼"
+      },
+      {
+        "stock": "長榮航(2618)",
+        "weight": 1.99,
+        "shares": 240687000,
+        "weightDiff": 0.05,
+        "shareDiff": 121000,
+        "action": "加碼"
+      },
+      {
+        "stock": "上海商銀(5876)",
+        "weight": 1.81,
+        "shares": 217180845,
+        "weightDiff": 0.0,
+        "shareDiff": 109000,
+        "action": "加碼"
       },
       {
         "stock": "世界(5347)",
-        "weight": 1.72,
-        "shares": 84145442,
-        "weightDiff": 0.0,
-        "shareDiff": 0,
-        "action": "持平"
+        "weight": 1.69,
+        "shares": 84187442,
+        "weightDiff": -0.03,
+        "shareDiff": 42000,
+        "action": "加碼"
       },
       {
         "stock": "統一超(2912)",
-        "weight": 1.58,
+        "weight": 1.61,
         "shares": 45876000,
-        "weightDiff": 0.0,
+        "weightDiff": 0.03,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "技嘉(2376)",
-        "weight": 1.32,
-        "shares": 30041000,
-        "weightDiff": -0.01,
-        "shareDiff": 0,
-        "action": "持平"
+        "weight": 1.3,
+        "shares": 30056000,
+        "weightDiff": -0.02,
+        "shareDiff": 15000,
+        "action": "加碼"
       },
       {
         "stock": "英業達(2356)",
-        "weight": 1.12,
-        "shares": 160654000,
+        "weight": 1.11,
+        "shares": 160735000,
         "weightDiff": -0.01,
-        "shareDiff": 0,
-        "action": "持平"
+        "shareDiff": 81000,
+        "action": "加碼"
       }
     ]
   },
@@ -3931,7 +3953,7 @@
     "code": "00888",
     "name": "永豐台灣ESG",
     "market": "TW",
-    "date": "2026/12/30",
+    "date": "2026/12/31",
     "price": "—",
     "nav": "—",
     "premAmt": "—",
@@ -3941,41 +3963,41 @@
     "holdings": [
       {
         "stock": "台積電(2330)",
-        "weight": 32.8,
+        "weight": 33.04,
         "shares": 3109728,
-        "weightDiff": -0.59,
+        "weightDiff": -0.17,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "聯電(2303)",
-        "weight": 13.22,
+        "weight": 12.97,
         "shares": 31610654,
-        "weightDiff": 0.15,
+        "weightDiff": -0.07,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "日月光投控(3711)",
-        "weight": 6.27,
+        "weight": 6.18,
         "shares": 2445764,
-        "weightDiff": 0.1,
+        "weightDiff": 0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "台灣大(3045)",
-        "weight": 4.28,
+        "weight": 4.4,
         "shares": 6894776,
-        "weightDiff": -0.05,
+        "weightDiff": 0.03,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "中信金(2891)",
-        "weight": 3.36,
+        "weight": 3.4,
         "shares": 11878114,
-        "weightDiff": 0.01,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -3983,7 +4005,7 @@
         "stock": "緯創(3231)",
         "weight": 3.17,
         "shares": 4257594,
-        "weightDiff": 0.01,
+        "weightDiff": 0.04,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -3991,109 +4013,109 @@
         "stock": "光寶科(2301)",
         "weight": 2.88,
         "shares": 2538192,
-        "weightDiff": 0.11,
+        "weightDiff": 0.06,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "台達電(2308)",
-        "weight": 2.66,
+        "weight": 2.71,
         "shares": 491175,
-        "weightDiff": 0.06,
+        "weightDiff": 0.08,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "聯發科(2454)",
-        "weight": 2.2,
+        "weight": 2.25,
         "shares": 121612,
-        "weightDiff": 0.06,
+        "weightDiff": 0.03,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "臻鼎-KY(4958)",
-        "weight": 2.11,
+        "weight": 2.1,
         "shares": 1580314,
-        "weightDiff": 0.04,
+        "weightDiff": 0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "創意(3443)",
-        "weight": 1.87,
+        "weight": 1.93,
         "shares": 57311,
-        "weightDiff": 0.12,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "南亞科(2408)",
-        "weight": 1.81,
-        "shares": 1275860,
-        "weightDiff": 0.06,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "鴻海(2317)",
-        "weight": 1.77,
+        "weight": 1.74,
         "shares": 1566832,
         "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
       {
+        "stock": "南亞科(2408)",
+        "weight": 1.72,
+        "shares": 1275860,
+        "weightDiff": -0.06,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
         "stock": "元太(8069)",
-        "weight": 1.59,
+        "weight": 1.58,
         "shares": 2148872,
-        "weightDiff": -0.02,
+        "weightDiff": 0.04,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "世界(5347)",
-        "weight": 1.45,
+        "weight": 1.42,
         "shares": 2433836,
-        "weightDiff": 0.06,
+        "weightDiff": -0.02,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "緯穎(6669)",
-        "weight": 1.3,
+        "weight": 1.26,
         "shares": 161271,
+        "weightDiff": -0.05,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "玉山金(2884)",
+        "weight": 1.09,
+        "shares": 5967766,
         "weightDiff": 0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "廣達(2382)",
-        "weight": 1.08,
+        "weight": 1.05,
         "shares": 747472,
-        "weightDiff": -0.04,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "玉山金(2884)",
-        "weight": 1.07,
-        "shares": 5967766,
-        "weightDiff": -0.02,
+        "weightDiff": -0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "致茂(2360)",
-        "weight": 0.91,
+        "weight": 0.94,
         "shares": 197869,
-        "weightDiff": 0.02,
+        "weightDiff": 0.03,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "聯詠(3034)",
-        "weight": 0.9,
+        "weight": 0.89,
         "shares": 405680,
         "weightDiff": 0.01,
         "shareDiff": 0,
@@ -4101,17 +4123,17 @@
       },
       {
         "stock": "兆豐金(2886)",
-        "weight": 0.81,
+        "weight": 0.82,
         "shares": 3844182,
-        "weightDiff": -0.01,
+        "weightDiff": 0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "國巨*(2327)",
-        "weight": 0.79,
+        "weight": 0.78,
         "shares": 470923,
-        "weightDiff": 0.01,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -4125,25 +4147,25 @@
       },
       {
         "stock": "華碩(2357)",
-        "weight": 0.62,
+        "weight": 0.61,
         "shares": 154447,
-        "weightDiff": 0.01,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "群創(3481)",
-        "weight": 0.5,
-        "shares": 3292906,
         "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "群聯(8299)",
-        "weight": 0.48,
+        "weight": 0.5,
         "shares": 54757,
-        "weightDiff": 0.02,
+        "weightDiff": 0.01,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "群創(3481)",
+        "weight": 0.49,
+        "shares": 3292906,
+        "weightDiff": -0.01,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -4173,25 +4195,17 @@
       },
       {
         "stock": "仁寶(2324)",
-        "weight": 0.35,
+        "weight": 0.34,
         "shares": 2659315,
-        "weightDiff": 0.0,
+        "weightDiff": -0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "瑞昱(2379)",
-        "weight": 0.29,
+        "weight": 0.31,
         "shares": 64784,
-        "weightDiff": 0.0,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "奇鋐(3017)",
-        "weight": 0.27,
-        "shares": 22160,
-        "weightDiff": 0.0,
+        "weightDiff": 0.02,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -4199,23 +4213,31 @@
         "stock": "亞泥(1102)",
         "weight": 0.27,
         "shares": 1710522,
-        "weightDiff": -0.01,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
       {
-        "stock": "文曄(3036)",
-        "weight": 0.22,
-        "shares": 209063,
-        "weightDiff": -0.02,
+        "stock": "奇鋐(3017)",
+        "weight": 0.26,
+        "shares": 22160,
+        "weightDiff": -0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "群光(2385)",
-        "weight": 0.21,
+        "weight": 0.22,
         "shares": 430853,
-        "weightDiff": -0.01,
+        "weightDiff": 0.0,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "文曄(3036)",
+        "weight": 0.21,
+        "shares": 209063,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -4223,14 +4245,6 @@
         "stock": "力成(6239)",
         "weight": 0.16,
         "shares": 168156,
-        "weightDiff": 0.0,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "凱基金(2883)",
-        "weight": 0.15,
-        "shares": 1035901,
         "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
@@ -4244,10 +4258,18 @@
         "action": "持平"
       },
       {
-        "stock": "華邦電(2344)",
-        "weight": 0.12,
-        "shares": 237285,
-        "weightDiff": 0.0,
+        "stock": "凱基金(2883)",
+        "weight": 0.14,
+        "shares": 1035901,
+        "weightDiff": -0.01,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "智邦(2345)",
+        "weight": 0.11,
+        "shares": 11492,
+        "weightDiff": 0.01,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -4255,15 +4277,15 @@
         "stock": "遠東新(1402)",
         "weight": 0.11,
         "shares": 869268,
-        "weightDiff": -0.01,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
       {
-        "stock": "智邦(2345)",
-        "weight": 0.1,
-        "shares": 11492,
-        "weightDiff": 0.0,
+        "stock": "華邦電(2344)",
+        "weight": 0.11,
+        "shares": 237285,
+        "weightDiff": -0.01,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -4287,7 +4309,7 @@
         "stock": "富邦媒(8454)",
         "weight": 0.09,
         "shares": 78519,
-        "weightDiff": 0.01,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -4308,17 +4330,17 @@
         "action": "持平"
       },
       {
-        "stock": "華通(2313)",
+        "stock": "宏碁(2353)",
         "weight": 0.06,
-        "shares": 61513,
-        "weightDiff": 0.01,
+        "shares": 396731,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
       {
-        "stock": "宏碁(2353)",
+        "stock": "華通(2313)",
         "weight": 0.06,
-        "shares": 396731,
+        "shares": 61513,
         "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
@@ -4332,9 +4354,9 @@
         "action": "持平"
       },
       {
-        "stock": "台光電(2383)",
+        "stock": "富邦金(2881)",
         "weight": 0.05,
-        "shares": 3057,
+        "shares": 72184,
         "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
@@ -4345,332 +4367,6 @@
     "code": "00910",
     "name": "第一金太空衛星",
     "market": "OVERSEAS",
-    "date": "2026/12/29",
-    "price": "—",
-    "nav": "—",
-    "premAmt": "—",
-    "premPct": "—",
-    "premPctNum": null,
-    "source": "CSV自動更新",
-    "holdings": [
-      {
-        "stock": "Satrec Initiative(099320.KS)",
-        "weight": 5.65,
-        "shares": 116406,
-        "weightDiff": 0.36,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "Avio SpA",
-        "weight": 5.05,
-        "shares": 182307,
-        "weightDiff": -0.09,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "Telesat Corp",
-        "weight": 5.01,
-        "shares": 143789,
-        "weightDiff": 0.2,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "INTELLIAN TECHNOLOGIES(189300.KS)",
-        "weight": 4.85,
-        "shares": 135068,
-        "weightDiff": 0.3,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "EchoStar(ECHO.US)",
-        "weight": 4.5,
-        "shares": 72068,
-        "weightDiff": 0.01,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "MDA Space Ltd",
-        "weight": 4.32,
-        "shares": 215702,
-        "weightDiff": -0.02,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "Crane(CR.US)",
-        "weight": 4.3,
-        "shares": 30403,
-        "weightDiff": -0.09,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "Globalstar(GSAT.US)",
-        "weight": 4.11,
-        "shares": 76390,
-        "weightDiff": -0.06,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "SpaceX(SPCX.US)",
-        "weight": 4.11,
-        "shares": 43354,
-        "weightDiff": -0.06,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "OHB SE",
-        "weight": 3.86,
-        "shares": 26618,
-        "weightDiff": 0.05,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "Gogo(GOGO.US)",
-        "weight": 3.82,
-        "shares": 2472055,
-        "weightDiff": -0.03,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "SKY Perfect JSAT(9412.JP)",
-        "weight": 3.78,
-        "shares": 479828,
-        "weightDiff": -0.04,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "ROLLS-ROYCE HOLDINGS",
-        "weight": 3.53,
-        "shares": 300168,
-        "weightDiff": -0.05,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "NOK Group(641A.JP)",
-        "weight": 3.52,
-        "shares": 331221,
-        "weightDiff": 0.02,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "Viasat(VSAT.US)",
-        "weight": 3.43,
-        "shares": 92605,
-        "weightDiff": -0.02,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "Firefly Aerospace(FLY.US)",
-        "weight": 3.43,
-        "shares": 294961,
-        "weightDiff": -0.1,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "Rocket Lab(RKLB.US)",
-        "weight": 3.21,
-        "shares": 97459,
-        "weightDiff": -0.08,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "Park Aerospace(PKE.US)",
-        "weight": 2.9,
-        "shares": 192010,
-        "weightDiff": -0.04,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "BlackSky(BKSY.US)",
-        "weight": 2.83,
-        "shares": 269679,
-        "weightDiff": -0.02,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "Voyager Technologies(VOYG.US)",
-        "weight": 2.5,
-        "shares": 185238,
-        "weightDiff": -0.05,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "Applied Aerospace & Defense(AADX.US)",
-        "weight": 2.44,
-        "shares": 471937,
-        "weightDiff": -0.06,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "Spire Global(SPIR.US)",
-        "weight": 2.39,
-        "shares": 469448,
-        "weightDiff": 0.0,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "Planet(PL.US)",
-        "weight": 2.29,
-        "shares": 313832,
-        "weightDiff": -0.08,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "Redwire(RDW.US)",
-        "weight": 2.19,
-        "shares": 582204,
-        "weightDiff": -0.04,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "全新(2455)",
-        "weight": 2.18,
-        "shares": 414000,
-        "weightDiff": 0.16,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "Satellogic(SATL.US)",
-        "weight": 2.07,
-        "shares": 1279173,
-        "weightDiff": -0.03,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "Gilat Satellite Networks(GILT.US)",
-        "weight": 1.91,
-        "shares": 629250,
-        "weightDiff": -0.03,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "AST SpaceMobile(ASTS.US)",
-        "weight": 1.71,
-        "shares": 105407,
-        "weightDiff": -0.03,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "York Space Systems(YSS.US)",
-        "weight": 1.69,
-        "shares": 685321,
-        "weightDiff": 0.02,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "Virgin Galactic(SPCE.US)",
-        "weight": 1.41,
-        "shares": 2133411,
-        "weightDiff": -0.08,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "美國那斯達克100期貨 202703(FIUN037.TF)",
-        "weight": 0.05,
-        "shares": 2,
-        "weightDiff": 0.0,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "美國那斯達克100期貨 202703(FIUN037.TF)",
-        "weight": 0.05,
-        "shares": 2,
-        "weightDiff": 0.03,
-        "shareDiff": 1,
-        "action": "加碼"
-      },
-      {
-        "stock": "美國那斯達克100期貨 202703(FIUN037.TF)",
-        "weight": 0.05,
-        "shares": 2,
-        "weightDiff": 0.02,
-        "shareDiff": 1,
-        "action": "加碼"
-      },
-      {
-        "stock": "美國標普500期貨 202703(FISP037.TF)",
-        "weight": 0.03,
-        "shares": 1,
-        "weightDiff": -0.02,
-        "shareDiff": -1,
-        "action": "減碼"
-      },
-      {
-        "stock": "美國標普500期貨 202703(FISP037.TF)",
-        "weight": 0.03,
-        "shares": 1,
-        "weightDiff": 0.01,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "美國標普500期貨 202703(FISP037.TF)",
-        "weight": 0.03,
-        "shares": 1,
-        "weightDiff": 0.0,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "美國道瓊期貨 202703(FIUD037.TF)",
-        "weight": 0.02,
-        "shares": 1,
-        "weightDiff": -0.03,
-        "shareDiff": -1,
-        "action": "減碼"
-      },
-      {
-        "stock": "美國道瓊期貨 202703(FIUD037.TF)",
-        "weight": 0.02,
-        "shares": 1,
-        "weightDiff": 0.0,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "美國道瓊期貨 202703(FIUD037.TF)",
-        "weight": 0.02,
-        "shares": 1,
-        "weightDiff": -0.01,
-        "shareDiff": 0,
-        "action": "持平"
-      }
-    ]
-  },
-  {
-    "code": "00919",
-    "name": "群益台灣精選高息",
-    "market": "TW",
     "date": "2026/12/30",
     "price": "—",
     "nav": "—",
@@ -4680,88 +4376,414 @@
     "source": "CSV自動更新",
     "holdings": [
       {
-        "stock": "國泰金(2882)",
-        "weight": 13.42,
-        "shares": 810798000,
-        "weightDiff": 0.07,
-        "shareDiff": 1000000,
-        "action": "加碼"
-      },
-      {
-        "stock": "富邦金(2881)",
-        "weight": 13.02,
-        "shares": 581940000,
-        "weightDiff": 0.15,
+        "stock": "Satrec Initiative(099320.KS)",
+        "weight": 5.99,
+        "shares": 116406,
+        "weightDiff": 0.34,
         "shareDiff": 0,
         "action": "持平"
       },
       {
-        "stock": "廣達(2382)",
-        "weight": 12.24,
-        "shares": 242292000,
-        "weightDiff": -0.05,
-        "shareDiff": 1380000,
-        "action": "加碼"
-      },
-      {
-        "stock": "台新新光金(2887)",
-        "weight": 8.5,
-        "shares": 1543766000,
-        "weightDiff": 0.0,
-        "shareDiff": 6950000,
-        "action": "加碼"
-      },
-      {
-        "stock": "長榮(2603)",
-        "weight": 6.39,
-        "shares": 135634000,
-        "weightDiff": 0.2,
+        "stock": "Avio SpA",
+        "weight": 5.07,
+        "shares": 182307,
+        "weightDiff": 0.02,
         "shareDiff": 0,
         "action": "持平"
       },
       {
-        "stock": "華碩(2357)",
-        "weight": 6.29,
-        "shares": 44945000,
-        "weightDiff": 0.0,
-        "shareDiff": 410000,
-        "action": "加碼"
-      },
-      {
-        "stock": "凱基金(2883)",
-        "weight": 5.48,
-        "shares": 1069456000,
-        "weightDiff": 0.09,
-        "shareDiff": 4000000,
-        "action": "加碼"
-      },
-      {
-        "stock": "文曄(3036)",
-        "weight": 3.18,
-        "shares": 87900000,
-        "weightDiff": -0.16,
+        "stock": "Telesat Corp",
+        "weight": 4.91,
+        "shares": 143789,
+        "weightDiff": -0.1,
         "shareDiff": 0,
         "action": "持平"
       },
       {
-        "stock": "聯詠(3034)",
-        "weight": 2.83,
-        "shares": 36875000,
+        "stock": "INTELLIAN TECHNOLOGIES(189300.KS)",
+        "weight": 4.81,
+        "shares": 135068,
+        "weightDiff": -0.04,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "EchoStar(ECHO.US)",
+        "weight": 4.44,
+        "shares": 72068,
         "weightDiff": -0.06,
         "shareDiff": 0,
         "action": "持平"
       },
       {
-        "stock": "和碩(4938)",
-        "weight": 2.8,
-        "shares": 169660000,
+        "stock": "MDA Space Ltd",
+        "weight": 4.31,
+        "shares": 215702,
+        "weightDiff": -0.01,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "Crane(CR.US)",
+        "weight": 4.31,
+        "shares": 30403,
+        "weightDiff": 0.01,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "Globalstar(GSAT.US)",
+        "weight": 4.14,
+        "shares": 76390,
+        "weightDiff": 0.03,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "SpaceX(SPCX.US)",
+        "weight": 4.05,
+        "shares": 43354,
+        "weightDiff": -0.06,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "OHB SE",
+        "weight": 3.88,
+        "shares": 26618,
+        "weightDiff": 0.02,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "SKY Perfect JSAT(9412.JP)",
+        "weight": 3.86,
+        "shares": 479828,
+        "weightDiff": 0.08,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "Gogo(GOGO.US)",
+        "weight": 3.81,
+        "shares": 2472055,
+        "weightDiff": -0.01,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "ROLLS-ROYCE HOLDINGS",
+        "weight": 3.54,
+        "shares": 300168,
+        "weightDiff": 0.01,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "NOK Group(641A.JP)",
+        "weight": 3.54,
+        "shares": 331221,
+        "weightDiff": 0.02,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "Viasat(VSAT.US)",
+        "weight": 3.43,
+        "shares": 92605,
+        "weightDiff": 0.0,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "Firefly Aerospace(FLY.US)",
+        "weight": 3.39,
+        "shares": 294961,
+        "weightDiff": -0.04,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "Rocket Lab(RKLB.US)",
+        "weight": 3.23,
+        "shares": 97459,
+        "weightDiff": 0.02,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "Park Aerospace(PKE.US)",
+        "weight": 2.9,
+        "shares": 192010,
+        "weightDiff": 0.0,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "BlackSky(BKSY.US)",
+        "weight": 2.81,
+        "shares": 269679,
+        "weightDiff": -0.02,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "Voyager Technologies(VOYG.US)",
+        "weight": 2.46,
+        "shares": 185238,
+        "weightDiff": -0.04,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "Applied Aerospace & Defense(AADX.US)",
+        "weight": 2.43,
+        "shares": 471937,
+        "weightDiff": -0.01,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "Spire Global(SPIR.US)",
+        "weight": 2.34,
+        "shares": 469448,
+        "weightDiff": -0.05,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "Planet(PL.US)",
+        "weight": 2.26,
+        "shares": 313832,
+        "weightDiff": -0.03,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "Redwire(RDW.US)",
+        "weight": 2.19,
+        "shares": 582204,
+        "weightDiff": 0.0,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "全新(2455)",
+        "weight": 2.19,
+        "shares": 414000,
+        "weightDiff": 0.01,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "Satellogic(SATL.US)",
+        "weight": 2.05,
+        "shares": 1279173,
+        "weightDiff": -0.02,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "Gilat Satellite Networks(GILT.US)",
+        "weight": 1.93,
+        "shares": 629250,
+        "weightDiff": 0.02,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "York Space Systems(YSS.US)",
+        "weight": 1.68,
+        "shares": 685321,
+        "weightDiff": -0.01,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "AST SpaceMobile(ASTS.US)",
+        "weight": 1.64,
+        "shares": 105407,
+        "weightDiff": -0.07,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "Virgin Galactic(SPCE.US)",
+        "weight": 1.39,
+        "shares": 2133411,
+        "weightDiff": -0.02,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "美國那斯達克100期貨 202703(FIUN037.TF)",
+        "weight": 0.05,
+        "shares": 2,
+        "weightDiff": 0.02,
+        "shareDiff": 1,
+        "action": "加碼"
+      },
+      {
+        "stock": "美國那斯達克100期貨 202703(FIUN037.TF)",
+        "weight": 0.05,
+        "shares": 2,
+        "weightDiff": 0.0,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "美國那斯達克100期貨 202703(FIUN037.TF)",
+        "weight": 0.05,
+        "shares": 2,
+        "weightDiff": 0.03,
+        "shareDiff": 1,
+        "action": "加碼"
+      },
+      {
+        "stock": "美國標普500期貨 202703(FISP037.TF)",
+        "weight": 0.03,
+        "shares": 1,
+        "weightDiff": 0.0,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "美國標普500期貨 202703(FISP037.TF)",
+        "weight": 0.03,
+        "shares": 1,
+        "weightDiff": -0.02,
+        "shareDiff": -1,
+        "action": "減碼"
+      },
+      {
+        "stock": "美國標普500期貨 202703(FISP037.TF)",
+        "weight": 0.03,
+        "shares": 1,
+        "weightDiff": 0.01,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "美國道瓊期貨 202703(FIUD037.TF)",
+        "weight": 0.02,
+        "shares": 1,
+        "weightDiff": -0.01,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "美國道瓊期貨 202703(FIUD037.TF)",
+        "weight": 0.02,
+        "shares": 1,
+        "weightDiff": -0.03,
+        "shareDiff": -1,
+        "action": "減碼"
+      },
+      {
+        "stock": "美國道瓊期貨 202703(FIUD037.TF)",
+        "weight": 0.02,
+        "shares": 1,
+        "weightDiff": 0.0,
+        "shareDiff": 0,
+        "action": "持平"
+      }
+    ]
+  },
+  {
+    "code": "00919",
+    "name": "群益台灣精選高息",
+    "market": "TW",
+    "date": "2026/12/31",
+    "price": "—",
+    "nav": "—",
+    "premAmt": "—",
+    "premPct": "—",
+    "premPctNum": null,
+    "source": "CSV自動更新",
+    "holdings": [
+      {
+        "stock": "國泰金(2882)",
+        "weight": 13.63,
+        "shares": 817378000,
+        "weightDiff": 0.21,
+        "shareDiff": 6580000,
+        "action": "加碼"
+      },
+      {
+        "stock": "富邦金(2881)",
+        "weight": 13.06,
+        "shares": 582190000,
         "weightDiff": 0.04,
+        "shareDiff": 250000,
+        "action": "加碼"
+      },
+      {
+        "stock": "廣達(2382)",
+        "weight": 12.2,
+        "shares": 243632000,
+        "weightDiff": -0.04,
+        "shareDiff": 1340000,
+        "action": "加碼"
+      },
+      {
+        "stock": "台新新光金(2887)",
+        "weight": 8.48,
+        "shares": 1565326000,
+        "weightDiff": -0.02,
+        "shareDiff": 21560000,
+        "action": "加碼"
+      },
+      {
+        "stock": "長榮(2603)",
+        "weight": 6.49,
+        "shares": 135634000,
+        "weightDiff": 0.1,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "華碩(2357)",
+        "weight": 6.36,
+        "shares": 44945000,
+        "weightDiff": 0.07,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "凱基金(2883)",
+        "weight": 5.29,
+        "shares": 1076076000,
+        "weightDiff": -0.19,
+        "shareDiff": 6620000,
+        "action": "加碼"
+      },
+      {
+        "stock": "文曄(3036)",
+        "weight": 3.11,
+        "shares": 87900000,
+        "weightDiff": -0.07,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "聯詠(3034)",
+        "weight": 2.89,
+        "shares": 36875000,
+        "weightDiff": 0.06,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "和碩(4938)",
+        "weight": 2.77,
+        "shares": 169660000,
+        "weightDiff": -0.03,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "技嘉(2376)",
-        "weight": 1.99,
+        "weight": 1.98,
         "shares": 44000000,
         "weightDiff": -0.01,
         "shareDiff": 0,
@@ -4769,71 +4791,71 @@
       },
       {
         "stock": "大聯大(3702)",
-        "weight": 1.9,
+        "weight": 1.93,
         "shares": 122500000,
-        "weightDiff": -0.06,
+        "weightDiff": 0.03,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "中租-KY(5871)",
-        "weight": 1.7,
+        "weight": 1.71,
         "shares": 101938000,
-        "weightDiff": 0.0,
+        "weightDiff": 0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "創見(2451)",
-        "weight": 1.6,
+        "weight": 1.66,
         "shares": 30480000,
-        "weightDiff": -0.01,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "聯強(2347)",
-        "weight": 1.33,
-        "shares": 100940000,
-        "weightDiff": 0.09,
-        "shareDiff": 4960000,
-        "action": "加碼"
-      },
-      {
-        "stock": "威剛(3260)",
-        "weight": 1.28,
-        "shares": 24264000,
-        "weightDiff": -0.05,
+        "weightDiff": 0.06,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "遠東新(1402)",
-        "weight": 1.28,
-        "shares": 279652000,
-        "weightDiff": 0.01,
-        "shareDiff": 2000000,
+        "weight": 1.32,
+        "shares": 284652000,
+        "weightDiff": 0.04,
+        "shareDiff": 5000000,
         "action": "加碼"
       },
       {
+        "stock": "聯強(2347)",
+        "weight": 1.31,
+        "shares": 101100000,
+        "weightDiff": -0.02,
+        "shareDiff": 160000,
+        "action": "加碼"
+      },
+      {
+        "stock": "威剛(3260)",
+        "weight": 1.25,
+        "shares": 24264000,
+        "weightDiff": -0.03,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
         "stock": "統一證(2855)",
-        "weight": 1.03,
+        "weight": 1.04,
         "shares": 121810000,
-        "weightDiff": 0.0,
+        "weightDiff": 0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "正新(2105)",
-        "weight": 0.99,
+        "weight": 1.0,
         "shares": 202378000,
         "weightDiff": 0.01,
-        "shareDiff": 2000000,
-        "action": "加碼"
+        "shareDiff": 0,
+        "action": "持平"
       },
       {
         "stock": "可成(2474)",
-        "weight": 0.96,
+        "weight": 0.98,
         "shares": 26920000,
         "weightDiff": 0.02,
         "shareDiff": 0,
@@ -4841,25 +4863,25 @@
       },
       {
         "stock": "遠雄(5522)",
-        "weight": 0.84,
+        "weight": 0.85,
         "shares": 75689000,
-        "weightDiff": -0.02,
+        "weightDiff": 0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "聚陽(1477)",
-        "weight": 0.79,
+        "weight": 0.8,
         "shares": 15910000,
-        "weightDiff": 0.0,
+        "weightDiff": 0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "國產(2504)",
-        "weight": 0.69,
+        "weight": 0.71,
         "shares": 117699000,
-        "weightDiff": 0.0,
+        "weightDiff": 0.02,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -4867,111 +4889,103 @@
         "stock": "群光(2385)",
         "weight": 0.66,
         "shares": 36790000,
-        "weightDiff": 0.01,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "興富發(2542)",
-        "weight": 0.65,
-        "shares": 98480000,
         "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "慧洋-KY(2637)",
-        "weight": 0.64,
-        "shares": 39390000,
-        "weightDiff": 0.03,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "至上(8112)",
-        "weight": 0.63,
-        "shares": 46122899,
-        "weightDiff": 0.0,
-        "shareDiff": 600000,
+        "weight": 0.65,
+        "shares": 39790000,
+        "weightDiff": 0.01,
+        "shareDiff": 400000,
         "action": "加碼"
       },
       {
-        "stock": "裕民(2606)",
-        "weight": 0.58,
-        "shares": 46909000,
-        "weightDiff": 0.03,
+        "stock": "至上(8112)",
+        "weight": 0.64,
+        "shares": 46522899,
+        "weightDiff": 0.01,
+        "shareDiff": 400000,
+        "action": "加碼"
+      },
+      {
+        "stock": "興富發(2542)",
+        "weight": 0.64,
+        "shares": 98480000,
+        "weightDiff": -0.01,
         "shareDiff": 0,
         "action": "持平"
+      },
+      {
+        "stock": "裕民(2606)",
+        "weight": 0.6,
+        "shares": 47309000,
+        "weightDiff": 0.02,
+        "shareDiff": 400000,
+        "action": "加碼"
+      },
+      {
+        "stock": "潤弘(2597)",
+        "weight": 0.6,
+        "shares": 17301000,
+        "weightDiff": 0.02,
+        "shareDiff": 220000,
+        "action": "加碼"
       },
       {
         "stock": "華固(2548)",
         "weight": 0.58,
         "shares": 31140000,
-        "weightDiff": -0.02,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "潤弘(2597)",
-        "weight": 0.58,
-        "shares": 17081000,
-        "weightDiff": -0.02,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "新普(6121)",
         "weight": 0.56,
-        "shares": 11094000,
+        "shares": 11194000,
         "weightDiff": 0.0,
-        "shareDiff": 190000,
+        "shareDiff": 100000,
         "action": "加碼"
       },
       {
-        "stock": "台指期202701(FITXN01.TF)",
-        "weight": 0.54,
-        "shares": 392,
-        "weightDiff": -0.13,
-        "shareDiff": -100,
-        "action": "減碼"
-      },
-      {
         "stock": "富邦媒(8454)",
-        "weight": 0.53,
+        "weight": 0.51,
         "shares": 12968000,
-        "weightDiff": 0.02,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "復盛應用(6670)",
-        "weight": 0.48,
-        "shares": 9355000,
-        "weightDiff": 0.0,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "豐泰(9910)",
-        "weight": 0.45,
-        "shares": 46250000,
         "weightDiff": -0.02,
         "shareDiff": 0,
         "action": "持平"
       },
       {
+        "stock": "復盛應用(6670)",
+        "weight": 0.47,
+        "shares": 9355000,
+        "weightDiff": -0.01,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
         "stock": "東陽(1319)",
-        "weight": 0.44,
+        "weight": 0.46,
         "shares": 32903000,
+        "weightDiff": 0.02,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "豐泰(9910)",
+        "weight": 0.46,
+        "shares": 46250000,
         "weightDiff": 0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "台汽電(8926)",
-        "weight": 0.44,
+        "weight": 0.45,
         "shares": 44080000,
-        "weightDiff": -0.01,
+        "weightDiff": 0.01,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -4993,43 +5007,51 @@
       },
       {
         "stock": "中再保(2851)",
-        "weight": 0.39,
+        "weight": 0.38,
         "shares": 46016000,
         "weightDiff": -0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
+        "stock": "台指期202701(FITXN01.TF)",
+        "weight": 0.33,
+        "shares": 240,
+        "weightDiff": -0.21,
+        "shareDiff": -152,
+        "action": "減碼"
+      },
+      {
         "stock": "義隆(2458)",
-        "weight": 0.32,
+        "weight": 0.33,
         "shares": 19396000,
-        "weightDiff": -0.02,
+        "weightDiff": 0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "中信金(2891)",
-        "weight": 0.1,
-        "shares": 10000000,
-        "weightDiff": -0.1,
-        "shareDiff": -10000000,
-        "action": "減碼"
+        "weight": 0.0,
+        "shares": 0,
+        "weightDiff": 0.0,
+        "shareDiff": 0,
+        "action": "出清持股"
       },
       {
         "stock": "瑞昱(2379)",
-        "weight": 0.03,
-        "shares": 200000,
-        "weightDiff": -0.03,
-        "shareDiff": -200000,
-        "action": "減碼"
+        "weight": 0.0,
+        "shares": 0,
+        "weightDiff": 0.0,
+        "shareDiff": 0,
+        "action": "出清持股"
       },
       {
         "stock": "長榮航(2618)",
-        "weight": 0.02,
-        "shares": 3000000,
-        "weightDiff": -0.03,
-        "shareDiff": -3000000,
-        "action": "減碼"
+        "weight": 0.0,
+        "shares": 0,
+        "weightDiff": 0.0,
+        "shareDiff": 0,
+        "action": "出清持股"
       }
     ]
   },
@@ -5037,7 +5059,7 @@
     "code": "00929",
     "name": "復華台灣科技優息",
     "market": "TW",
-    "date": "2026/12/30",
+    "date": "2026/12/31",
     "price": "—",
     "nav": "—",
     "premAmt": "—",
@@ -5047,402 +5069,402 @@
     "holdings": [
       {
         "stock": "華碩(2357)",
-        "weight": 5.15,
-        "shares": 9745000,
-        "weightDiff": 0.34,
-        "shareDiff": 670000,
+        "weight": 5.5,
+        "shares": 10430000,
+        "weightDiff": 0.35,
+        "shareDiff": 685000,
+        "action": "加碼"
+      },
+      {
+        "stock": "群聯(8299)",
+        "weight": 5.29,
+        "shares": 4360000,
+        "weightDiff": 1.27,
+        "shareDiff": 985000,
         "action": "加碼"
       },
       {
         "stock": "聯詠(3034)",
-        "weight": 4.05,
+        "weight": 4.07,
         "shares": 13958000,
-        "weightDiff": -0.05,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "群聯(8299)",
-        "weight": 4.03,
-        "shares": 3375000,
-        "weightDiff": 1.33,
-        "shareDiff": 1072000,
-        "action": "加碼"
-      },
-      {
-        "stock": "台灣大(3045)",
-        "weight": 3.44,
-        "shares": 40356000,
-        "weightDiff": -0.01,
-        "shareDiff": -1403000,
-        "action": "減碼"
-      },
-      {
-        "stock": "大立光(3008)",
-        "weight": 3.11,
-        "shares": 1119000,
-        "weightDiff": 0.37,
-        "shareDiff": 136000,
-        "action": "加碼"
-      },
-      {
-        "stock": "光寶科(2301)",
-        "weight": 2.92,
-        "shares": 19582000,
-        "weightDiff": 0.45,
-        "shareDiff": 3171000,
-        "action": "加碼"
-      },
-      {
-        "stock": "技嘉(2376)",
-        "weight": 2.86,
-        "shares": 16679000,
-        "weightDiff": 0.25,
-        "shareDiff": 1424000,
-        "action": "加碼"
-      },
-      {
-        "stock": "世界(5347)",
-        "weight": 2.83,
-        "shares": 35560000,
-        "weightDiff": 0.35,
-        "shareDiff": 4121000,
-        "action": "加碼"
-      },
-      {
-        "stock": "瑞昱(2379)",
-        "weight": 2.73,
-        "shares": 4503000,
-        "weightDiff": -0.56,
-        "shareDiff": -1000000,
-        "action": "減碼"
-      },
-      {
-        "stock": "可成(2474)",
-        "weight": 2.68,
-        "shares": 19808000,
-        "weightDiff": -0.26,
-        "shareDiff": -2499000,
-        "action": "減碼"
-      },
-      {
-        "stock": "漢唐(2404)",
-        "weight": 2.62,
-        "shares": 4203000,
-        "weightDiff": 0.11,
-        "shareDiff": 152000,
-        "action": "加碼"
-      },
-      {
-        "stock": "亞翔(6139)",
-        "weight": 2.53,
-        "shares": 6171000,
-        "weightDiff": 0.13,
-        "shareDiff": 243000,
-        "action": "加碼"
-      },
-      {
-        "stock": "中美晶(5483)",
-        "weight": 2.39,
-        "shares": 22384000,
-        "weightDiff": 0.14,
-        "shareDiff": 1391000,
-        "action": "加碼"
-      },
-      {
-        "stock": "大聯大(3702)",
-        "weight": 2.38,
-        "shares": 40676000,
-        "weightDiff": -0.06,
-        "shareDiff": 49000,
-        "action": "加碼"
-      },
-      {
-        "stock": "116/01台股期貨(FITXN01.TF)",
-        "weight": 2.38,
-        "shares": 460,
         "weightDiff": 0.02,
         "shareDiff": 0,
         "action": "持平"
       },
       {
-        "stock": "聯強(2347)",
-        "weight": 2.35,
-        "shares": 47354000,
-        "weightDiff": -0.22,
-        "shareDiff": -5445000,
+        "stock": "大立光(3008)",
+        "weight": 3.6,
+        "shares": 1257000,
+        "weightDiff": 0.49,
+        "shareDiff": 138000,
+        "action": "加碼"
+      },
+      {
+        "stock": "光寶科(2301)",
+        "weight": 3.44,
+        "shares": 22755000,
+        "weightDiff": 0.51,
+        "shareDiff": 3173000,
+        "action": "加碼"
+      },
+      {
+        "stock": "台灣大(3045)",
+        "weight": 3.32,
+        "shares": 39139000,
+        "weightDiff": -0.12,
+        "shareDiff": -1217000,
         "action": "減碼"
       },
       {
-        "stock": "中華電(2412)",
-        "weight": 2.3,
-        "shares": 19898000,
-        "weightDiff": -0.44,
-        "shareDiff": -4379000,
-        "action": "減碼"
+        "stock": "世界(5347)",
+        "weight": 3.08,
+        "shares": 39706000,
+        "weightDiff": 0.25,
+        "shareDiff": 4146000,
+        "action": "加碼"
       },
       {
-        "stock": "元太(8069)",
-        "weight": 2.13,
-        "shares": 21889000,
-        "weightDiff": 0.07,
-        "shareDiff": 1031000,
+        "stock": "技嘉(2376)",
+        "weight": 3.04,
+        "shares": 18122000,
+        "weightDiff": 0.19,
+        "shareDiff": 1443000,
         "action": "加碼"
       },
       {
         "stock": "環球晶(6488)",
-        "weight": 2.07,
-        "shares": 5485000,
-        "weightDiff": 1.11,
-        "shareDiff": 2961000,
+        "weight": 2.89,
+        "shares": 7268000,
+        "weightDiff": 0.82,
+        "shareDiff": 1783000,
         "action": "加碼"
       },
       {
-        "stock": "神達(3706)",
-        "weight": 1.96,
-        "shares": 42242500,
-        "weightDiff": -0.08,
-        "shareDiff": -2464000,
-        "action": "減碼"
-      },
-      {
-        "stock": "祥碩(5269)",
-        "weight": 1.78,
-        "shares": 2276000,
-        "weightDiff": -0.14,
-        "shareDiff": -138000,
-        "action": "減碼"
-      },
-      {
-        "stock": "遠傳(4904)",
-        "weight": 1.78,
-        "shares": 26081000,
-        "weightDiff": -0.35,
-        "shareDiff": -5831000,
-        "action": "減碼"
-      },
-      {
-        "stock": "旭隼(6409)",
-        "weight": 1.69,
-        "shares": 3379000,
-        "weightDiff": -0.24,
-        "shareDiff": -440000,
-        "action": "減碼"
-      },
-      {
-        "stock": "廣達(2382)",
-        "weight": 1.67,
-        "shares": 8724000,
-        "weightDiff": -0.39,
-        "shareDiff": -2027000,
-        "action": "減碼"
-      },
-      {
-        "stock": "洋基工程(6691)",
-        "weight": 1.64,
-        "shares": 4372400,
-        "weightDiff": -0.16,
-        "shareDiff": -438000,
-        "action": "減碼"
-      },
-      {
-        "stock": "英業達(2356)",
-        "weight": 1.63,
-        "shares": 60002000,
-        "weightDiff": 0.07,
-        "shareDiff": 2851000,
+        "stock": "亞翔(6139)",
+        "weight": 2.79,
+        "shares": 6426000,
+        "weightDiff": 0.26,
+        "shareDiff": 255000,
         "action": "加碼"
+      },
+      {
+        "stock": "中美晶(5483)",
+        "weight": 2.72,
+        "shares": 24720000,
+        "weightDiff": 0.34,
+        "shareDiff": 2336000,
+        "action": "加碼"
+      },
+      {
+        "stock": "漢唐(2404)",
+        "weight": 2.72,
+        "shares": 4362000,
+        "weightDiff": 0.09,
+        "shareDiff": 159000,
+        "action": "加碼"
+      },
+      {
+        "stock": "大聯大(3702)",
+        "weight": 2.4,
+        "shares": 40850000,
+        "weightDiff": 0.01,
+        "shareDiff": 174000,
+        "action": "加碼"
+      },
+      {
+        "stock": "可成(2474)",
+        "weight": 2.37,
+        "shares": 17414000,
+        "weightDiff": -0.31,
+        "shareDiff": -2394000,
+        "action": "減碼"
+      },
+      {
+        "stock": "116/01台股期貨(FITXN01.TF)",
+        "weight": 2.35,
+        "shares": 460,
+        "weightDiff": -0.03,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "元太(8069)",
+        "weight": 2.26,
+        "shares": 22956000,
+        "weightDiff": 0.13,
+        "shareDiff": 1067000,
+        "action": "加碼"
+      },
+      {
+        "stock": "瑞昱(2379)",
+        "weight": 2.23,
+        "shares": 3532000,
+        "weightDiff": -0.5,
+        "shareDiff": -971000,
+        "action": "減碼"
       },
       {
         "stock": "台積電(2330)",
-        "weight": 1.53,
-        "shares": 1063000,
-        "weightDiff": 0.36,
-        "shareDiff": 233000,
+        "weight": 2.01,
+        "shares": 1418000,
+        "weightDiff": 0.48,
+        "shareDiff": 355000,
         "action": "加碼"
       },
       {
         "stock": "文曄(3036)",
-        "weight": 1.46,
-        "shares": 10706000,
-        "weightDiff": 0.44,
-        "shareDiff": 3506000,
+        "weight": 1.97,
+        "shares": 14917000,
+        "weightDiff": 0.5,
+        "shareDiff": 4211000,
         "action": "加碼"
       },
       {
+        "stock": "聯強(2347)",
+        "weight": 1.94,
+        "shares": 40242000,
+        "weightDiff": -0.41,
+        "shareDiff": -7112000,
+        "action": "減碼"
+      },
+      {
+        "stock": "神達(3706)",
+        "weight": 1.87,
+        "shares": 39995500,
+        "weightDiff": -0.09,
+        "shareDiff": -2247000,
+        "action": "減碼"
+      },
+      {
+        "stock": "中華電(2412)",
+        "weight": 1.8,
+        "shares": 15659000,
+        "weightDiff": -0.5,
+        "shareDiff": -4239000,
+        "action": "減碼"
+      },
+      {
+        "stock": "英業達(2356)",
+        "weight": 1.68,
+        "shares": 62955000,
+        "weightDiff": 0.06,
+        "shareDiff": 2953000,
+        "action": "加碼"
+      },
+      {
+        "stock": "祥碩(5269)",
+        "weight": 1.67,
+        "shares": 2147000,
+        "weightDiff": -0.11,
+        "shareDiff": -129000,
+        "action": "減碼"
+      },
+      {
         "stock": "聖暉*(5536)",
-        "weight": 1.41,
-        "shares": 2718000,
-        "weightDiff": 0.13,
+        "weight": 1.56,
+        "shares": 2934000,
+        "weightDiff": 0.15,
         "shareDiff": 216000,
         "action": "加碼"
       },
       {
-        "stock": "緯創(3231)",
-        "weight": 1.4,
-        "shares": 14165000,
-        "weightDiff": -0.34,
-        "shareDiff": -3386000,
+        "stock": "旭隼(6409)",
+        "weight": 1.49,
+        "shares": 2956000,
+        "weightDiff": -0.2,
+        "shareDiff": -423000,
         "action": "減碼"
       },
       {
-        "stock": "崇越(5434)",
-        "weight": 1.39,
-        "shares": 5117000,
-        "weightDiff": -0.3,
-        "shareDiff": -1065000,
-        "action": "減碼"
-      },
-      {
-        "stock": "威剛(3260)",
-        "weight": 1.35,
-        "shares": 6770609,
-        "weightDiff": -0.39,
-        "shareDiff": -1694000,
-        "action": "減碼"
-      },
-      {
-        "stock": "信邦(3023)",
-        "weight": 1.27,
-        "shares": 6421000,
-        "weightDiff": -0.41,
-        "shareDiff": -1526000,
-        "action": "減碼"
-      },
-      {
-        "stock": "至上(8112)",
-        "weight": 1.26,
-        "shares": 24340004,
-        "weightDiff": -0.09,
-        "shareDiff": -1791000,
-        "action": "減碼"
-      },
-      {
-        "stock": "微星(2377)",
-        "weight": 1.25,
-        "shares": 15003000,
-        "weightDiff": -0.31,
-        "shareDiff": -3653000,
-        "action": "減碼"
-      },
-      {
-        "stock": "健鼎(3044)",
-        "weight": 1.15,
-        "shares": 3483000,
-        "weightDiff": -0.27,
-        "shareDiff": -851000,
+        "stock": "洋基工程(6691)",
+        "weight": 1.47,
+        "shares": 3952400,
+        "weightDiff": -0.17,
+        "shareDiff": -420000,
         "action": "減碼"
       },
       {
         "stock": "和碩(4938)",
-        "weight": 1.11,
-        "shares": 17832000,
-        "weightDiff": 0.43,
-        "shareDiff": 6677000,
+        "weight": 1.44,
+        "shares": 23628000,
+        "weightDiff": 0.32,
+        "shareDiff": 5796000,
         "action": "加碼"
       },
       {
-        "stock": "新普(6121)",
+        "stock": "遠傳(4904)",
+        "weight": 1.39,
+        "shares": 20460000,
+        "weightDiff": -0.39,
+        "shareDiff": -5621000,
+        "action": "減碼"
+      },
+      {
+        "stock": "廣達(2382)",
+        "weight": 1.26,
+        "shares": 6773000,
+        "weightDiff": -0.4,
+        "shareDiff": -1951000,
+        "action": "減碼"
+      },
+      {
+        "stock": "至上(8112)",
+        "weight": 1.16,
+        "shares": 22661004,
+        "weightDiff": -0.1,
+        "shareDiff": -1679000,
+        "action": "減碼"
+      },
+      {
+        "stock": "創見(2451)",
         "weight": 1.09,
-        "shares": 5732000,
-        "weightDiff": -0.15,
-        "shareDiff": -661000,
+        "shares": 5375000,
+        "weightDiff": 0.29,
+        "shareDiff": 1319000,
+        "action": "加碼"
+      },
+      {
+        "stock": "崇越(5434)",
+        "weight": 1.09,
+        "shares": 4066000,
+        "weightDiff": -0.3,
+        "shareDiff": -1051000,
+        "action": "減碼"
+      },
+      {
+        "stock": "緯創(3231)",
+        "weight": 1.07,
+        "shares": 10842000,
+        "weightDiff": -0.33,
+        "shareDiff": -3323000,
+        "action": "減碼"
+      },
+      {
+        "stock": "威剛(3260)",
+        "weight": 0.99,
+        "shares": 5155609,
+        "weightDiff": -0.36,
+        "shareDiff": -1615000,
+        "action": "減碼"
+      },
+      {
+        "stock": "信邦(3023)",
+        "weight": 0.98,
+        "shares": 4847000,
+        "weightDiff": -0.29,
+        "shareDiff": -1574000,
+        "action": "減碼"
+      },
+      {
+        "stock": "新普(6121)",
+        "weight": 0.96,
+        "shares": 5103000,
+        "weightDiff": -0.14,
+        "shareDiff": -629000,
+        "action": "減碼"
+      },
+      {
+        "stock": "微星(2377)",
+        "weight": 0.95,
+        "shares": 11437000,
+        "weightDiff": -0.31,
+        "shareDiff": -3566000,
         "action": "減碼"
       },
       {
         "stock": "牧德(3563)",
-        "weight": 0.98,
-        "shares": 2537000,
-        "weightDiff": -0.02,
-        "shareDiff": -89000,
-        "action": "減碼"
-      },
-      {
-        "stock": "鴻海(2317)",
-        "weight": 0.92,
-        "shares": 6204000,
-        "weightDiff": -0.25,
-        "shareDiff": -1578000,
+        "weight": 0.94,
+        "shares": 2443000,
+        "weightDiff": -0.04,
+        "shareDiff": -94000,
         "action": "減碼"
       },
       {
         "stock": "日電貿(3090)",
         "weight": 0.92,
-        "shares": 11373000,
-        "weightDiff": 0.01,
-        "shareDiff": 0,
-        "action": "持平"
+        "shares": 11381000,
+        "weightDiff": 0.0,
+        "shareDiff": 8000,
+        "action": "加碼"
       },
       {
-        "stock": "精成科(6191)",
-        "weight": 0.9,
-        "shares": 18397000,
-        "weightDiff": -0.11,
-        "shareDiff": -2231000,
+        "stock": "健鼎(3044)",
+        "weight": 0.87,
+        "shares": 2649000,
+        "weightDiff": -0.28,
+        "shareDiff": -834000,
         "action": "減碼"
       },
       {
         "stock": "佳世達(2352)",
-        "weight": 0.88,
-        "shares": 48453000,
-        "weightDiff": -0.07,
-        "shareDiff": -4203000,
+        "weight": 0.82,
+        "shares": 44535000,
+        "weightDiff": -0.06,
+        "shareDiff": -3918000,
+        "action": "減碼"
+      },
+      {
+        "stock": "精成科(6191)",
+        "weight": 0.8,
+        "shares": 16293000,
+        "weightDiff": -0.11,
+        "shareDiff": -2104000,
         "action": "減碼"
       },
       {
         "stock": "譜瑞-KY(4966)",
-        "weight": 0.81,
-        "shares": 3159000,
-        "weightDiff": -0.07,
-        "shareDiff": -236000,
+        "weight": 0.75,
+        "shares": 2926000,
+        "weightDiff": -0.06,
+        "shareDiff": -233000,
         "action": "減碼"
       },
       {
-        "stock": "創見(2451)",
-        "weight": 0.81,
-        "shares": 4056000,
-        "weightDiff": 0.32,
-        "shareDiff": 1579000,
-        "action": "加碼"
-      },
-      {
-        "stock": "台表科(6278)",
-        "weight": 0.8,
-        "shares": 7750000,
-        "weightDiff": -0.22,
-        "shareDiff": -2030000,
+        "stock": "鴻海(2317)",
+        "weight": 0.69,
+        "shares": 4649000,
+        "weightDiff": -0.24,
+        "shareDiff": -1555000,
         "action": "減碼"
       },
       {
         "stock": "順達(3211)",
-        "weight": 0.72,
-        "shares": 6691000,
-        "weightDiff": -0.02,
-        "shareDiff": -206000,
+        "weight": 0.69,
+        "shares": 6470000,
+        "weightDiff": -0.03,
+        "shareDiff": -221000,
         "action": "減碼"
       },
       {
         "stock": "義隆(2458)",
-        "weight": 0.71,
-        "shares": 11302000,
-        "weightDiff": -0.12,
-        "shareDiff": -1403000,
+        "weight": 0.62,
+        "shares": 9919000,
+        "weightDiff": -0.09,
+        "shareDiff": -1383000,
         "action": "減碼"
       },
       {
         "stock": "原相(3227)",
-        "weight": 0.71,
-        "shares": 5240000,
-        "weightDiff": -0.09,
-        "shareDiff": -733000,
+        "weight": 0.62,
+        "shares": 4561000,
+        "weightDiff": -0.08,
+        "shareDiff": -679000,
         "action": "減碼"
       },
       {
         "stock": "長科*(6548)",
-        "weight": 0.66,
-        "shares": 18322000,
-        "weightDiff": -0.03,
-        "shareDiff": -1434000,
+        "weight": 0.62,
+        "shares": 16956000,
+        "weightDiff": -0.05,
+        "shareDiff": -1366000,
+        "action": "減碼"
+      },
+      {
+        "stock": "台表科(6278)",
+        "weight": 0.59,
+        "shares": 5746000,
+        "weightDiff": -0.21,
+        "shareDiff": -2004000,
         "action": "減碼"
       }
     ]
@@ -5451,7 +5473,7 @@
     "code": "00939",
     "name": "統一台灣高息動能",
     "market": "TW",
-    "date": "2026/12/30",
+    "date": "2026/12/31",
     "price": "—",
     "nav": "—",
     "premAmt": "—",
@@ -5461,151 +5483,151 @@
     "holdings": [
       {
         "stock": "富邦金(2881)",
-        "weight": 7.45,
-        "shares": 14059650,
-        "weightDiff": 0.03,
-        "shareDiff": 0,
-        "action": "持平"
+        "weight": 7.36,
+        "shares": 13969650,
+        "weightDiff": -0.09,
+        "shareDiff": -90000,
+        "action": "減碼"
       },
       {
         "stock": "國泰金(2882)",
-        "weight": 6.25,
-        "shares": 15955000,
-        "weightDiff": -0.03,
-        "shareDiff": 0,
-        "action": "持平"
+        "weight": 6.21,
+        "shares": 15853000,
+        "weightDiff": -0.04,
+        "shareDiff": -102000,
+        "action": "減碼"
       },
       {
         "stock": "台新新光金(2887)",
-        "weight": 5.98,
-        "shares": 45845690,
-        "weightDiff": -0.07,
-        "shareDiff": 0,
-        "action": "持平"
+        "weight": 5.79,
+        "shares": 45554690,
+        "weightDiff": -0.19,
+        "shareDiff": -291000,
+        "action": "減碼"
       },
       {
         "stock": "華碩(2357)",
-        "weight": 5.78,
-        "shares": 1746000,
-        "weightDiff": -0.11,
-        "shareDiff": 0,
-        "action": "持平"
+        "weight": 5.77,
+        "shares": 1735000,
+        "weightDiff": -0.01,
+        "shareDiff": -11000,
+        "action": "減碼"
       },
       {
         "stock": "玉山金(2884)",
-        "weight": 5.21,
-        "shares": 34139000,
-        "weightDiff": 0.05,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "元大金(2885)",
-        "weight": 5.12,
-        "shares": 20837428,
-        "weightDiff": 0.01,
-        "shareDiff": 0,
-        "action": "持平"
+        "weight": 5.19,
+        "shares": 33922000,
+        "weightDiff": -0.02,
+        "shareDiff": -217000,
+        "action": "減碼"
       },
       {
         "stock": "中信金(2891)",
-        "weight": 5.05,
-        "shares": 20942000,
-        "weightDiff": 0.03,
-        "shareDiff": 0,
-        "action": "持平"
+        "weight": 5.0,
+        "shares": 20809000,
+        "weightDiff": -0.05,
+        "shareDiff": -133000,
+        "action": "減碼"
       },
       {
-        "stock": "兆豐金(2886)",
-        "weight": 4.92,
-        "shares": 27569000,
-        "weightDiff": 0.02,
-        "shareDiff": 0,
-        "action": "持平"
+        "stock": "元大金(2885)",
+        "weight": 5.0,
+        "shares": 20704428,
+        "weightDiff": -0.12,
+        "shareDiff": -133000,
+        "action": "減碼"
       },
       {
         "stock": "長榮(2603)",
-        "weight": 4.91,
-        "shares": 4399000,
-        "weightDiff": 0.12,
-        "shareDiff": 0,
-        "action": "持平"
+        "weight": 4.92,
+        "shares": 4371000,
+        "weightDiff": 0.01,
+        "shareDiff": -28000,
+        "action": "減碼"
       },
       {
-        "stock": "凱基金(2883)",
-        "weight": 4.37,
-        "shares": 36048937,
-        "weightDiff": 0.02,
-        "shareDiff": 0,
-        "action": "持平"
+        "stock": "兆豐金(2886)",
+        "weight": 4.91,
+        "shares": 27394000,
+        "weightDiff": -0.01,
+        "shareDiff": -175000,
+        "action": "減碼"
       },
       {
         "stock": "中華電(2412)",
-        "weight": 4.19,
-        "shares": 5786000,
-        "weightDiff": 0.04,
-        "shareDiff": 0,
-        "action": "持平"
+        "weight": 4.16,
+        "shares": 5750000,
+        "weightDiff": -0.03,
+        "shareDiff": -36000,
+        "action": "減碼"
+      },
+      {
+        "stock": "凱基金(2883)",
+        "weight": 4.14,
+        "shares": 35818937,
+        "weightDiff": -0.23,
+        "shareDiff": -230000,
+        "action": "減碼"
       },
       {
         "stock": "華南金(2880)",
-        "weight": 4.19,
-        "shares": 28151330,
-        "weightDiff": -0.06,
-        "shareDiff": 0,
-        "action": "持平"
+        "weight": 4.12,
+        "shares": 27972330,
+        "weightDiff": -0.07,
+        "shareDiff": -179000,
+        "action": "減碼"
+      },
+      {
+        "stock": "瑞昱(2379)",
+        "weight": 3.7,
+        "shares": 930000,
+        "weightDiff": 0.15,
+        "shareDiff": -6000,
+        "action": "減碼"
       },
       {
         "stock": "第一金(2892)",
         "weight": 3.66,
-        "shares": 27363000,
-        "weightDiff": -0.02,
-        "shareDiff": 0,
-        "action": "持平"
+        "shares": 27189000,
+        "weightDiff": 0.0,
+        "shareDiff": -174000,
+        "action": "減碼"
       },
       {
         "stock": "台灣大(3045)",
-        "weight": 3.61,
-        "shares": 6759000,
-        "weightDiff": 0.06,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "瑞昱(2379)",
-        "weight": 3.55,
-        "shares": 936000,
-        "weightDiff": 0.0,
-        "shareDiff": 0,
-        "action": "持平"
+        "weight": 3.6,
+        "shares": 6716000,
+        "weightDiff": -0.01,
+        "shareDiff": -43000,
+        "action": "減碼"
       },
       {
         "stock": "彰銀(2801)",
-        "weight": 3.18,
-        "shares": 33379750,
-        "weightDiff": 0.01,
-        "shareDiff": 0,
-        "action": "持平"
+        "weight": 3.14,
+        "shares": 33167750,
+        "weightDiff": -0.04,
+        "shareDiff": -212000,
+        "action": "減碼"
       },
       {
         "stock": "緯創(3231)",
-        "weight": 2.85,
-        "shares": 4604000,
-        "weightDiff": -0.05,
-        "shareDiff": 0,
-        "action": "持平"
+        "weight": 2.86,
+        "shares": 4575000,
+        "weightDiff": 0.01,
+        "shareDiff": -29000,
+        "action": "減碼"
       },
       {
         "stock": "聯詠(3034)",
-        "weight": 2.37,
-        "shares": 1301000,
-        "weightDiff": -0.06,
-        "shareDiff": 0,
-        "action": "持平"
+        "weight": 2.38,
+        "shares": 1293000,
+        "weightDiff": 0.01,
+        "shareDiff": -8000,
+        "action": "減碼"
       },
       {
         "stock": "台指期貨 2027/01(FITXN01.TF)",
-        "weight": 2.27,
+        "weight": 2.26,
         "shares": 70,
         "weightDiff": -0.01,
         "shareDiff": 0,
@@ -5613,179 +5635,179 @@
       },
       {
         "stock": "長榮航(2618)",
-        "weight": 1.92,
-        "shares": 9751000,
-        "weightDiff": 0.05,
-        "shareDiff": 0,
-        "action": "持平"
+        "weight": 1.96,
+        "shares": 9689000,
+        "weightDiff": 0.04,
+        "shareDiff": -62000,
+        "action": "減碼"
       },
       {
         "stock": "統一(1216)",
-        "weight": 1.72,
-        "shares": 5332000,
+        "weight": 1.73,
+        "shares": 5298000,
         "weightDiff": 0.01,
-        "shareDiff": 0,
-        "action": "持平"
+        "shareDiff": -34000,
+        "action": "減碼"
       },
       {
         "stock": "遠傳(4904)",
         "weight": 1.71,
-        "shares": 4022000,
-        "weightDiff": 0.01,
-        "shareDiff": 0,
-        "action": "持平"
+        "shares": 3996000,
+        "weightDiff": 0.0,
+        "shareDiff": -26000,
+        "action": "減碼"
       },
       {
         "stock": "微星(2377)",
         "weight": 1.02,
-        "shares": 1957000,
-        "weightDiff": -0.02,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "鈊象(3293)",
-        "weight": 0.65,
-        "shares": 194000,
-        "weightDiff": -0.01,
-        "shareDiff": 0,
-        "action": "持平"
+        "shares": 1945000,
+        "weightDiff": 0.0,
+        "shareDiff": -12000,
+        "action": "減碼"
       },
       {
         "stock": "裕民(2606)",
         "weight": 0.64,
-        "shares": 2181000,
-        "weightDiff": 0.03,
-        "shareDiff": 0,
-        "action": "持平"
+        "shares": 2167000,
+        "weightDiff": 0.0,
+        "shareDiff": -14000,
+        "action": "減碼"
+      },
+      {
+        "stock": "鈊象(3293)",
+        "weight": 0.64,
+        "shares": 192000,
+        "weightDiff": -0.01,
+        "shareDiff": -2000,
+        "action": "減碼"
       },
       {
         "stock": "英業達(2356)",
-        "weight": 0.64,
-        "shares": 3754000,
+        "weight": 0.63,
+        "shares": 3730000,
         "weightDiff": -0.01,
-        "shareDiff": 0,
-        "action": "持平"
+        "shareDiff": -24000,
+        "action": "減碼"
       },
       {
         "stock": "晶技(3042)",
         "weight": 0.62,
-        "shares": 1207000,
-        "weightDiff": -0.01,
-        "shareDiff": 0,
-        "action": "持平"
+        "shares": 1200000,
+        "weightDiff": 0.0,
+        "shareDiff": -7000,
+        "action": "減碼"
       },
       {
         "stock": "陽明(2609)",
         "weight": 0.55,
-        "shares": 2142000,
+        "shares": 2129000,
         "weightDiff": 0.0,
-        "shareDiff": 0,
-        "action": "持平"
+        "shareDiff": -13000,
+        "action": "減碼"
       },
       {
         "stock": "統一超(2912)",
         "weight": 0.53,
-        "shares": 625000,
+        "shares": 621000,
         "weightDiff": 0.0,
-        "shareDiff": 0,
-        "action": "持平"
+        "shareDiff": -4000,
+        "action": "減碼"
       },
       {
         "stock": "漢唐(2404)",
         "weight": 0.52,
-        "shares": 133000,
+        "shares": 132000,
         "weightDiff": 0.0,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "大成鋼(2027)",
-        "weight": 0.51,
-        "shares": 2583000,
-        "weightDiff": 0.01,
-        "shareDiff": 0,
-        "action": "持平"
+        "shareDiff": -1000,
+        "action": "減碼"
       },
       {
         "stock": "華航(2610)",
-        "weight": 0.49,
-        "shares": 5564000,
-        "weightDiff": 0.01,
-        "shareDiff": 0,
-        "action": "持平"
+        "weight": 0.51,
+        "shares": 5529000,
+        "weightDiff": 0.02,
+        "shareDiff": -35000,
+        "action": "減碼"
+      },
+      {
+        "stock": "大成鋼(2027)",
+        "weight": 0.5,
+        "shares": 2567000,
+        "weightDiff": -0.01,
+        "shareDiff": -16000,
+        "action": "減碼"
       },
       {
         "stock": "中租-KY(5871)",
         "weight": 0.47,
-        "shares": 1192212,
+        "shares": 1184212,
         "weightDiff": 0.0,
-        "shareDiff": 0,
-        "action": "持平"
+        "shareDiff": -8000,
+        "action": "減碼"
       },
       {
         "stock": "旭隼(6409)",
         "weight": 0.45,
-        "shares": 144000,
-        "weightDiff": -0.01,
-        "shareDiff": 0,
-        "action": "持平"
+        "shares": 143000,
+        "weightDiff": 0.0,
+        "shareDiff": -1000,
+        "action": "減碼"
+      },
+      {
+        "stock": "中興電(1513)",
+        "weight": 0.42,
+        "shares": 682000,
+        "weightDiff": 0.01,
+        "shareDiff": -4000,
+        "action": "減碼"
       },
       {
         "stock": "遠東新(1402)",
         "weight": 0.42,
-        "shares": 3892000,
+        "shares": 3867000,
         "weightDiff": 0.0,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "中興電(1513)",
-        "weight": 0.41,
-        "shares": 686000,
-        "weightDiff": -0.01,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "聯強(2347)",
-        "weight": 0.39,
-        "shares": 1249000,
-        "weightDiff": 0.0,
-        "shareDiff": 0,
-        "action": "持平"
+        "shareDiff": -25000,
+        "action": "減碼"
       },
       {
         "stock": "亞翔(6139)",
+        "weight": 0.4,
+        "shares": 148000,
+        "weightDiff": 0.02,
+        "shareDiff": -1000,
+        "action": "減碼"
+      },
+      {
+        "stock": "聯強(2347)",
         "weight": 0.38,
-        "shares": 149000,
-        "weightDiff": 0.0,
-        "shareDiff": 0,
-        "action": "持平"
+        "shares": 1241000,
+        "weightDiff": -0.01,
+        "shareDiff": -8000,
+        "action": "減碼"
       },
       {
         "stock": "正新(2105)",
         "weight": 0.37,
-        "shares": 3177000,
+        "shares": 3157000,
         "weightDiff": 0.0,
-        "shareDiff": 0,
-        "action": "持平"
+        "shareDiff": -20000,
+        "action": "減碼"
       },
       {
         "stock": "群光(2385)",
-        "weight": 0.36,
-        "shares": 834000,
-        "weightDiff": 0.01,
-        "shareDiff": 0,
-        "action": "持平"
+        "weight": 0.35,
+        "shares": 828000,
+        "weightDiff": -0.01,
+        "shareDiff": -6000,
+        "action": "減碼"
       },
       {
         "stock": "大聯大(3702)",
         "weight": 0.34,
-        "shares": 936000,
-        "weightDiff": -0.02,
-        "shareDiff": 0,
-        "action": "持平"
+        "shares": 930000,
+        "weightDiff": 0.0,
+        "shareDiff": -6000,
+        "action": "減碼"
       }
     ]
   },
@@ -7433,7 +7455,7 @@
     "code": "009828",
     "name": "中信台日韓PCB",
     "market": "OVERSEAS",
-    "date": "2026/12/29",
+    "date": "2026/12/30",
     "price": "—",
     "nav": "—",
     "premAmt": "—",
@@ -7443,243 +7465,243 @@
     "holdings": [
       {
         "stock": "NITTO DENKO(6988.JP)",
-        "weight": 10.91,
-        "shares": 1656000,
-        "weightDiff": -0.52,
-        "shareDiff": 6600,
-        "action": "加碼"
+        "weight": 11.03,
+        "shares": 1645200,
+        "weightDiff": 0.12,
+        "shareDiff": -10800,
+        "action": "減碼"
       },
       {
         "stock": "欣興(3037)",
-        "weight": 9.9,
-        "shares": 1806600,
+        "weight": 10.28,
+        "shares": 1796600,
         "weightDiff": 0.38,
-        "shareDiff": 0,
-        "action": "持平"
+        "shareDiff": -10000,
+        "action": "減碼"
       },
       {
         "stock": "台光電(2383)",
-        "weight": 9.42,
-        "shares": 301700,
-        "weightDiff": 0.29,
-        "shareDiff": 1000,
-        "action": "加碼"
+        "weight": 9.28,
+        "shares": 299700,
+        "weightDiff": -0.14,
+        "shareDiff": -2000,
+        "action": "減碼"
       },
       {
         "stock": "IBIDEN(4062.JP)",
-        "weight": 8.67,
-        "shares": 846600,
-        "weightDiff": -0.25,
-        "shareDiff": 3400,
-        "action": "加碼"
+        "weight": 8.72,
+        "shares": 841100,
+        "weightDiff": 0.05,
+        "shareDiff": -5500,
+        "action": "減碼"
       },
       {
         "stock": "JX Advanced Metals(5016.JP)",
-        "weight": 5.32,
-        "shares": 1457800,
-        "weightDiff": -0.04,
-        "shareDiff": 5800,
-        "action": "加碼"
-      },
-      {
-        "stock": "金像電(2368)",
-        "weight": 4.9,
-        "shares": 850000,
-        "weightDiff": 0.03,
-        "shareDiff": 3000,
-        "action": "加碼"
+        "weight": 5.44,
+        "shares": 1448300,
+        "weightDiff": 0.12,
+        "shareDiff": -9500,
+        "action": "減碼"
       },
       {
         "stock": "健鼎(3044)",
         "weight": 4.81,
-        "shares": 1069000,
-        "weightDiff": -0.07,
-        "shareDiff": 4000,
-        "action": "加碼"
+        "shares": 1062000,
+        "weightDiff": 0.0,
+        "shareDiff": -7000,
+        "action": "減碼"
+      },
+      {
+        "stock": "金像電(2368)",
+        "weight": 4.76,
+        "shares": 844000,
+        "weightDiff": -0.14,
+        "shareDiff": -6000,
+        "action": "減碼"
       },
       {
         "stock": "臻鼎-KY(4958)",
-        "weight": 4.76,
-        "shares": 1951000,
+        "weight": 4.73,
+        "shares": 1938000,
         "weightDiff": -0.03,
-        "shareDiff": 8000,
-        "action": "加碼"
+        "shareDiff": -13000,
+        "action": "減碼"
       },
       {
         "stock": "華通(2313)",
-        "weight": 4.33,
-        "shares": 2529000,
-        "weightDiff": 0.12,
-        "shareDiff": 10000,
-        "action": "加碼"
+        "weight": 4.24,
+        "shares": 2513000,
+        "weightDiff": -0.09,
+        "shareDiff": -16000,
+        "action": "減碼"
       },
       {
         "stock": "Mitsui Kinzoku(5706.JP)",
-        "weight": 3.26,
-        "shares": 1361700,
-        "weightDiff": 0.04,
-        "shareDiff": 5400,
-        "action": "加碼"
-      },
-      {
-        "stock": "Doosan(000150.KS)",
-        "weight": 3.12,
-        "shares": 20300,
-        "weightDiff": -0.01,
-        "shareDiff": 100,
-        "action": "加碼"
+        "weight": 3.29,
+        "shares": 1352900,
+        "weightDiff": 0.03,
+        "shareDiff": -8800,
+        "action": "減碼"
       },
       {
         "stock": "台燿(6274)",
-        "weight": 3.1,
-        "shares": 619000,
-        "weightDiff": 0.11,
-        "shareDiff": 4000,
-        "action": "加碼"
+        "weight": 3.08,
+        "shares": 615000,
+        "weightDiff": -0.02,
+        "shareDiff": -4000,
+        "action": "減碼"
+      },
+      {
+        "stock": "Doosan(000150.KS)",
+        "weight": 3.06,
+        "shares": 20200,
+        "weightDiff": -0.06,
+        "shareDiff": -100,
+        "action": "減碼"
       },
       {
         "stock": "景碩(3189)",
-        "weight": 2.75,
-        "shares": 780000,
-        "weightDiff": 0.1,
-        "shareDiff": 0,
-        "action": "持平"
+        "weight": 2.79,
+        "shares": 777000,
+        "weightDiff": 0.04,
+        "shareDiff": -3000,
+        "action": "減碼"
       },
       {
         "stock": "南電(8046)",
-        "weight": 2.71,
-        "shares": 603000,
-        "weightDiff": 0.1,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "ISUPETASYS(007660.KS)",
-        "weight": 2.2,
-        "shares": 132300,
-        "weightDiff": -0.02,
-        "shareDiff": 500,
-        "action": "加碼"
+        "weight": 2.67,
+        "shares": 601000,
+        "weightDiff": -0.04,
+        "shareDiff": -2000,
+        "action": "減碼"
       },
       {
         "stock": "DOWA HOLDINGS(5714.JP)",
-        "weight": 2.18,
-        "shares": 148300,
-        "weightDiff": -0.07,
-        "shareDiff": 600,
-        "action": "加碼"
+        "weight": 2.21,
+        "shares": 147300,
+        "weightDiff": 0.03,
+        "shareDiff": -1000,
+        "action": "減碼"
+      },
+      {
+        "stock": "ISUPETASYS(007660.KS)",
+        "weight": 2.17,
+        "shares": 131400,
+        "weightDiff": -0.03,
+        "shareDiff": -900,
+        "action": "減碼"
       },
       {
         "stock": "聯茂(6213)",
-        "weight": 2.03,
-        "shares": 529800,
-        "weightDiff": -0.03,
-        "shareDiff": 2000,
-        "action": "加碼"
+        "weight": 2.06,
+        "shares": 526800,
+        "weightDiff": 0.03,
+        "shareDiff": -3000,
+        "action": "減碼"
       },
       {
         "stock": "Meiko Electronics(6787.JP)",
-        "weight": 2.0,
-        "shares": 98600,
-        "weightDiff": -0.01,
-        "shareDiff": 400,
-        "action": "加碼"
+        "weight": 1.97,
+        "shares": 98000,
+        "weightDiff": -0.03,
+        "shareDiff": -600,
+        "action": "減碼"
       },
       {
         "stock": "Nittobo(3110.JP)",
-        "weight": 1.71,
-        "shares": 382000,
-        "weightDiff": 0.05,
-        "shareDiff": 1500,
-        "action": "加碼"
+        "weight": 1.68,
+        "shares": 379500,
+        "weightDiff": -0.03,
+        "shareDiff": -2500,
+        "action": "減碼"
       },
       {
         "stock": "TAIYO HOLDINGS(4626.JP)",
-        "weight": 1.66,
-        "shares": 197800,
-        "weightDiff": -0.08,
-        "shareDiff": 800,
-        "action": "加碼"
+        "weight": 1.67,
+        "shares": 196500,
+        "weightDiff": 0.01,
+        "shareDiff": -1300,
+        "action": "減碼"
       },
       {
         "stock": "DAEDUCK ELEC(353200.KS)",
-        "weight": 1.48,
-        "shares": 82200,
-        "weightDiff": -0.02,
-        "shareDiff": 300,
-        "action": "加碼"
+        "weight": 1.43,
+        "shares": 81700,
+        "weightDiff": -0.05,
+        "shareDiff": -500,
+        "action": "減碼"
       },
       {
         "stock": "SIMMTECH(222800.KS)",
-        "weight": 1.38,
-        "shares": 61400,
-        "weightDiff": -0.04,
-        "shareDiff": 200,
-        "action": "加碼"
+        "weight": 1.36,
+        "shares": 61000,
+        "weightDiff": -0.02,
+        "shareDiff": -400,
+        "action": "減碼"
       },
       {
         "stock": "台玻(1802)",
         "weight": 1.17,
-        "shares": 2495000,
-        "weightDiff": -0.01,
-        "shareDiff": 10000,
-        "action": "加碼"
+        "shares": 2479000,
+        "weightDiff": 0.0,
+        "shareDiff": -16000,
+        "action": "減碼"
       },
       {
         "stock": "金居(8358)",
-        "weight": 1.08,
-        "shares": 489000,
-        "weightDiff": 0.05,
-        "shareDiff": 0,
-        "action": "持平"
+        "weight": 1.04,
+        "shares": 487000,
+        "weightDiff": -0.04,
+        "shareDiff": -2000,
+        "action": "減碼"
       },
       {
         "stock": "富喬(1815)",
-        "weight": 0.92,
-        "shares": 1148950,
-        "weightDiff": 0.0,
-        "shareDiff": 5000,
-        "action": "加碼"
+        "weight": 0.91,
+        "shares": 1141950,
+        "weightDiff": -0.01,
+        "shareDiff": -7000,
+        "action": "減碼"
       },
       {
         "stock": "台表科(6278)",
-        "weight": 0.86,
-        "shares": 601000,
-        "weightDiff": -0.03,
-        "shareDiff": 2000,
-        "action": "加碼"
+        "weight": 0.84,
+        "shares": 597000,
+        "weightDiff": -0.02,
+        "shareDiff": -4000,
+        "action": "減碼"
       },
       {
         "stock": "C. Uyemura(4966.JP)",
-        "weight": 0.79,
-        "shares": 27400,
-        "weightDiff": -0.03,
-        "shareDiff": 100,
-        "action": "加碼"
+        "weight": 0.78,
+        "shares": 27200,
+        "weightDiff": -0.01,
+        "shareDiff": -200,
+        "action": "減碼"
       },
       {
         "stock": "弘塑(3131)",
-        "weight": 0.51,
-        "shares": 48500,
-        "weightDiff": 0.01,
-        "shareDiff": 0,
-        "action": "持平"
+        "weight": 0.49,
+        "shares": 47500,
+        "weightDiff": -0.02,
+        "shareDiff": -1000,
+        "action": "減碼"
       },
       {
         "stock": "精成科(6191)",
-        "weight": 0.47,
-        "shares": 695000,
-        "weightDiff": -0.02,
-        "shareDiff": 3000,
-        "action": "加碼"
+        "weight": 0.46,
+        "shares": 690000,
+        "weightDiff": -0.01,
+        "shareDiff": -5000,
+        "action": "減碼"
       },
       {
         "stock": "台虹(8039)",
         "weight": 0.46,
-        "shares": 409000,
+        "shares": 406000,
         "weightDiff": 0.0,
-        "shareDiff": 2000,
-        "action": "加碼"
+        "shareDiff": -3000,
+        "action": "減碼"
       }
     ]
   },
@@ -8101,7 +8123,7 @@
     "code": "00984A",
     "name": "主動安聯台灣",
     "market": "TW",
-    "date": "2026/12/30",
+    "date": "2026/12/31",
     "price": "—",
     "nav": "—",
     "premAmt": "—",
@@ -8111,81 +8133,81 @@
     "holdings": [
       {
         "stock": "創意(3443)",
-        "weight": 3.95,
+        "weight": 3.93,
         "shares": 50000,
-        "weightDiff": 0.09,
+        "weightDiff": -0.02,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "聯發科(2454)",
-        "weight": 3.48,
+        "weight": 3.5,
         "shares": 81000,
-        "weightDiff": 0.01,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "長榮(2603)",
-        "weight": 3.11,
-        "shares": 1001000,
-        "weightDiff": 0.07,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "長榮航(2618)",
-        "weight": 2.9,
-        "shares": 5287000,
-        "weightDiff": 0.07,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "台積電(2330)",
-        "weight": 2.89,
-        "shares": 115000,
         "weightDiff": 0.02,
         "shareDiff": 0,
         "action": "持平"
       },
       {
-        "stock": "台塑化(6505)",
-        "weight": 2.83,
-        "shares": 2983000,
-        "weightDiff": 0.12,
+        "stock": "長榮(2603)",
+        "weight": 3.13,
+        "shares": 1001000,
+        "weightDiff": 0.02,
         "shareDiff": 0,
         "action": "持平"
       },
       {
-        "stock": "日月光投控(3711)",
-        "weight": 2.56,
-        "shares": 432000,
-        "weightDiff": -0.06,
+        "stock": "長榮航(2618)",
+        "weight": 2.98,
+        "shares": 5287000,
+        "weightDiff": 0.08,
         "shareDiff": 0,
         "action": "持平"
       },
       {
-        "stock": "南亞(1303)",
-        "weight": 2.38,
-        "shares": 1063000,
-        "weightDiff": 0.03,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "中鼎(9933)",
-        "weight": 2.33,
-        "shares": 3481000,
+        "stock": "台積電(2330)",
+        "weight": 2.86,
+        "shares": 115000,
         "weightDiff": -0.03,
         "shareDiff": 0,
         "action": "持平"
       },
       {
+        "stock": "台塑化(6505)",
+        "weight": 2.73,
+        "shares": 2983000,
+        "weightDiff": -0.1,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "日月光投控(3711)",
+        "weight": 2.55,
+        "shares": 432000,
+        "weightDiff": -0.01,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "中鼎(9933)",
+        "weight": 2.39,
+        "shares": 3481000,
+        "weightDiff": 0.06,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "南亞(1303)",
+        "weight": 2.23,
+        "shares": 1063000,
+        "weightDiff": -0.15,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
         "stock": "台化(1326)",
-        "weight": 2.28,
+        "weight": 2.16,
         "shares": 3095000,
-        "weightDiff": 0.0,
+        "weightDiff": -0.12,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -8193,23 +8215,23 @@
         "stock": "台指期貨 2027/01(FITXN01.TF)",
         "weight": 2.04,
         "shares": 23,
-        "weightDiff": -0.01,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "健策(3653)",
-        "weight": 1.99,
-        "shares": 31000,
         "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
       {
+        "stock": "健策(3653)",
+        "weight": 1.95,
+        "shares": 31000,
+        "weightDiff": -0.04,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
         "stock": "大國鋼(8415)",
-        "weight": 1.98,
+        "weight": 1.92,
         "shares": 3379000,
-        "weightDiff": -0.03,
+        "weightDiff": -0.06,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -8217,15 +8239,15 @@
         "stock": "中砂(1560)",
         "weight": 1.81,
         "shares": 267000,
-        "weightDiff": -0.04,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "同欣電(6271)",
-        "weight": 1.7,
+        "weight": 1.74,
         "shares": 712000,
-        "weightDiff": -0.02,
+        "weightDiff": 0.04,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -8233,15 +8255,15 @@
         "stock": "陽明(2609)",
         "weight": 1.7,
         "shares": 2352000,
-        "weightDiff": 0.03,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "東和鋼鐵(2006)",
-        "weight": 1.69,
+        "weight": 1.68,
         "shares": 1601000,
-        "weightDiff": 0.03,
+        "weightDiff": -0.01,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -8249,39 +8271,23 @@
         "stock": "健鼎(3044)",
         "weight": 1.65,
         "shares": 286000,
-        "weightDiff": -0.01,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "藥華藥(6446)",
-        "weight": 1.62,
+        "weight": 1.64,
         "shares": 98424,
-        "weightDiff": -0.05,
+        "weightDiff": 0.02,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "鈊象(3293)",
-        "weight": 1.51,
+        "weight": 1.5,
         "shares": 161000,
-        "weightDiff": -0.02,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "復盛應用(6670)",
-        "weight": 1.44,
-        "shares": 429000,
-        "weightDiff": -0.02,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "奇鋐(3017)",
-        "weight": 1.44,
-        "shares": 51000,
-        "weightDiff": -0.05,
+        "weightDiff": -0.01,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -8289,15 +8295,39 @@
         "stock": "中華電(2412)",
         "weight": 1.44,
         "shares": 714000,
-        "weightDiff": 0.01,
+        "weightDiff": 0.0,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "復盛應用(6670)",
+        "weight": 1.42,
+        "shares": 429000,
+        "weightDiff": -0.02,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "台玻(1802)",
-        "weight": 1.41,
+        "weight": 1.4,
         "shares": 2347000,
         "weightDiff": -0.01,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "奇鋐(3017)",
+        "weight": 1.4,
+        "shares": 51000,
+        "weightDiff": -0.04,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "大銀微系統(4576)",
+        "weight": 1.38,
+        "shares": 377000,
+        "weightDiff": 0.06,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -8311,17 +8341,9 @@
       },
       {
         "stock": "國泰金(2882)",
-        "weight": 1.33,
-        "shares": 1213000,
-        "weightDiff": 0.0,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "大銀微系統(4576)",
         "weight": 1.32,
-        "shares": 377000,
-        "weightDiff": 0.0,
+        "shares": 1213000,
+        "weightDiff": -0.01,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -8329,71 +8351,79 @@
         "stock": "騰輝電子-KY(6672)",
         "weight": 1.28,
         "shares": 343000,
-        "weightDiff": -0.01,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "元大金(2885)",
-        "weight": 1.21,
-        "shares": 1765880,
         "weightDiff": 0.0,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "中信金(2891)",
-        "weight": 1.2,
-        "shares": 1778000,
-        "weightDiff": 0.01,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "盟立(2464)",
-        "weight": 1.16,
-        "shares": 496000,
-        "weightDiff": 0.0,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "漢唐(2404)",
-        "weight": 1.13,
-        "shares": 104000,
-        "weightDiff": -0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "精誠(6214)",
-        "weight": 1.12,
+        "weight": 1.22,
         "shares": 409000,
-        "weightDiff": 0.09,
+        "weightDiff": 0.1,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "大世科(8099)",
-        "weight": 1.09,
+        "weight": 1.2,
         "shares": 447000,
-        "weightDiff": 0.07,
+        "weightDiff": 0.11,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "元大金(2885)",
+        "weight": 1.19,
+        "shares": 1765880,
+        "weightDiff": -0.02,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "盟立(2464)",
+        "weight": 1.19,
+        "shares": 496000,
+        "weightDiff": 0.03,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "中信金(2891)",
+        "weight": 1.19,
+        "shares": 1778000,
+        "weightDiff": -0.01,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "漢唐(2404)",
+        "weight": 1.14,
+        "shares": 104000,
+        "weightDiff": 0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "台光電(2383)",
-        "weight": 0.98,
+        "weight": 0.97,
         "shares": 25000,
-        "weightDiff": -0.03,
+        "weightDiff": -0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "穩懋(3105)",
-        "weight": 0.98,
+        "weight": 0.97,
         "shares": 150000,
-        "weightDiff": -0.03,
+        "weightDiff": -0.01,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "冠西電(2466)",
+        "weight": 0.95,
+        "shares": 181000,
+        "weightDiff": 0.01,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -8401,31 +8431,23 @@
         "stock": "鴻海(2317)",
         "weight": 0.95,
         "shares": 367000,
-        "weightDiff": -0.03,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "視陽(6782)",
-        "weight": 0.94,
+        "weight": 0.93,
         "shares": 233000,
-        "weightDiff": 0.0,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "冠西電(2466)",
-        "weight": 0.94,
-        "shares": 181000,
-        "weightDiff": 0.08,
+        "weightDiff": -0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "裕慶-KY(6957)",
-        "weight": 0.9,
+        "weight": 0.93,
         "shares": 166000,
-        "weightDiff": 0.0,
+        "weightDiff": 0.03,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -8433,7 +8455,7 @@
         "stock": "洋基工程(6691)",
         "weight": 0.87,
         "shares": 133000,
-        "weightDiff": -0.01,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -8441,15 +8463,23 @@
         "stock": "達發(6526)",
         "weight": 0.87,
         "shares": 84000,
-        "weightDiff": -0.03,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "潤弘(2597)",
-        "weight": 0.86,
+        "weight": 0.87,
         "shares": 384000,
-        "weightDiff": -0.05,
+        "weightDiff": 0.01,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "瑞昱(2379)",
+        "weight": 0.86,
+        "shares": 78000,
+        "weightDiff": 0.03,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -8457,31 +8487,7 @@
         "stock": "新纖(1409)",
         "weight": 0.86,
         "shares": 3478000,
-        "weightDiff": 0.01,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "正達(3149)",
-        "weight": 0.84,
-        "shares": 1213000,
         "weightDiff": 0.0,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "瑞昱(2379)",
-        "weight": 0.83,
-        "shares": 78000,
-        "weightDiff": 0.0,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "華碩(2357)",
-        "weight": 0.83,
-        "shares": 90000,
-        "weightDiff": -0.02,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -8494,10 +8500,26 @@
         "action": "持平"
       },
       {
+        "stock": "華碩(2357)",
+        "weight": 0.83,
+        "shares": 90000,
+        "weightDiff": 0.0,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "正達(3149)",
+        "weight": 0.83,
+        "shares": 1213000,
+        "weightDiff": -0.01,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
         "stock": "微星(2377)",
         "weight": 0.81,
         "shares": 557000,
-        "weightDiff": -0.02,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -8505,7 +8527,7 @@
         "stock": "高力(8996)",
         "weight": 0.79,
         "shares": 54000,
-        "weightDiff": 0.01,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       }
@@ -10407,7 +10429,7 @@
     "code": "00993A",
     "name": "主動安聯台灣高息成長",
     "market": "TW",
-    "date": "2026/12/30",
+    "date": "2026/12/31",
     "price": "—",
     "nav": "—",
     "premAmt": "—",
@@ -10417,145 +10439,145 @@
     "holdings": [
       {
         "stock": "台積電(2330)",
-        "weight": 12.56,
+        "weight": 12.45,
         "shares": 405000,
-        "weightDiff": 0.2,
+        "weightDiff": -0.11,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "台光電(2383)",
-        "weight": 7.35,
+        "weight": 7.28,
         "shares": 151000,
-        "weightDiff": -0.7,
-        "shareDiff": -12000,
-        "action": "減碼"
+        "weightDiff": -0.07,
+        "shareDiff": 0,
+        "action": "持平"
       },
       {
         "stock": "聯發科(2454)",
-        "weight": 5.99,
+        "weight": 6.04,
         "shares": 113000,
-        "weightDiff": 1.33,
-        "shareDiff": 24000,
-        "action": "加碼"
+        "weightDiff": 0.05,
+        "shareDiff": 0,
+        "action": "持平"
       },
       {
         "stock": "創意(3443)",
-        "weight": 5.57,
+        "weight": 5.55,
         "shares": 57000,
-        "weightDiff": 0.47,
-        "shareDiff": 3000,
-        "action": "加碼"
+        "weightDiff": -0.02,
+        "shareDiff": 0,
+        "action": "持平"
       },
       {
         "stock": "穩懋(3105)",
-        "weight": 4.11,
+        "weight": 4.09,
         "shares": 509000,
-        "weightDiff": -0.9,
-        "shareDiff": -100000,
-        "action": "減碼"
+        "weightDiff": -0.02,
+        "shareDiff": 0,
+        "action": "持平"
       },
       {
         "stock": "奇鋐(3017)",
-        "weight": 3.86,
+        "weight": 3.79,
         "shares": 111000,
-        "weightDiff": 0.35,
-        "shareDiff": 13000,
-        "action": "加碼"
+        "weightDiff": -0.07,
+        "shareDiff": 0,
+        "action": "持平"
       },
       {
         "stock": "健策(3653)",
-        "weight": 3.81,
+        "weight": 3.75,
         "shares": 48000,
-        "weightDiff": 0.19,
-        "shareDiff": 2000,
-        "action": "加碼"
-      },
-      {
-        "stock": "欣興(3037)",
-        "weight": 3.54,
-        "shares": 393000,
-        "weightDiff": 0.05,
-        "shareDiff": -10000,
-        "action": "減碼"
+        "weightDiff": -0.06,
+        "shareDiff": 0,
+        "action": "持平"
       },
       {
         "stock": "力旺(3529)",
-        "weight": 3.52,
+        "weight": 3.58,
         "shares": 62000,
-        "weightDiff": 0.22,
-        "shareDiff": 4000,
-        "action": "加碼"
+        "weightDiff": 0.06,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "欣興(3037)",
+        "weight": 3.52,
+        "shares": 393000,
+        "weightDiff": -0.02,
+        "shareDiff": 0,
+        "action": "持平"
       },
       {
         "stock": "日月光投控(3711)",
-        "weight": 3.13,
+        "weight": 3.12,
         "shares": 427000,
-        "weightDiff": -0.04,
+        "weightDiff": -0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "鈊象(3293)",
-        "weight": 3.01,
+        "weight": 3.0,
         "shares": 260000,
-        "weightDiff": 0.19,
-        "shareDiff": 18000,
-        "action": "加碼"
-      },
-      {
-        "stock": "南亞(1303)",
-        "weight": 2.32,
-        "shares": 840000,
-        "weightDiff": -0.02,
-        "shareDiff": -22000,
-        "action": "減碼"
-      },
-      {
-        "stock": "聯茂(6213)",
-        "weight": 2.14,
-        "shares": 348000,
-        "weightDiff": 0.22,
-        "shareDiff": 32000,
-        "action": "加碼"
+        "weightDiff": -0.01,
+        "shareDiff": 0,
+        "action": "持平"
       },
       {
         "stock": "智邦(2345)",
-        "weight": 2.07,
+        "weight": 2.28,
         "shares": 85000,
-        "weightDiff": 0.09,
-        "shareDiff": 4000,
-        "action": "加碼"
+        "weightDiff": 0.21,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "南亞(1303)",
+        "weight": 2.18,
+        "shares": 840000,
+        "weightDiff": -0.14,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "聯茂(6213)",
+        "weight": 2.1,
+        "shares": 348000,
+        "weightDiff": -0.04,
+        "shareDiff": 0,
+        "action": "持平"
       },
       {
         "stock": "高力(8996)",
-        "weight": 1.93,
+        "weight": 1.94,
         "shares": 107000,
-        "weightDiff": 1.34,
-        "shareDiff": 74000,
-        "action": "加碼"
+        "weightDiff": 0.01,
+        "shareDiff": 0,
+        "action": "持平"
       },
       {
         "stock": "大立光(3008)",
-        "weight": 1.74,
+        "weight": 1.81,
         "shares": 29000,
-        "weightDiff": 0.04,
-        "shareDiff": 1000,
-        "action": "加碼"
+        "weightDiff": 0.07,
+        "shareDiff": 0,
+        "action": "持平"
       },
       {
         "stock": "川湖(2059)",
-        "weight": 1.69,
+        "weight": 1.68,
         "shares": 19000,
-        "weightDiff": -0.61,
-        "shareDiff": -6000,
-        "action": "減碼"
+        "weightDiff": -0.01,
+        "shareDiff": 0,
+        "action": "持平"
       },
       {
         "stock": "旺矽(6223)",
         "weight": 1.48,
         "shares": 34000,
-        "weightDiff": -0.04,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -10563,167 +10585,167 @@
         "stock": "寶雅*(5904)",
         "weight": 1.32,
         "shares": 1500000,
-        "weightDiff": 0.88,
-        "shareDiff": 1000000,
-        "action": "加碼"
+        "weightDiff": 0.0,
+        "shareDiff": 0,
+        "action": "持平"
       },
       {
         "stock": "大聯大(3702)",
-        "weight": 1.19,
+        "weight": 1.2,
         "shares": 943000,
-        "weightDiff": 0.23,
-        "shareDiff": 209000,
-        "action": "加碼"
+        "weightDiff": 0.01,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "台達電(2308)",
+        "weight": 1.16,
+        "shares": 73000,
+        "weightDiff": 0.03,
+        "shareDiff": 0,
+        "action": "持平"
       },
       {
         "stock": "景碩(3189)",
         "weight": 1.13,
         "shares": 200000,
-        "weightDiff": -0.99,
-        "shareDiff": -180000,
-        "action": "減碼"
-      },
-      {
-        "stock": "台達電(2308)",
-        "weight": 1.13,
-        "shares": 73000,
-        "weightDiff": 0.05,
-        "shareDiff": 4000,
-        "action": "加碼"
-      },
-      {
-        "stock": "南亞科(2408)",
-        "weight": 1.03,
-        "shares": 255000,
-        "weightDiff": -0.02,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "啟碁(6285)",
-        "weight": 1.01,
+        "weight": 1.08,
         "shares": 261000,
+        "weightDiff": 0.07,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "南亞科(2408)",
+        "weight": 0.99,
+        "shares": 255000,
+        "weightDiff": -0.04,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "亞翔(6139)",
+        "weight": 0.94,
+        "shares": 100000,
+        "weightDiff": 0.06,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "信驊(5274)",
+        "weight": 0.94,
+        "shares": 6600,
         "weightDiff": 0.02,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "全新(2455)",
-        "weight": 0.95,
+        "weight": 0.92,
         "shares": 235000,
-        "weightDiff": 0.08,
-        "shareDiff": 21000,
-        "action": "加碼"
+        "weightDiff": -0.03,
+        "shareDiff": 0,
+        "action": "持平"
       },
       {
-        "stock": "信驊(5274)",
-        "weight": 0.92,
-        "shares": 6600,
-        "weightDiff": -0.02,
+        "stock": "健鼎(3044)",
+        "weight": 0.89,
+        "shares": 124000,
+        "weightDiff": 0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "愛普*(6531)",
-        "weight": 0.9,
+        "weight": 0.86,
         "shares": 147000,
-        "weightDiff": 0.08,
-        "shareDiff": 16000,
-        "action": "加碼"
+        "weightDiff": -0.04,
+        "shareDiff": 0,
+        "action": "持平"
       },
       {
-        "stock": "亞翔(6139)",
-        "weight": 0.88,
-        "shares": 100000,
-        "weightDiff": 0.06,
-        "shareDiff": 7000,
-        "action": "加碼"
-      },
-      {
-        "stock": "健鼎(3044)",
-        "weight": 0.88,
-        "shares": 124000,
-        "weightDiff": 0.05,
-        "shareDiff": 7000,
-        "action": "加碼"
+        "stock": "昇達科(3491)",
+        "weight": 0.83,
+        "shares": 38000,
+        "weightDiff": 0.02,
+        "shareDiff": 0,
+        "action": "持平"
       },
       {
         "stock": "富世達(6805)",
         "weight": 0.83,
         "shares": 44000,
-        "weightDiff": 0.26,
-        "shareDiff": 14000,
-        "action": "加碼"
+        "weightDiff": 0.0,
+        "shareDiff": 0,
+        "action": "持平"
       },
       {
         "stock": "聯亞(3081)",
-        "weight": 0.82,
+        "weight": 0.8,
         "shares": 41000,
-        "weightDiff": -0.01,
-        "shareDiff": -1000,
-        "action": "減碼"
-      },
-      {
-        "stock": "昇達科(3491)",
-        "weight": 0.81,
-        "shares": 38000,
-        "weightDiff": -0.04,
-        "shareDiff": -2000,
-        "action": "減碼"
-      },
-      {
-        "stock": "技嘉(2376)",
-        "weight": 0.74,
-        "shares": 201000,
-        "weightDiff": 0.05,
-        "shareDiff": 14000,
-        "action": "加碼"
-      },
-      {
-        "stock": "玉晶光(3406)",
-        "weight": 0.73,
-        "shares": 74000,
-        "weightDiff": -0.16,
-        "shareDiff": -15000,
-        "action": "減碼"
-      },
-      {
-        "stock": "金像電(2368)",
-        "weight": 0.73,
-        "shares": 82000,
         "weightDiff": -0.02,
         "shareDiff": 0,
         "action": "持平"
       },
       {
-        "stock": "瑞昱(2379)",
-        "weight": 0.72,
-        "shares": 55000,
-        "weightDiff": 0.06,
-        "shareDiff": 4000,
-        "action": "加碼"
+        "stock": "新代(7750)",
+        "weight": 0.76,
+        "shares": 32000,
+        "weightDiff": 0.05,
+        "shareDiff": 0,
+        "action": "持平"
       },
       {
-        "stock": "新代(7750)",
-        "weight": 0.71,
-        "shares": 32000,
-        "weightDiff": 0.02,
-        "shareDiff": 2000,
-        "action": "加碼"
+        "stock": "瑞昱(2379)",
+        "weight": 0.75,
+        "shares": 55000,
+        "weightDiff": 0.03,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "技嘉(2376)",
+        "weight": 0.73,
+        "shares": 201000,
+        "weightDiff": -0.01,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "金像電(2368)",
+        "weight": 0.73,
+        "shares": 82000,
+        "weightDiff": 0.0,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "玉晶光(3406)",
+        "weight": 0.72,
+        "shares": 74000,
+        "weightDiff": -0.01,
+        "shareDiff": 0,
+        "action": "持平"
       },
       {
         "stock": "藥華藥(6446)",
-        "weight": 0.65,
+        "weight": 0.66,
         "shares": 32000,
-        "weightDiff": 0.13,
-        "shareDiff": 7000,
-        "action": "加碼"
+        "weightDiff": 0.01,
+        "shareDiff": 0,
+        "action": "持平"
       },
       {
         "stock": "研華(2395)",
         "weight": 0.65,
         "shares": 57000,
-        "weightDiff": -0.03,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -10731,31 +10753,39 @@
         "stock": "慧洋-KY(2637)",
         "weight": 0.6,
         "shares": 453000,
-        "weightDiff": 0.05,
-        "shareDiff": 12000,
-        "action": "加碼"
+        "weightDiff": 0.0,
+        "shareDiff": 0,
+        "action": "持平"
       },
       {
         "stock": "光寶科(2301)",
-        "weight": 0.49,
+        "weight": 0.5,
         "shares": 151000,
-        "weightDiff": 0.05,
-        "shareDiff": 18000,
-        "action": "加碼"
+        "weightDiff": 0.01,
+        "shareDiff": 0,
+        "action": "持平"
       },
       {
         "stock": "視陽(6782)",
-        "weight": 0.48,
+        "weight": 0.47,
         "shares": 96000,
-        "weightDiff": 0.02,
-        "shareDiff": 3000,
-        "action": "加碼"
+        "weightDiff": -0.01,
+        "shareDiff": 0,
+        "action": "持平"
       },
       {
         "stock": "達發(6526)",
         "weight": 0.42,
         "shares": 33000,
-        "weightDiff": -0.01,
+        "weightDiff": 0.0,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "王品(2727)",
+        "weight": 0.39,
+        "shares": 118000,
+        "weightDiff": 0.01,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -10768,26 +10798,18 @@
         "action": "持平"
       },
       {
-        "stock": "王品(2727)",
-        "weight": 0.38,
-        "shares": 118000,
-        "weightDiff": 0.0,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
         "stock": "文曄(3036)",
-        "weight": 0.36,
+        "weight": 0.35,
         "shares": 122000,
-        "weightDiff": -0.02,
+        "weightDiff": -0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "信邦(3023)",
-        "weight": 0.33,
+        "weight": 0.34,
         "shares": 77000,
-        "weightDiff": -0.03,
+        "weightDiff": 0.01,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -10795,15 +10817,15 @@
         "stock": "台灣大(3045)",
         "weight": 0.32,
         "shares": 174000,
-        "weightDiff": 0.01,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "崇越(5434)",
-        "weight": 0.31,
+        "weight": 0.3,
         "shares": 52000,
-        "weightDiff": 0.0,
+        "weightDiff": -0.01,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -10821,7 +10843,7 @@
     "code": "00994A",
     "name": "主動第一金台股優選",
     "market": "TW",
-    "date": "2026/12/30",
+    "date": "2026/12/31",
     "price": "—",
     "nav": "—",
     "premAmt": "—",
@@ -11529,7 +11551,7 @@
     "code": "00997A",
     "name": "主動群益全球增長",
     "market": "OVERSEAS",
-    "date": "2026/12/29",
+    "date": "2026/12/30",
     "price": "—",
     "nav": "—",
     "premAmt": "—",
@@ -11538,50 +11560,50 @@
     "source": "CSV自動更新",
     "holdings": [
       {
-        "stock": "Meta(META.US)",
-        "weight": 5.7,
-        "shares": 21757,
-        "weightDiff": -0.05,
+        "stock": "Palantir Technologies(PLTR.US)",
+        "weight": 5.81,
+        "shares": 75335,
+        "weightDiff": 0.11,
         "shareDiff": 0,
         "action": "持平"
       },
       {
-        "stock": "Palantir Technologies(PLTR.US)",
-        "weight": 5.7,
-        "shares": 75335,
-        "weightDiff": 0.05,
+        "stock": "Meta(META.US)",
+        "weight": 5.56,
+        "shares": 21757,
+        "weightDiff": -0.14,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "Palo Alto(PANW.US)",
-        "weight": 5.33,
+        "weight": 5.48,
         "shares": 28909,
-        "weightDiff": 0.09,
+        "weightDiff": 0.15,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "Apple(AAPL.US)",
-        "weight": 5.21,
+        "weight": 5.14,
         "shares": 41772,
-        "weightDiff": 0.01,
+        "weightDiff": -0.07,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "Fortinet(FTNT.US)",
-        "weight": 4.88,
+        "weight": 5.03,
         "shares": 64663,
-        "weightDiff": 0.13,
+        "weightDiff": 0.15,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "CrowdStrike Holdings(CRWD.US)",
-        "weight": 4.32,
+        "weight": 4.46,
         "shares": 45209,
-        "weightDiff": 0.07,
+        "weightDiff": 0.14,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -11589,7 +11611,7 @@
         "stock": "Applovin(APP.US)",
         "weight": 3.6,
         "shares": 20061,
-        "weightDiff": -0.03,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -11597,7 +11619,7 @@
         "stock": "Arista Networks(ANET.US)",
         "weight": 3.54,
         "shares": 41873,
-        "weightDiff": -0.02,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -11605,37 +11627,45 @@
         "stock": "Microsoft(MSFT.US)",
         "weight": 3.34,
         "shares": 19946,
-        "weightDiff": -0.01,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "台積電(2330)",
-        "weight": 3.1,
+        "weight": 3.14,
         "shares": 132000,
-        "weightDiff": 0.03,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "NVIDIA(NVDA.US)",
-        "weight": 2.98,
-        "shares": 58576,
-        "weightDiff": -0.03,
+        "weightDiff": 0.04,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "Broadcom(AVGO.US)",
-        "weight": 2.96,
+        "weight": 2.92,
         "shares": 20468,
         "weightDiff": -0.04,
         "shareDiff": 0,
         "action": "持平"
       },
       {
+        "stock": "NVIDIA(NVDA.US)",
+        "weight": 2.9,
+        "shares": 58576,
+        "weightDiff": -0.08,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "Cisco(CSCO.US)",
+        "weight": 2.75,
+        "shares": 55328,
+        "weightDiff": 0.04,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
         "stock": "Alphabet - Class A Common Stock(GOOGL.US)",
-        "weight": 2.79,
+        "weight": 2.75,
         "shares": 26903,
         "weightDiff": -0.04,
         "shareDiff": 0,
@@ -11643,81 +11673,73 @@
       },
       {
         "stock": "Western Digital(WDC.US)",
-        "weight": 2.71,
+        "weight": 2.72,
         "shares": 21282,
-        "weightDiff": -0.05,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "Cisco(CSCO.US)",
-        "weight": 2.71,
-        "shares": 55328,
-        "weightDiff": 0.06,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "SpaceX(SPCX.US)",
-        "weight": 2.18,
-        "shares": 38822,
         "weightDiff": 0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
-        "stock": "SharkNinja(SN.US)",
-        "weight": 2.03,
-        "shares": 22618,
-        "weightDiff": -0.01,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
         "stock": "Cloudflare(NET.US)",
-        "weight": 2.02,
+        "weight": 2.12,
         "shares": 14000,
-        "weightDiff": 0.02,
+        "weightDiff": 0.1,
         "shareDiff": 0,
         "action": "持平"
       },
       {
-        "stock": "AMD(AMD.US)",
-        "weight": 1.92,
-        "shares": 11102,
+        "stock": "SpaceX(SPCX.US)",
+        "weight": 2.12,
+        "shares": 38822,
+        "weightDiff": -0.06,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "SharkNinja(SN.US)",
+        "weight": 2.0,
+        "shares": 22618,
         "weightDiff": -0.03,
         "shareDiff": 0,
         "action": "持平"
       },
       {
-        "stock": "Monolithic Power Systems(MPWR.US)",
+        "stock": "Seagate(STX.US)",
         "weight": 1.9,
-        "shares": 3666,
+        "shares": 8652,
+        "weightDiff": 0.01,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "AMD(AMD.US)",
+        "weight": 1.9,
+        "shares": 11102,
         "weightDiff": -0.02,
         "shareDiff": 0,
         "action": "持平"
       },
       {
-        "stock": "Seagate(STX.US)",
-        "weight": 1.89,
-        "shares": 8652,
-        "weightDiff": -0.01,
+        "stock": "Monolithic Power Systems(MPWR.US)",
+        "weight": 1.87,
+        "shares": 3666,
+        "weightDiff": -0.03,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "Texas Instruments(TXN.US)",
-        "weight": 1.88,
+        "weight": 1.85,
         "shares": 17765,
-        "weightDiff": -0.02,
+        "weightDiff": -0.03,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "Micron(MU.US)",
-        "weight": 1.69,
+        "weight": 1.65,
         "shares": 6522,
-        "weightDiff": -0.07,
+        "weightDiff": -0.04,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -11731,7 +11753,7 @@
       },
       {
         "stock": "Amphenol(APH.US)",
-        "weight": 1.49,
+        "weight": 1.48,
         "shares": 52516,
         "weightDiff": -0.01,
         "shareDiff": 0,
@@ -11739,17 +11761,17 @@
       },
       {
         "stock": "GE Aerospace(GE.US)",
-        "weight": 1.41,
+        "weight": 1.39,
         "shares": 10935,
-        "weightDiff": -0.01,
+        "weightDiff": -0.02,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "Unity Software(U.US)",
-        "weight": 1.3,
+        "weight": 1.29,
         "shares": 66793,
-        "weightDiff": 0.0,
+        "weightDiff": -0.01,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -11763,25 +11785,25 @@
       },
       {
         "stock": "KLA(KLAC.US)",
-        "weight": 1.24,
+        "weight": 1.22,
         "shares": 24570,
         "weightDiff": -0.02,
         "shareDiff": 0,
         "action": "持平"
       },
       {
-        "stock": "Parker Hannifin(PH.US)",
-        "weight": 1.16,
-        "shares": 3321,
-        "weightDiff": 0.01,
+        "stock": "JFrog(FROG.US)",
+        "weight": 1.17,
+        "shares": 26000,
+        "weightDiff": 0.03,
         "shareDiff": 0,
         "action": "持平"
       },
       {
-        "stock": "JFrog(FROG.US)",
+        "stock": "Parker Hannifin(PH.US)",
         "weight": 1.14,
-        "shares": 26000,
-        "weightDiff": 0.04,
+        "shares": 3321,
+        "weightDiff": -0.02,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -11795,49 +11817,49 @@
       },
       {
         "stock": "Samsung Elec Mech(009150.KS)",
-        "weight": 1.13,
+        "weight": 1.09,
         "shares": 4500,
-        "weightDiff": 0.01,
+        "weightDiff": -0.04,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "Sandisk(SNDK.US)",
-        "weight": 1.0,
+        "weight": 0.99,
         "shares": 31945,
-        "weightDiff": -0.02,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "Zeta(ZETA.US)",
-        "weight": 0.97,
-        "shares": 72413,
-        "weightDiff": 0.01,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "Vertiv(VRT.US)",
-        "weight": 0.81,
-        "shares": 12136,
         "weightDiff": -0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
+        "stock": "Zeta(ZETA.US)",
+        "weight": 0.96,
+        "shares": 72413,
+        "weightDiff": -0.01,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "Vertiv(VRT.US)",
+        "weight": 0.79,
+        "shares": 12136,
+        "weightDiff": -0.02,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
         "stock": "Cadence Design Systems(CDNS.US)",
-        "weight": 0.8,
+        "weight": 0.78,
         "shares": 7874,
-        "weightDiff": 0.01,
+        "weightDiff": -0.02,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "Shopify(SHOP.US)",
-        "weight": 0.71,
+        "weight": 0.7,
         "shares": 11000,
-        "weightDiff": 0.01,
+        "weightDiff": -0.01,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -11845,21 +11867,21 @@
         "stock": "Marvell(MRVL.US)",
         "weight": 0.63,
         "shares": 10939,
-        "weightDiff": -0.01,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "Lam Research(LRCX.US)",
-        "weight": 0.58,
+        "weight": 0.56,
         "shares": 8744,
-        "weightDiff": -0.01,
+        "weightDiff": -0.02,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "QUALCOMM(QCOM.US)",
-        "weight": 0.49,
+        "weight": 0.48,
         "shares": 8346,
         "weightDiff": -0.01,
         "shareDiff": 0,
@@ -11871,7 +11893,7 @@
     "code": "00999A",
     "name": "主動野村台灣高息",
     "market": "TW",
-    "date": "2026/12/30",
+    "date": "2026/12/31",
     "price": "—",
     "nav": "—",
     "premAmt": "—",
@@ -11881,57 +11903,57 @@
     "holdings": [
       {
         "stock": "台積電(2330)",
-        "weight": 7.23,
+        "weight": 7.17,
         "shares": 288000,
-        "weightDiff": 0.11,
+        "weightDiff": -0.06,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "聯發科(2454)",
-        "weight": 4.77,
+        "weight": 4.81,
         "shares": 111000,
-        "weightDiff": 0.06,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "健策(3653)",
-        "weight": 4.31,
-        "shares": 67000,
         "weightDiff": 0.04,
         "shareDiff": 0,
         "action": "持平"
       },
       {
+        "stock": "健策(3653)",
+        "weight": 4.24,
+        "shares": 67000,
+        "weightDiff": -0.07,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
         "stock": "廣達(2382)",
-        "weight": 3.5,
+        "weight": 3.44,
         "shares": 1048500,
-        "weightDiff": -0.04,
+        "weightDiff": -0.06,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "台光電(2383)",
-        "weight": 3.27,
+        "weight": 3.24,
         "shares": 83000,
-        "weightDiff": -0.05,
+        "weightDiff": -0.03,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "川湖(2059)",
-        "weight": 3.25,
+        "weight": 3.23,
         "shares": 45000,
-        "weightDiff": -0.11,
+        "weightDiff": -0.02,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "長榮(2603)",
-        "weight": 2.87,
+        "weight": 2.89,
         "shares": 921000,
-        "weightDiff": 0.09,
+        "weightDiff": 0.02,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -11939,143 +11961,143 @@
         "stock": "欣興(3037)",
         "weight": 2.43,
         "shares": 334000,
-        "weightDiff": 0.08,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "緯穎(6669)",
-        "weight": 2.25,
-        "shares": 118225,
-        "weightDiff": 0.01,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "力旺(3529)",
-        "weight": 2.25,
+        "weight": 2.29,
         "shares": 49000,
-        "weightDiff": -0.01,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "華碩(2357)",
-        "weight": 2.2,
-        "shares": 238000,
-        "weightDiff": -0.02,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "台新新光金(2887)",
-        "weight": 2.13,
-        "shares": 5861360,
-        "weightDiff": -0.01,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "大立光(3008)",
-        "weight": 2.04,
-        "shares": 42000,
-        "weightDiff": -0.02,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "南亞(1303)",
-        "weight": 1.97,
-        "shares": 878000,
         "weightDiff": 0.04,
         "shareDiff": 0,
         "action": "持平"
       },
       {
-        "stock": "台達電(2308)",
-        "weight": 1.96,
-        "shares": 156000,
-        "weightDiff": -0.02,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "奇鋐(3017)",
-        "weight": 1.89,
-        "shares": 67000,
-        "weightDiff": -0.05,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "長榮航(2618)",
-        "weight": 1.82,
-        "shares": 3309000,
-        "weightDiff": 0.06,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "玉山金(2884)",
-        "weight": 1.81,
-        "shares": 4251000,
-        "weightDiff": 0.03,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "元大金(2885)",
-        "weight": 1.7,
-        "shares": 2481040,
+        "stock": "華碩(2357)",
+        "weight": 2.21,
+        "shares": 238000,
         "weightDiff": 0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
-        "stock": "元太(8069)",
-        "weight": 1.62,
-        "shares": 955000,
+        "stock": "緯穎(6669)",
+        "weight": 2.16,
+        "shares": 118225,
+        "weightDiff": -0.09,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "大立光(3008)",
+        "weight": 2.12,
+        "shares": 42000,
+        "weightDiff": 0.08,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "台新新光金(2887)",
+        "weight": 2.08,
+        "shares": 5861360,
+        "weightDiff": -0.05,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "台達電(2308)",
+        "weight": 2.02,
+        "shares": 156000,
+        "weightDiff": 0.06,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "長榮航(2618)",
+        "weight": 1.87,
+        "shares": 3309000,
+        "weightDiff": 0.05,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "南亞(1303)",
+        "weight": 1.85,
+        "shares": 878000,
+        "weightDiff": -0.12,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "奇鋐(3017)",
+        "weight": 1.85,
+        "shares": 67000,
+        "weightDiff": -0.04,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "玉山金(2884)",
+        "weight": 1.82,
+        "shares": 4251000,
+        "weightDiff": 0.01,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "元大金(2885)",
+        "weight": 1.67,
+        "shares": 2481040,
         "weightDiff": -0.03,
         "shareDiff": 0,
         "action": "持平"
       },
       {
-        "stock": "創見(2451)",
-        "weight": 1.58,
-        "shares": 454000,
-        "weightDiff": 0.0,
+        "stock": "元太(8069)",
+        "weight": 1.65,
+        "shares": 955000,
+        "weightDiff": 0.03,
         "shareDiff": 0,
         "action": "持平"
       },
       {
-        "stock": "兆豐金(2886)",
-        "weight": 1.56,
-        "shares": 3133000,
-        "weightDiff": 0.02,
+        "stock": "創見(2451)",
+        "weight": 1.63,
+        "shares": 454000,
+        "weightDiff": 0.05,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "鴻勁(7769)",
-        "weight": 1.55,
+        "weight": 1.57,
         "shares": 54000,
-        "weightDiff": -0.04,
+        "weightDiff": 0.02,
         "shareDiff": 0,
         "action": "持平"
       },
       {
-        "stock": "新普(6121)",
-        "weight": 1.54,
-        "shares": 463000,
-        "weightDiff": -0.04,
+        "stock": "兆豐金(2886)",
+        "weight": 1.57,
+        "shares": 3133000,
+        "weightDiff": 0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "健鼎(3044)",
-        "weight": 1.54,
+        "weight": 1.55,
         "shares": 267000,
-        "weightDiff": 0.0,
+        "weightDiff": 0.01,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "新普(6121)",
+        "weight": 1.53,
+        "shares": 463000,
+        "weightDiff": -0.01,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -12083,23 +12105,31 @@
         "stock": "創意(3443)",
         "weight": 1.5,
         "shares": 19000,
-        "weightDiff": 0.05,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "大聯大(3702)",
-        "weight": 1.42,
+        "weight": 1.43,
         "shares": 1389000,
-        "weightDiff": -0.05,
+        "weightDiff": 0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "鈊象(3293)",
-        "weight": 1.41,
+        "weight": 1.4,
         "shares": 150000,
         "weightDiff": -0.01,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "智邦(2345)",
+        "weight": 1.39,
+        "shares": 64000,
+        "weightDiff": 0.13,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -12107,53 +12137,45 @@
         "stock": "金像電(2368)",
         "weight": 1.38,
         "shares": 192000,
-        "weightDiff": -0.04,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "聯亞(3081)",
-        "weight": 1.37,
-        "shares": 84700,
-        "weightDiff": 0.01,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "第一金(2892)",
-        "weight": 1.36,
-        "shares": 3651000,
         "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
       {
-        "stock": "台灣證交所加權股價指數(FITXN01.TF)",
-        "weight": 1.36,
-        "shares": 15,
+        "stock": "第一金(2892)",
+        "weight": 1.37,
+        "shares": 3651000,
         "weightDiff": 0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
+        "stock": "台灣證交所加權股價指數(FITXN01.TF)",
+        "weight": 1.35,
+        "shares": 15,
+        "weightDiff": -0.01,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
+        "stock": "聯亞(3081)",
+        "weight": 1.34,
+        "shares": 84700,
+        "weightDiff": -0.03,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
         "stock": "永豐金(2890)",
-        "weight": 1.27,
+        "weight": 1.28,
         "shares": 3385438,
         "weightDiff": 0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
-        "stock": "智邦(2345)",
-        "weight": 1.26,
-        "shares": 64000,
-        "weightDiff": 0.0,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
         "stock": "華南金(2880)",
-        "weight": 1.22,
+        "weight": 1.21,
         "shares": 2936388,
         "weightDiff": -0.01,
         "shareDiff": 0,
@@ -12163,7 +12185,7 @@
         "stock": "遠傳(4904)",
         "weight": 1.2,
         "shares": 1008000,
-        "weightDiff": 0.02,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -12171,31 +12193,31 @@
         "stock": "旺矽(6223)",
         "weight": 1.2,
         "shares": 34000,
-        "weightDiff": -0.03,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "亞德客-KY(1590)",
-        "weight": 1.18,
+        "weight": 1.19,
         "shares": 100000,
-        "weightDiff": -0.01,
-        "shareDiff": 0,
-        "action": "持平"
-      },
-      {
-        "stock": "神達(3706)",
-        "weight": 1.14,
-        "shares": 1409356,
         "weightDiff": 0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
+        "stock": "神達(3706)",
+        "weight": 1.16,
+        "shares": 1409356,
+        "weightDiff": 0.02,
+        "shareDiff": 0,
+        "action": "持平"
+      },
+      {
         "stock": "信驊(5274)",
-        "weight": 1.01,
+        "weight": 1.03,
         "shares": 9000,
-        "weightDiff": -0.03,
+        "weightDiff": 0.02,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -12203,7 +12225,7 @@
         "stock": "大成鋼(2027)",
         "weight": 0.99,
         "shares": 1813000,
-        "weightDiff": 0.01,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -12219,21 +12241,21 @@
         "stock": "超豐(2441)",
         "weight": 0.96,
         "shares": 890000,
-        "weightDiff": 0.01,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "穎崴(6515)",
-        "weight": 0.95,
+        "weight": 0.94,
         "shares": 31000,
-        "weightDiff": -0.03,
+        "weightDiff": -0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "禾伸堂(3026)",
-        "weight": 0.9,
+        "weight": 0.88,
         "shares": 246000,
         "weightDiff": -0.02,
         "shareDiff": 0,
@@ -12241,9 +12263,9 @@
       },
       {
         "stock": "日電貿(3090)",
-        "weight": 0.84,
+        "weight": 0.85,
         "shares": 599000,
-        "weightDiff": 0.0,
+        "weightDiff": 0.01,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -12257,17 +12279,17 @@
       },
       {
         "stock": "視陽(6782)",
-        "weight": 0.82,
+        "weight": 0.81,
         "shares": 203000,
-        "weightDiff": 0.01,
+        "weightDiff": -0.01,
         "shareDiff": 0,
         "action": "持平"
       },
       {
         "stock": "AES-KY(6781)",
-        "weight": 0.77,
+        "weight": 0.78,
         "shares": 97000,
-        "weightDiff": 0.0,
+        "weightDiff": 0.01,
         "shareDiff": 0,
         "action": "持平"
       },
@@ -12275,7 +12297,7 @@
         "stock": "崇越(5434)",
         "weight": 0.76,
         "shares": 160000,
-        "weightDiff": -0.01,
+        "weightDiff": 0.0,
         "shareDiff": 0,
         "action": "持平"
       }
